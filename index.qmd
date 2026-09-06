@@ -80,7 +80,7 @@ listing:
     </div>
     <div class="card-grid">
       <article class="card-x">
-        <figure><picture><source type="image/webp" srcset="images/research/tracks-card.webp"><img src="images/research/tracks-card.jpg" alt="" loading="lazy"></picture></figure>
+        <figure><picture><source type="image/webp" srcset="images/research/movement-card.webp"><img src="images/research/movement-card.jpg" alt="" loading="lazy"></picture></figure>
         <div class="card-body">
           <h3><a href="research/dispersal.html">Movement &amp; Dispersal</a></h3>
           <p>From daily foraging to natal dispersal: how far animals move, why it varies, and what it means for connectivity and range dynamics.</p>
