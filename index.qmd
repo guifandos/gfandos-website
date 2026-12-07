@@ -20,6 +20,56 @@ listing:
 ---
 
 <!--
+  JSON-LD Person schema for search engines. Every value here must match
+  something that is on the site: the role line and the links in the hero,
+  the profile in the footer, and the four research themes. worksFor and
+  alumniOf are both UCM: he works there now and did the PhD there. The
+  Humboldt years were a research post, not a degree, so they are not here.
+-->
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Guillermo Fandos",
+  "jobTitle": "Assistant Professor",
+  "email": "gfandos@ucm.es",
+  "url": "https://www.gfandos.com",
+  "image": "https://www.gfandos.com/images/avatar.jpg",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Complutense de Madrid",
+    "department": {
+      "@type": "Organization",
+      "name": "Departamento de Biodiversidad, Ecología y Evolución"
+    }
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Complutense de Madrid"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0003-1579-9444",
+    "https://scholar.google.es/citations?user=8zRbuNgAAAAJ",
+    "https://www.researchgate.net/profile/Guillermo-Fandos",
+    "https://github.com/guifandos",
+    "https://twitter.com/g_fandos",
+    "https://produccioncientifica.ucm.es/investigadores/446092/detalle"
+  ],
+  "knowsAbout": [
+    "quantitative ecology",
+    "species distribution modelling",
+    "biodiversity conservation and global change",
+    "biodiversity monitoring and modelling",
+    "intraspecific variation and population dynamics",
+    "animal movement in dynamic landscapes"
+  ]
+}
+</script>
+```
+
+<!--
   Home page. Every section is a fenced div (::: {.class}) styled in
   styles/lattice.scss.
   Publications and news are not written here: they come from
