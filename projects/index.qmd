@@ -42,7 +42,7 @@ include-after-body:
 <!-- TODO: photo (steppe birds) -->
 :::
 ::: {.body}
-[RANGESTEP · 2026–2030]{.code}
+[RANGESTEP · 2027–2030]{.code}
 
 ### From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds
 
@@ -63,7 +63,7 @@ Mechanistic forecasts of range dynamics for Iberian steppe birds, built from ind
 
 This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
-[Principal investigator. Hosted at UCM, with collaborators at Potsdam University and the BTO.]{.facts}
+[Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes, PR17/24), with collaborators at Potsdam University and the BTO.]{.facts}
 :::
 :::
 
@@ -93,7 +93,7 @@ Mediterranean rivers are extreme environments: flooding in winter, bone-dry in s
 
 Field-based research in French Guiana combining network analysis with disease ecology.
 
-[Team member. Led by Javier Pérez-Tris and funded by CEBA.]{.facts}
+[Team member; co-leader of the field campaign in French Guiana. Led by Javier Pérez-Tris and funded by CEBA.]{.facts}
 :::
 :::
 
@@ -120,7 +120,15 @@ Integration of citizen science and standardised survey data to study biodiversit
 
 Disentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.
 
-[Work package leader. Led by Damaris Zurell and funded by the German Research Foundation (DFG).]{.facts}
+[Core team member, leading the dispersal work package. Led by Damaris Zurell and funded by the German Research Foundation (DFG).]{.facts}
+:::
+
+::: {.project #impactos-cc status="completed" involvement="team"}
+[Impactos-CC · 2021–2024]{.code}
+
+### Understanding and enhancing the impacts of citizen science in Spain
+
+[Team member. Funded by FECYT and led by Ibercivis and the Spanish Citizen Science Observatory.]{.facts}
 :::
 
 ::: {.project #rangedyn status="completed" involvement="team"}
@@ -130,7 +138,7 @@ Disentangling the effects of demography, dispersal and biotic interactions on po
 
 Moving from pattern towards process for improved forecasts of species range dynamics.
 
-[Core team. Led by Damaris Zurell and funded by the DAAD.]{.facts}
+[Team member. Led by Damaris Zurell and funded by the DAAD.]{.facts}
 :::
 
 ::: {.project status="completed" involvement="team"}
@@ -155,25 +163,24 @@ Moving from pattern towards process for improved forecasts of species range dyna
 
 ::: {.project-list}
 
-::: {.project status="completed"}
-<!-- TODO (author): add involvement="pi" or "team"; until then this row only shows under "All". -->
-[Bat atlas · 2024–2025]{.code}
+::: {.project #batmod status="completed" involvement="pi"}
+[BATMOD · 2024–2025]{.code}
 
-### Bat habitat modelling
+### Spatial modelling of bat habitat suitability in Mediterranean infrastructures
 
-Spatial distribution models for the Spanish Bat Atlas.
+Distribution models for the 29 species of the Atlas and Red Book of the Bats of Spain (SECEMU), delivered to the Ministry for the Ecological Transition in 2026.
 
-[Contract with TRAGSA.]{.facts}
+[Principal investigator. Contract with CREAF.]{.facts}
 :::
 
 ::: {.project status="completed" involvement="pi"}
-[Black Stork · 2017–2018]{.code}
+[DemoCiN · 2018–2019]{.code}
 
-### Black Stork demography
+### Breeding success and demography of the black stork in Castilla y León
 
-Population dynamics modelling that informed the Spanish Red List assessment.
+Analysis of black stork breeding success that informed the assessment of the species in the Red Book of the Birds of Spain (2021).
 
-[Contract with the Junta de Castilla y León.]{.facts}
+[Principal investigator. Contract with Saloro S.L. and the Junta de Castilla y León.]{.facts}
 :::
 
 :::

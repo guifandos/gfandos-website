@@ -58,10 +58,10 @@ page-layout: full
 
 ## Former students
 
-I have supervised 11 MSc and 5 BSc thesis students. Some highlights:
+I have supervised eight MSc and five BSc theses, and was the academic tutor of Diego Batallas's PhD (UCM, defended 2026). Some highlights:
 
-- **Maria Pratzer** (MSc, Humboldt University): Large carnivore range expansion. Published in *Diversity and Distributions* (2023).
-- **Leon Nill** (MSc, Humboldt University): Landscape permeability for carnivores. Published in *Diversity and Distributions* (2023).
+- **Maria Pratzer** (BSc, Humboldt University): Large carnivore range expansion. Published in *Diversity and Distributions* (2023).
+- **Leon Nill** (BSc, Humboldt University): Landscape permeability for carnivores. Published in *Diversity and Distributions* (2023).
 
 ## People I work with regularly
 
