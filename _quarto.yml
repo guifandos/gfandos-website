@@ -108,5 +108,6 @@ format:
     link-external-newwindow: true
     fig-responsive: true
     lang: en
+    html-math-method: plain   # no maths on the site; avoids loading MathJax on listing pages
 
 lang: en
