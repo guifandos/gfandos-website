@@ -6,13 +6,6 @@ toc: false
 
 Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
 
-<!--
-  TODO (author): the sections added in February 2026 below this text were removed
-  in December 2026 because they were not in your old-site text and some details
-  went beyond the papers. They are in git history (commits a79b017 and 9957d85). Restore any
-  of them in your own words if you want them back.
--->
-
 ## Publications
 
 Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.

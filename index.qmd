@@ -161,7 +161,7 @@ Mechanistic forecasts of range dynamics for Iberian steppe birds, built from ind
 
 ### [Intraspecific dispersal variation in European birds](projects/intradisp.qmd)
 
-This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
+Why do individuals of the same species disperse so differently? This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
 [Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes).]{.facts}
 :::
@@ -176,8 +176,7 @@ This project synthesises intraspecific dispersal variation using European bird r
 
 ### [Wildlife in Mediterranean river ecosystems](projects/remined.qmd)
 
-Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.
-<!-- TODO (author): question "How does terrestrial wildlife cope with this variability?" cut from your text (a79b017:projects/index.qmd). Restore if you want it. -->
+Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability, and how will climate change affect these dynamics?
 
 [Team member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.]{.facts}
 :::
