@@ -39,13 +39,15 @@ listing:
 # Guillermo Fandos
 
 ::: {.role}
-Quantitative ecologist · Assistant Professor
+Quantitative ecologist · Universidad Complutense de Madrid
 :::
 
+<!-- Lede adapted to the first person from the author's own Ecography
+     Subject Editor bio (October 2026); "acoustic" added at his request. -->
 ::: {.lede}
-My main research line focuses on better understanding the ecological processes that drive the distribution and abundance of animal populations in space and time, by coupling field observations with computational approaches based on big datasets, complex statistical models and reproducible workflows.
+I study how animal movement and dispersal shape where species occur, and how those patterns can be monitored and forecast. My work combines species distribution models, hierarchical and occupancy–detection models, and the integration of structured surveys with citizen-science, camera-trap and acoustic data, to study biodiversity change while accounting for observation bias and sampling effort.
 
-Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Universidad Complutense de Madrid.
+Assistant Professor in the Department of Biodiversity, Ecology and Evolution.
 :::
 
 ::: {.idlinks}
