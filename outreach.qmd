@@ -65,12 +65,12 @@ AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https
 
 ## Science communication
 
-I've participated in public engagement events like **Pint of Science** (as speaker in Berlin and co-coordinator in Potsdam) and **La Noche de los Investigadores**, where I've run workshops on bat ecology and camera trapping.
-
-- [2024]{.year} Invited talk on predicting biodiversity, eMallorca Experience forum; coverage in *Der Tagesspiegel* and *El País*.
+- [2024]{.year} [Comprender y predecir la biodiversidad en un mundo cambiante](https://2024.emallorcaexperience.ultimahora.es/eforum.html), invited talk at the eForum, eMallorca Experience, Palma.
+- [2024]{.year} Coverage of my research in *El País* and *Der Tagesspiegel*.
 - [2020–2021]{.year} Pint of Science Potsdam (co-coordinator).
 - [2019]{.year} Pint of Science Berlin, RangeShifter session (speaker).
-- [2013–2017]{.year} European Researchers' Night: camera-trap and bat workshops.
+- [2015–2016]{.year} European Bat Night in Madrid, with SECEMU.
+- [2013–2017]{.year} European Researchers' Night (La Noche de los Investigadores): camera-trap and bat workshops.
 
 ::: {.banner}
 <!-- images/derived/outreach-field-1400.webp is a downscaled copy of

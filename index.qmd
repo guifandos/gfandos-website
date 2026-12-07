@@ -47,7 +47,7 @@ Quantitative ecologist · Universidad Complutense de Madrid
 ::: {.lede}
 I study how animal movement and dispersal shape where species occur, and how those patterns can be monitored and forecast. My work combines species distribution models, hierarchical and occupancy–detection models, and the integration of structured surveys with citizen-science, camera-trap and acoustic data, to study biodiversity change while accounting for observation bias and sampling effort.
 
-Assistant Professor in the Department of Biodiversity, Ecology and Evolution.
+Assistant Professor in the [Department of Biodiversity, Ecology and Evolution](https://www.ucm.es/bee), [Universidad Complutense de Madrid](https://www.ucm.es/), and member of the research group [Biología Evolutiva y de la Conservación](https://www.ucm.es/bcv).
 :::
 
 ::: {.idlinks}
@@ -55,6 +55,7 @@ Assistant Professor in the Department of Biodiversity, Ecology and Evolution.
 [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)
 [ORCID](https://orcid.org/0000-0003-1579-9444)
 [GitHub](https://github.com/guifandos)
+[UCM research portal](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
 :::
 :::
 
