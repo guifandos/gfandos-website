@@ -44,3 +44,5 @@ I believe in learning by doing, whether that means getting your hands dirty in t
 ## Teaching materials
 
 - [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/): MSc course co-developed with [Damaris Zurell](https://damariszurell.github.io/) at Potsdam University
+- [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) (Zenodo, 2026)
+- [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912) (Zenodo, 2026)

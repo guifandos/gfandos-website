@@ -35,18 +35,22 @@ website:
           - text: "Overview"
             href: research/index.qmd
           - text: "---"
-          - text: "Movement & Dispersal"
-            href: research/dispersal.qmd
-          - text: "Modelling & Forecasting"
-            href: research/forecasting.qmd
-          - text: "Conservation & Global Change"
+          - text: "Biodiversity conservation and global change"
             href: research/conservation.qmd
+          - text: "Improving biodiversity monitoring and modelling"
+            href: research/forecasting.qmd
+          - text: "Intraspecific variation and population dynamics"
+            href: research/intraspecific.qmd
+          - text: "Animal movement in dynamic landscapes"
+            href: research/dispersal.qmd
       - text: "Projects"
         href: projects/index.qmd
       - text: "People"
         href: people.qmd
       - text: "Publications"
         href: publications.qmd
+      - text: "Code & data"
+        href: code.qmd
       - text: "Teaching"
         href: teaching.qmd
       - text: "Outreach"
@@ -68,8 +72,7 @@ website:
         href: mailto:gfandos@ucm.es
         aria-label: Email
 
-  # Footer
-  # Footer: three columns — address · elsewhere · fine print (brief §5).
+  # Footer: three columns (address, elsewhere, fine print; BRIEF.md section 5).
   # The UCM logo file (images/logos/ucm.svg) is a PNG with an .svg extension
   # and did not render; it is left out rather than re-encoded.
   page-footer:

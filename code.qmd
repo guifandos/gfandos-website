@@ -1,0 +1,230 @@
+---
+title: "Code & data"
+description: "Code, datasets, teaching materials and reports by Guillermo Fandos, archived on Zenodo and Dryad, with GitHub repositories."
+toc: true
+---
+
+<!--
+  From the author's Zenodo and Dryad records (design/sources/public-records.md).
+  Each item is a ::: {.pub} block: the year, then a ::: {.ref} block with the
+  title linked to its DOI and the authors as given in the record, plus the
+  GitHub repository where there is one. Copy a block to add an item.
+-->
+
+Code and data for my papers are archived on Zenodo and Dryad. Most of the code lives on GitHub: [github.com/guifandos](https://github.com/guifandos).
+
+## Software and code
+
+::: {.pubs}
+
+::: {.pub}
+[2026]{.year}
+
+::: {.ref}
+[Impacts of renewable energy facilities on animal movement: dataset and code](https://doi.org/10.5281/zenodo.20311943){.title}
+
+Arrondo, **Fandos**, Tucker, Gallagher et al.
+
+[doi:10.5281/zenodo.20311943](https://doi.org/10.5281/zenodo.20311943){.doi} · [GitHub](https://github.com/guifandos/REF_impact_movement)
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.ref}
+[Species Distribution Modelling Pipeline for Iberian Bats](https://doi.org/10.5281/zenodo.19693956){.title}
+
+**Fandos**, Cabezas-León, Alcalde, Ibáñez et al.
+
+[doi:10.5281/zenodo.19693956](https://doi.org/10.5281/zenodo.19693956){.doi} · [GitHub](https://github.com/guifandos/BatLAs-sdm-pipeline)
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.ref}
+[Code and data for: Simple mechanistic traits outperform complex syndromes in predicting avian dispersal distances](https://doi.org/10.5281/zenodo.18381686){.title}
+
+**Fandos**, Robinson, Zurell
+
+[doi:10.5281/zenodo.18381686](https://doi.org/10.5281/zenodo.18381686){.doi} · [GitHub](https://github.com/guifandos/dispersal_syndromes)
+:::
+:::
+
+::: {.pub}
+[2023]{.year}
+
+::: {.ref}
+[Mountain lion habitat selection (v0.1)](https://doi.org/10.5281/zenodo.7661219){.title}
+
+Barrientos, Vickers, Longcore, Abelson et al.
+
+[doi:10.5281/zenodo.7661219](https://doi.org/10.5281/zenodo.7661219){.doi} · [GitHub](https://github.com/guifandos/Mountain_lion)
+:::
+:::
+
+::: {.pub}
+[2023]{.year}
+
+::: {.ref}
+[Fitting individual-based models of spatial population dynamics to long-term monitoring data (workflow)](https://doi.org/10.5281/zenodo.10435418){.title}
+
+Malchow, **Fandos**, Kormann, Grüebler et al.
+
+[doi:10.5281/zenodo.10435418](https://doi.org/10.5281/zenodo.10435418){.doi}
+:::
+:::
+
+::: {.pub}
+[2021]{.year}
+
+::: {.ref}
+[European bird dispersal (v1.0.3)](https://doi.org/10.5281/zenodo.7191344){.title}
+
+**Fandos**, Talluto, Fiedler, Robinson et al.
+
+[doi:10.5281/zenodo.7191344](https://doi.org/10.5281/zenodo.7191344){.doi} · [GitHub](https://github.com/guifandos/European_bird_dispersal)
+:::
+:::
+
+::: {.pub}
+[2020]{.year}
+
+::: {.ref}
+[Preferential sampling, Black Stork (data and code)](https://doi.org/10.5281/zenodo.3688055){.title}
+
+**Fandos**
+
+[doi:10.5281/zenodo.3688055](https://doi.org/10.5281/zenodo.3688055){.doi} · [GitHub](https://github.com/guifandos/Preferential_sampling_Black_Stork)
+:::
+:::
+
+:::
+
+## Datasets
+
+::: {.pubs}
+
+::: {.pub}
+[2025]{.year}
+
+::: {.ref}
+[Data from: Bat winter foraging habitat use in working forests: a multispecies spatial occupancy approach](https://doi.org/10.5281/zenodo.14680637){.title}
+
+Perea, **Fandos**, Larsen-Gray, Greene et al.
+
+[doi:10.5281/zenodo.14680637](https://doi.org/10.5281/zenodo.14680637){.doi}
+:::
+:::
+
+::: {.pub}
+[2024]{.year}
+
+::: {.ref}
+[Consistent covariation of dispersal, life history and thermal niches across terrestrial arthropods](https://doi.org/10.5281/zenodo.14527806){.title}
+
+Logghe, Batsleer, **Fandos**, Maes et al.
+
+[doi:10.5281/zenodo.14527806](https://doi.org/10.5281/zenodo.14527806){.doi}
+:::
+:::
+
+::: {.pub}
+[2021]{.year}
+
+::: {.ref}
+[Spatially explicit models for decision-making in animal conservation and restoration](https://doi.org/10.5061/dryad.crjdfn34p){.title}
+
+Zurell, Koenig, Malchow, Kapitza et al.
+
+[doi:10.5061/dryad.crjdfn34p](https://doi.org/10.5061/dryad.crjdfn34p){.doi}
+:::
+:::
+
+::: {.pub}
+[2021]{.year}
+
+::: {.ref}
+[Dynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling](https://doi.org/10.5281/zenodo.15024804){.title}
+
+**Fandos**, Kéry, Cano-Alonso, Carbonell et al.
+
+[doi:10.5281/zenodo.15024804](https://doi.org/10.5281/zenodo.15024804){.doi}
+:::
+:::
+
+::: {.pub}
+[2020]{.year}
+
+::: {.ref}
+[Seasonal niche tracking of climate emerges at the population level in a migratory bird](https://doi.org/10.5061/dryad.x0k6djhgx){.title}
+
+**Fandos**, Rotics, Sapir, Fiedler et al.
+
+[doi:10.5061/dryad.x0k6djhgx](https://doi.org/10.5061/dryad.x0k6djhgx){.doi}
+:::
+:::
+
+::: {.pub}
+[2018]{.year}
+
+::: {.ref}
+[Data from: Genome-wide signals of drift and local adaptation during rapid lineage divergence in a songbird](https://doi.org/10.5061/dryad.0nb2307){.title}
+
+Friis, **Fandos**, Zellmer, McCormack et al.
+
+[doi:10.5061/dryad.0nb2307](https://doi.org/10.5061/dryad.0nb2307){.doi}
+:::
+:::
+
+:::
+
+## Teaching materials
+
+::: {.pubs}
+
+::: {.pub}
+[2026]{.year}
+
+::: {.ref}
+[Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708){.title}
+
+**Fandos**
+
+[doi:10.5281/zenodo.22921708](https://doi.org/10.5281/zenodo.22921708){.doi}
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.ref}
+[Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912){.title}
+
+**Fandos**
+
+[doi:10.5281/zenodo.22923912](https://doi.org/10.5281/zenodo.22923912){.doi}
+:::
+:::
+
+:::
+
+## Reports
+
+::: {.pubs}
+
+::: {.pub}
+[2024]{.year}
+
+::: {.ref}
+[Impactos-CC: conocer y potenciar los impactos de la ciencia ciudadana en España. Informe final](https://doi.org/10.5281/zenodo.14925892){.title}
+
+Pelacho, Serrano-Sanz, Lucea, Álvaro et al.
+
+[doi:10.5281/zenodo.14925892](https://doi.org/10.5281/zenodo.14925892){.doi}
+:::
+:::
+
+:::

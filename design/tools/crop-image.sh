@@ -8,7 +8,8 @@
 # Originals are never modified; SRC may be an absolute path outside the repo.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-CHROME=/opt/pw-browsers/chromium-1194/chrome-linux/chrome
+# Headless Chromium from the Playwright install; override with CHROME=/path/to/chrome.
+CHROME="${CHROME:-$(ls -d /opt/pw-browsers/chromium /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -n1)}"
 src="$1"; dst="$2"; w="$3"; sx="${4:-0}"; sy="${5:-0}"; sw="${6:-0}"; sh="${7:-0}"
 case "$src" in /*) ;; *) src="$ROOT/$src";; esac
 tmp="$(mktemp -d)"; mkdir -p "$(dirname "$dst")"
