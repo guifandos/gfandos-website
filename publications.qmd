@@ -2,6 +2,8 @@
 title: "Publications"
 description: "Publications on dispersal ecology, species distribution modelling, biodiversity forecasting, and conservation, from data/publications.yml."
 toc: true
+include-after-body:
+  text: <script src="js/filter.js"></script>
 listing:
   - id: articles
     contents: data/publications.yml
@@ -24,10 +26,14 @@ listing:
 <!--
   Both lists are built from data/publications.yml (newest first) by the
   template in _templates/publications.ejs.md. To add a paper, copy one entry
-  in the YAML file; nothing on this page needs editing.
+  in the YAML file; nothing on this page needs editing. The year buttons
+  are built by js/filter.js from the years in the list.
 -->
 
 For a complete and updated list, see my [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ) or [ORCID](https://orcid.org/0000-0003-1579-9444). Code and data for my papers are on the [Code & data](code.qmd) page.
+
+::: {.filters items=".pub" keys="year"}
+:::
 
 ## Articles
 

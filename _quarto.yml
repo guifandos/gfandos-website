@@ -4,6 +4,7 @@ project:
   resources:
     - robots.txt
     - fonts/          # self-hosted web fonts (fonts/fonts.css declares them)
+    - js/             # filter buttons on Projects and Publications (js/filter.js)
   render:
     - "*.qmd"
     - "**/*.qmd"

@@ -1,8 +1,10 @@
 ---
 title: "Projects"
-description: "Research projects on intraspecific dispersal variation (INTRADISP), Mediterranean river wildlife (RIMed-Fauna), and past projects on species distribution modelling and global change."
+description: "Research projects on steppe-bird range dynamics (RANGESTEP), intraspecific dispersal variation (INTRADISP), Mediterranean river wildlife (RIMed-Fauna), and past projects on species distribution modelling and global change."
 toc: false
 page-layout: full
+include-after-body:
+  text: <script src="../js/filter.js"></script>
 ---
 
 <!--
@@ -22,28 +24,50 @@ page-layout: full
   of the same species disperse so differently?" (INTRADISP) and "How does
   terrestrial wildlife cope with this variability, and how will climate
   change affect these dynamics?" (RIMed-Fauna). Restore them if you want.
+
+  Filters: every tile and row carries status="current|completed" and
+  involvement="pi|team". js/filter.js builds the buttons from these values,
+  so a new project only needs the two attributes.
 -->
+
+::: {.filters items=".tile, .project" keys="status involvement" labels="status:Status,involvement:Role,current:Current,completed:Completed,pi:Principal investigator,team:Team member"}
+:::
 
 ## Current projects
 
 ::: {.tiles}
 
-::: {.tile #intradisp}
+::: {.tile #rangestep status="current" involvement="pi"}
+::: {.img .blank}
+<!-- TODO: photo (steppe birds) -->
+:::
+::: {.body}
+[RANGESTEP · 2026–2030]{.code}
+
+### From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds
+
+Mechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.
+
+[Principal investigator. Funded by the Agencia Estatal de Investigación and FEDER (PID2025-170606NA-I00). Team: Carlos A. Martín, Rafael Barrientos and David Notario (PhD student), with partners at CIBIO-InBIO, CTFC, Universidad Europea and Biodiversity Node.]{.facts}
+:::
+:::
+
+::: {.tile #intradisp status="current" involvement="pi"}
 ::: {.img .blank}
 <!-- TODO: photo (a ringing photograph) -->
 :::
 ::: {.body}
-[INTRADISP · 2024–2026]{.code}
+[INTRADISP · 2025–2026]{.code}
 
 ### [Intraspecific dispersal variation in European birds](intradisp.qmd)
 
 This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
-[Principal investigator. Hosted at UCM. Team: David Notario (MSc student and researcher), with collaborators at Potsdam University and the BTO.]{.facts}
+[Principal investigator. Hosted at UCM, with collaborators at Potsdam University and the BTO.]{.facts}
 :::
 :::
 
-::: {.tile #rimed-fauna}
+::: {.tile #rimed-fauna status="current" involvement="team"}
 ::: {.img}
 ![](../images/derived/monfrague-card-900.webp){fig-alt="Salto del Gitano and the Tajo at dusk, Parque Nacional de Monfragüe"}
 :::
@@ -54,11 +78,11 @@ This project synthesises intraspecific dispersal variation using European bird r
 
 Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.
 
-[Team member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (MSc student and researcher) and others.]{.facts}
+[Team member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (PhD student) and others.]{.facts}
 :::
 :::
 
-::: {.tile #sharepoint}
+::: {.tile #sharepoint status="current" involvement="team"}
 ::: {.img .blank}
 <!-- TODO: photo -->
 :::
@@ -79,8 +103,8 @@ Field-based research in French Guiana combining network analysis with disease ec
 
 ::: {.project-list}
 
-::: {.project #incise}
-[INCISE · 2022–2023]{.code}
+::: {.project #incise status="completed" involvement="pi"}
+[INCISE · 2022–2025]{.code}
 
 ### Integration of citizen science and standardised survey data
 
@@ -89,7 +113,7 @@ Integration of citizen science and standardised survey data to study biodiversit
 [Principal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.]{.facts}
 :::
 
-::: {.project #biopic}
+::: {.project #biopic status="completed" involvement="team"}
 [BIOPIC · 2018–2023]{.code}
 
 ### Demography, dispersal and biotic interactions under global change
@@ -99,7 +123,7 @@ Disentangling the effects of demography, dispersal and biotic interactions on po
 [Work package leader. Led by Damaris Zurell and funded by the German Research Foundation (DFG).]{.facts}
 :::
 
-::: {.project #rangedyn}
+::: {.project #rangedyn status="completed" involvement="team"}
 [RangeDyn · 2019–2021]{.code}
 
 ### From pattern towards process in forecasts of species range dynamics
@@ -109,7 +133,7 @@ Moving from pattern towards process for improved forecasts of species range dyna
 [Core team. Led by Damaris Zurell and funded by the DAAD.]{.facts}
 :::
 
-::: {.project}
+::: {.project status="completed" involvement="team"}
 [2017–2018]{.code}
 
 ### Conservadurismo de nicho en poblaciones periféricas de aves {lang="es"}
@@ -117,7 +141,7 @@ Moving from pattern towards process for improved forecasts of species range dyna
 [Funded by a Proyecto de Investigación Santander-UCM.]{.facts}
 :::
 
-::: {.project}
+::: {.project status="completed" involvement="team"}
 [2013–2017]{.code}
 
 ### Conservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio {lang="es"}
@@ -131,7 +155,8 @@ Moving from pattern towards process for improved forecasts of species range dyna
 
 ::: {.project-list}
 
-::: {.project}
+::: {.project status="completed"}
+<!-- TODO (author): add involvement="pi" or "team"; until then this row only shows under "All". -->
 [Bat atlas · 2024–2025]{.code}
 
 ### Bat habitat modelling
@@ -141,7 +166,7 @@ Spatial distribution models for the Spanish Bat Atlas.
 [Contract with TRAGSA.]{.facts}
 :::
 
-::: {.project}
+::: {.project status="completed" involvement="pi"}
 [Black Stork · 2017–2018]{.code}
 
 ### Black Stork demography
