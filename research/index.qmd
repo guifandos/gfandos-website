@@ -1,136 +1,53 @@
 ---
 title: "Research"
-description: "Research overview: animal dispersal, species distribution modelling, biodiversity forecasting, and conservation applications using Bayesian methods and large-scale datasets."
-toc: false
-page-layout: full
+description: "Research overview: biodiversity conservation and global change, biodiversity monitoring and modelling, intraspecific variation and population dynamics, and animal movement."
+toc: true
 ---
 
-My research focuses on the ecological processes that drive the distribution and abundance of animal populations. I combine fieldwork, large-scale data synthesis (bird ringing, citizen science), and quantitative modelling to tackle questions across spatial and temporal scales.
+<!--
+  The four themes in the author's words (design/sources/author-texts.md),
+  in his order. Each h2 links to the theme's own page.
+-->
 
-::: {.head}
-[Research lines]{.kicker}
+My main research line focuses on better understanding the ecological processes that drive the distribution and abundance of animal populations in space and time, by coupling field observations with computational approaches based on big datasets (both researcher-collected and citizen science), complex statistical models, and reproducible workflows. My experiences are multifaceted, yet they come together under my overarching career goal: advance into a more reliable predictive ecology and, as a consequence, provide critical knowledge to support better biodiversity conservation. I like to apply a hierarchical approach ranging from years to decades, from field plots to entire continents, and from individuals to populations, species and communities. I do this by developing and/or applying biologically realistic statistical models to data collected on individuals, populations and communities. My main lines of research are encompassed by the four overlapping themes below.
 
-## Understanding and forecasting where species live, and how that is changing
-:::
+## [Biodiversity conservation and global change](conservation.qmd)
 
-::: {.lines}
+Habitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.
 
-::: {.line}
-::: {.rail}
-[Themes]{.kicker}
-Movement ecology\
-Biogeography
-:::
-::: {.text}
-### [Movement and the geography of species](dispersal.qmd)
+Therefore, an important tool for my research is the use of species distribution models ('SDM'), and their use as a decision-support tool in conservation. I develop these SDMs by combining species distributions, environmental data, Geographic Information Systems (GIS) as well as different modelling approaches and across different spatial scales. Much of my research aims to identify the climate and anthropogenic factors that are responsible for observed variations in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling methods to understand better the seasonal drivers of migratory bird distribution (Fandos and Tellería et al. 2017; Fandos and Tellería 2020), and the effect of climate change on the distribution of different bird species (Tellería et al. 2016, Tellería et al. 2020b). Besides, integrating genetic data with these distribution models allowed me to investigate the evolutionary and ecological processes that shape birds' ecological niches across multiple species (Friis et al. 2018). In general, together with other colleagues, I am trying to promote the right use of existing modelling tools by proposing a standard protocol for reporting SDMs (Zurell et al. 2020).
 
-Animals move at every scale, from a morning's foraging to a lifetime's dispersal, and those movements set where populations persist, how connected they are and how fast ranges can shift. I study how individual movement scales up to population and range dynamics, and why individuals of the same species differ so much in how far they go.
+Urbanisation is spreading rapidly at a global scale, and assessing patterns of biodiversity change due to anthropogenic threats is therefore crucial for conserving biodiversity. In that sense, my research attempts to fill this gap. I investigated the incursions of domestic carnivores from urban areas to the surrounding habitats (Fandos et al. 2012), and I have been involved in investigating the role of urban parks in the bat community (Tena et al. 2020). Moreover, in previous work (Tellería et al. 2020a), we showed how transboundary differences in relation to hunting pressure and agricultural intensification can explain species population decline in Spain.
 
-Dispersal drives almost everything in ecology, yet for most species we simply do not know how far individuals disperse. With collaborators I developed Bayesian methods that account for the biases in bird ringing data and produced standardised dispersal kernels for over 200 European bird species. I am now exploring why dispersal varies so much *within* species.
+More recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021).
 
-::: {.more}
-[Movement and dispersal →](dispersal.qmd)
-:::
-:::
-::: {.fig}
-![**Schematic.** Dispersal kernel: most individuals settle nearby, a few travel an order of magnitude farther.](../images/figures/kernel.webp){fig-alt="Schematic dispersal kernel with a heavy right tail shaded in ochre"}
-:::
+## [Improving biodiversity monitoring and modelling](forecasting.qmd)
+
+::: {.photo .photo-right}
+![Deploying an AudioMoth acoustic recorder on an almond tree.](../images/derived/audiomoth-fig-1200.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree"}
 :::
 
-::: {.line}
-::: {.rail}
-[Themes]{.kicker}
-Statistical ecology\
-Species distribution modelling
-:::
-::: {.text}
-### [Biodiversity modelling and forecasting](forecasting.qmd)
+Global biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
 
-Most models of species distributions describe where a species is found, not the processes that put it there. I develop models that carry ecological process explicitly — dispersal, population dynamics, species interactions, imperfect detection — and that integrate heterogeneous data, so that forecasts of biodiversity change rest on mechanism rather than correlation.
+## [Intraspecific variation and population dynamics](intraspecific.qmd)
 
-Each data type has biases, but combining them thoughtfully can give a more complete picture of both spatial coverage and temporal dynamics.
+Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al. 2020).
 
-::: {.more}
-[Biodiversity modelling and forecasting →](forecasting.qmd)
-:::
-:::
-::: {.fig}
-![**Schematic.** Habitat suitability surface with occurrence records.](../images/figures/sdm.webp){fig-alt="Schematic habitat suitability surface with occurrence records and a colour bar"}
-:::
-:::
+I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al. 2021).
 
-::: {.line}
-::: {.rail}
-[Themes]{.kicker}
-Conservation biology\
-Global change
-:::
-::: {.text}
-### [Conservation under global change](conservation.qmd)
+## [Animal movement in dynamic landscapes](dispersal.qmd)
 
-Habitat loss and climate change are redrawing species distributions. I work on anticipating which species are most exposed and why, and on turning that understanding into spatial priorities: where and when problems will emerge, and where intervention is most likely to matter.
-
-This includes large carnivore range expansion in Iberia, occupancy models that correct for preferential sampling in threatened species assessments, and applied work on Mediterranean river ecosystems and bat habitat modelling.
-
-::: {.more}
-[Conservation and global change →](conservation.qmd)
-:::
-:::
-::: {.fig}
-![**Schematic.** Occupied area today against a projected contour.](../images/figures/range.webp){fig-alt="Schematic range map: occupied area against a projected contour"}
-:::
-:::
-
-::: {.line}
-::: {.rail}
-[Themes]{.kicker}
-Ecological monitoring\
-Emerging technologies
-:::
-::: {.text}
-### [Monitoring biodiversity at scale](../outreach.qmd#field-technology)
-
-Good inference needs good observation. I work on how autonomous sensors, citizen science and long-term surveys can be designed and combined to monitor wildlife at the scales that conservation decisions require, and on the analytical pipelines that turn raw observations into evidence.
-
-Camera trapping, bioacoustic monitoring (using AudioMoth devices), and other sensor-based approaches for wildlife monitoring. I am developing field technology pipelines for biodiversity assessment in collaboration with [Raúl Bonal](https://scholar.google.es/citations?user=xKxS6YIAAAAJ) on bioacoustics.
-
-::: {.more}
-[Field technology →](../outreach.qmd#field-technology)
-:::
-:::
-::: {.fig}
-<!-- A photograph, not a schematic, so the caption is factual and carries no "Schematic." label. -->
-![Deploying an AudioMoth acoustic recorder on an almond tree. Photo: Guillermo Fandos.](../images/derived/audiomoth-fig-1200.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree"}
-:::
-:::
-
-:::
-
-::: {.head}
-[Approach]{.kicker}
+Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
 
 ## Big datasets and quantitative methods
-:::
 
-::: {.line .no-fig}
-::: {.rail}
-[Data and methods]{.kicker}
-:::
-::: {.text}
 - **Ring-recovery data** from EURING and national schemes, one of the largest individual-level animal movement datasets in the world
 - **Citizen science observations** (especially eBird)
 - **Bayesian hierarchical models** implemented in R
 - **Camera trapping and bioacoustic monitoring** in the field
 
-I am committed to open science. Code and data for my papers are available on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
-:::
-:::
+I am committed to open science. Code and data for my papers are listed on the [Code & data](../code.qmd) page, kept on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
 
-::: {.line .no-fig}
-::: {.rail}
-[Collaborators]{.kicker}
-:::
-::: {.text}
+## Collaborators
+
 I work regularly with researchers at Potsdam University (Germany), the British Trust for Ornithology (UK), the Swiss Ornithological Institute, and several other institutions. See the [People](../people.qmd) page for the full list.
-:::
-:::

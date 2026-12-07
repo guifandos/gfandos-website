@@ -8,26 +8,22 @@ page-layout: full
 
 <!--
   Active projects are ::: {.tile} blocks inside ::: {.tiles} (BRIEF.md
-  section 11): an ::: {.img} block (a photograph, or ::: {.img .blank} with
-  nothing inside until one exists), then ::: {.body} with a mono code line
-  (acronym · years), a title, one paragraph and a definition list of metadata
-  (term, then ":   value"). When the title is a link the whole tile is
-  clickable. Past and applied projects are ::: {.project} rows: code line,
-  title, paragraph and definition list. Copy a block to add a project. A
-  section is a ::: {.head} block (kicker + heading) followed by its content;
-  section spacing comes from the stylesheet.
+  sections 11 and 12): an ::: {.img} block (a photograph, or ::: {.img .blank}
+  with nothing inside until one exists), then ::: {.body} with a mono code
+  line (acronym · years), a title, one paragraph and one plain sentence of
+  facts (role, host, PI, funder, team). When the title is a link the whole
+  tile is clickable. Past and applied projects are ::: {.project} rows: code
+  line, title, paragraph and a sentence of facts. Copy a block to add a
+  project.
 -->
 
-::: {.head}
-[Active]{.kicker}
-
 ## Funded work in progress
-:::
 
 ::: {.tiles}
 
 ::: {.tile #intradisp}
 ::: {.img .blank}
+<!-- TODO: photo (a ringing photograph) -->
 :::
 ::: {.body}
 [INTRADISP · 2024–2026]{.code}
@@ -36,14 +32,7 @@ page-layout: full
 
 Why do individuals of the same species disperse so differently? This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
-Role
-:   Principal investigator
-
-Host
-:   UCM
-
-Team
-:   David Notario (MSc student & researcher); collaborators at Potsdam University and BTO
+[Principal investigator. Hosted at UCM. Team: David Notario (MSc student and researcher), with collaborators at Potsdam University and the BTO.]{.facts}
 :::
 :::
 
@@ -58,22 +47,13 @@ Team
 
 Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability, and how will climate change affect these dynamics?
 
-Role
-:   Team member
-
-PI
-:   María del Mar Sánchez-Montoya
-
-Funder
-:   Red de Parques Nacionales
-
-Team
-:   Claudia Mediavilla (MSc student & researcher) and others
+[Team member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (MSc student and researcher) and others.]{.facts}
 :::
 :::
 
 ::: {.tile #sharepoint}
 ::: {.img .blank}
+<!-- TODO: photo -->
 :::
 ::: {.body}
 [SHAREPOINT · 2025–2027]{.code}
@@ -82,130 +62,86 @@ Team
 
 Field-based research in French Guiana combining network analysis with disease ecology.
 
-Role
-:   Team member
-
-PI
-:   Javier Pérez-Tris
-
-Funder
-:   CEBA
+[Team member. Led by Javier Pérez-Tris and funded by CEBA.]{.facts}
 :::
 :::
 
 :::
-
-::: {.head}
-[Past]{.kicker}
 
 ## Completed projects
-:::
 
 ::: {.project-list}
 
 ::: {.project #incise}
-[INCISE]{.code}
+[INCISE · 2022–2023]{.code}
 
 ### Integration of citizen science and standardised survey data
 
 Integration of citizen science and standardised survey data to study biodiversity dynamics. *Resigned after one year upon obtaining the UCM position.*
 
-::: {.meta}
-Role
-:   Principal investigator
-
-Years
-:   2022–2023
-
-Funder
-:   H2020-MSCA-COFUND UNA4CAREER
-:::
+[Principal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.]{.facts}
 :::
 
 ::: {.project #biopic}
-[BIOPIC]{.code}
+[BIOPIC · 2018–2023]{.code}
 
 ### Demography, dispersal and biotic interactions under global change
 
 Disentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.
 
-::: {.meta}
-Role
-:   Work package leader
-
-Years
-:   2018–2023
-
-PI
-:   Damaris Zurell
-
-Funder
-:   German Research Foundation (DFG)
-:::
+[Work package leader. Led by Damaris Zurell and funded by the German Research Foundation (DFG).]{.facts}
 :::
 
 ::: {.project #rangedyn}
-[RangeDyn]{.code}
+[RangeDyn · 2019–2021]{.code}
 
 ### From pattern towards process in forecasts of species range dynamics
 
 Moving from pattern towards process for improved forecasts of species range dynamics.
 
-::: {.meta}
-Role
-:   Core team
-
-Years
-:   2019–2021
-
-PI
-:   Damaris Zurell
-
-Funder
-:   DAAD
-:::
+[Core team. Led by Damaris Zurell and funded by the DAAD.]{.facts}
 :::
 
+::: {.project}
+[2017–2018]{.code}
+
+### Conservadurismo de nicho en poblaciones periféricas de aves {lang="es"}
+
+[Funded by a Proyecto de Investigación Santander-UCM.]{.facts}
 :::
 
-::: {.head}
-[Applied contracts]{.kicker}
+::: {.project}
+[2013–2017]{.code}
+
+### Conservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio {lang="es"}
+
+[Funded by the Ministerio de Ciencia e Innovación.]{.facts}
+:::
+
+:::
 
 ## Applied work on real conservation problems
-:::
 
 ::: {.project-list}
 
 ::: {.project}
-[Bat atlas]{.code}
+[Bat atlas · 2024–2025]{.code}
 
 ### Bat habitat modelling
 
 Spatial distribution models for the Spanish Bat Atlas.
 
-::: {.meta}
-Years
-:   2024–2025
-
-Client
-:   TRAGSA
-:::
+[Contract with TRAGSA.]{.facts}
 :::
 
 ::: {.project}
-[Black Stork]{.code}
+[Black Stork · 2017–2018]{.code}
 
 ### Black Stork demography
 
 Population dynamics modelling that informed the Spanish Red List assessment.
 
-::: {.meta}
-Years
-:   2017–2018
-
-Client
-:   Junta de Castilla y León
-:::
+[Contract with the Junta de Castilla y León.]{.facts}
 :::
 
 :::

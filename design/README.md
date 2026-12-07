@@ -1,120 +1,51 @@
-# Design previews
+# Design folder
 
-Two homepage directions for gfandos.com, as self-contained HTML files. Open
-either one directly in a browser — no build step, no Quarto needed.
+What is here after the clean-up of `BRIEF.md` section 12 (7 December 2026):
 
-| File | Direction | Register |
-|---|---|---|
-| `preview-lattice.html` | **Lattice** | Light, quiet, modelling-grid structure |
-| `preview-signal.html` | **Signal** | Dark, bioacoustic, high contrast |
+| Path | What it is |
+|---|---|
+| `BRIEF.md` | The design brief. Section 12 is the current one and supersedes earlier sections where they conflict. |
+| `sources/author-texts.md` | The author's own words (ORCID biography, old research pages). Pages may trim these and fix typos, nothing more. |
+| `sources/public-records.md` | Verified facts from ORCID and Zenodo: peer review, societies, funding, code and data. |
+| `tools/snap.sh` | Renders the site to `_preview/` and screenshots every page at 1440 and 390 px. |
+| `tools/derive-images.sh` | Makes downscaled WebP copies of photographs in `images/derived/`. |
+| `tools/crop-image.sh` | Crops and resizes one photograph to WebP. |
 
-Both use real content from the current site (projects, papers, affiliations).
-Neither is wired into the Quarto build yet — that comes once a direction is
-chosen.
+Publications and news are not written in the pages. They live in
+`data/publications.yml` and `data/news.yml` and reach the home page and
+`publications.qmd` through Quarto listings rendered by the EJS templates in
+`_templates/`. To add a paper or a news item, copy one YAML entry.
 
-## Lattice
+## Removed, and where to find it
 
-- **Ground** pale blue-grey `#eceff1`, taken from the sky in `images/banner.png`,
-  with slate ink `#16252d` rather than black.
-- **Type** Familjen Grotesk for headings over Literata for running text — the
-  inversion of the usual academic default (serif headings, sans body). DM Mono
-  carries data labels, sources and years.
-- **Structure** the page sits on a visible 56 px lattice, which is the grid a
-  distribution model actually works on. Sections use a left rail that holds
-  something true — the *data source* for each research line, the *year* for each
-  paper — instead of decorative numbering.
-- **Hero** as originally previewed: a dispersal kernel of simulated natal
-  dispersal trajectories drawn over the lattice. **Superseded** by
-  `BRIEF.md` section 10 (23 September 2026): the site's hero is now person
-  first — eyebrow, name, role line, motto, lede, identity links and a
-  rectangular portrait — with no lattice, no kernel and no Fig. 1 legend, and
-  a feathered landscape band (`images/derived/cabaneros-band-1800.webp`)
-  directly under it. `generate_kernel.py`, its `.part` outputs and
-  `_includes/hero-kernel.qmd` were removed; `_tpl_lattice.html` keeps an
-  empty `{{KERNEL}}` slot so `build.py` still runs. The current visual
-  reference for the home page is `preview-home-A-cabaneros.html`.
-- **Figures** every research line carries its own plot. See below.
+The earlier design previews (`preview-*.html`), the canvas figure system
+(`_figures.js`, `tools/export-figures.sh`), the Lattice preview template and
+its builder (`_tpl_lattice.html`, `build.py`), `commons-candidates.json`, and
+the schematic figures in `images/figures/` were deleted in the section 12
+pass. They are all in git history: check out commit `351453a` to see them,
+for example `git show 351453a:design/preview-home-E-projects.html`.
 
-## The figure system
+## Tools: requirements
 
-`_figures.js` draws five figures on canvas from a fixed seed, so the page looks
-the same on every load. They share one colour ramp (slate → teal → olive →
-ochre → pale), which is also where the page's accent colours come from, so the
-figures and the interface read as one system.
+All three tools need headless Chromium and Playwright:
 
-| `data-fig` | Figure | Used for |
-|---|---|---|
-| `kernel` | Log-normal dispersal kernel, linear distance axis, tail past 100 km shaded | Movement and dispersal |
-| `sdm` | Habitat suitability surface with occurrence records and a colourbar | Monitoring and modelling |
-| `range` | Occupied area against a projected contour | Conservation and global change |
-| `acoustic` | Spectrogram of a dawn chorus, frequency against time | Field technology |
-| `strip` | Landscape permeability surface, full-bleed divider | No longer used or exported (BRIEF.md section 10); kept in `_figures.js` only |
+- `snap.sh` drives Chromium through the Node Playwright package. It expects
+  the global install under `/opt/node22/lib/node_modules` (override with
+  `NODE_PATH`) and the browsers under `/opt/pw-browsers` (override with
+  `PLAYWRIGHT_BROWSERS_PATH`). It also needs Quarto.
+- `derive-images.sh` and `crop-image.sh` call the Chromium binary from the
+  same Playwright browser install directly (`/opt/pw-browsers/chromium`, or
+  the first `chromium-*/chrome-linux*/chrome` found there; override with
+  `CHROME=/path/to/chrome`). They resize on a canvas because the environment
+  has no PIL or ImageMagick.
 
-The kernel is drawn on a **linear** distance axis on purpose: on a log axis a
-log-normal is symmetric, so the heavy tail — the thing the figure exists to
-show — disappears.
+Originals under `images/` are never modified; derived copies go to
+`images/derived/`.
 
-**These are schematics, and every caption says so.** They are not fitted to
-data and carry no numbers that could be read as results. They are placeholders
-in the strongest sense: each one should be replaced by a real figure from the
-corresponding paper. To swap one in, replace the `<canvas data-fig="...">` with
-an `<img>`; the surrounding markup and captions stay as they are.
+## Screenshots
 
-The fourth research row (monitoring) on the site now carries a photograph
-rather than the `acoustic` schematic: `images/derived/audiomoth-fig-1200.webp`,
-with a factual caption and no "Schematic." label. The `acoustic` figure
-remains exported for the research subpages.
-
-## Signal
-
-- **Ground** deep blue-green `#0a1418`, the floor colour of a spectrogram, with
-  a teal→gold data ramp used for accents so the accent colour comes out of the
-  same ramp as the graphic.
-- **Type** Syne at display sizes (wide, high-contrast), Archivo for text, Azeret
-  Mono for data.
-- **Structure** asymmetric: section titles hang in the left third, content runs
-  in the right two-thirds. A vertical wordmark rail runs down the left edge on
-  wide screens. Publications are a dense index with the year flush right.
-- **Hero** a synthetic spectrogram drawn on canvas from a seeded signal — the
-  view an AudioMoth gives you of a dawn chorus. Labelled as synthetic in the
-  page.
-
-## What was deliberately avoided
-
-The current site reads as template output, and so do most of the obvious
-alternatives. Specifically excluded from both directions:
-
-- Bootstrap/Quarto default chrome: rounded cards with a soft shadow and a
-  `translateY(-2px)` lift on hover, the round avatar, the three-column
-  "What I Do" grid.
-- The current AI-design house style: warm cream `#F4F1EA` grounds with a serif
-  display and a terracotta accent; near-black with a single acid-green accent;
-  Inter and Space Grotesk; emoji as section markers; `01 / 02 / 03` numbering
-  on things that are not a sequence; everything centred.
-- Invented figures. No publication counts, no "records analysed" statistics, no
-  fitted curves. Both hero graphics are generated from seeded synthetic signals
-  and say so on the page.
-
-## Regenerating
-
-```sh
-python3 design/build.py
-```
-
-`preview-signal.html` is hand-maintained and self-contained; only the Lattice
-preview is assembled from a template. The home-page drafts
-(`preview-home-*.html`, `preview-bands.html`, `preview-hero-options.html`)
-are hand-maintained snapshots of the decision in `BRIEF.md` section 10 and
-are not rebuilt.
-
-Site figures: `tools/export-figures.sh images/figures webp` exports `kernel`,
-`sdm`, `range` and `acoustic`. Photographs are downscaled with
-`tools/derive-images.sh` and cropped with `tools/crop-image.sh` into
-`images/derived/`; originals under `images/` are never modified.
-
-Screenshots: `tools/snap.sh <outdir>` renders to `_preview/` and shoots six
-pages at 1440 and 390 px. Capture runs through Playwright (the global install
-under `/opt/node22`, driving the Chromium in `/opt/pw-browsers`), one load per
-page, full-page, after fonts and images settle; it fails if fonts do not load,
-if a page scrolls horizontally, or if the footer does not end at the document
-bottom. `design/snaps/` is git-ignored.
+`tools/snap.sh <outdir>` renders to `_preview/` (never to `docs/`) and shoots
+the pages listed in its `PAGES` array at 1440 and 390 px, one load per page,
+full-page, after fonts and images settle. It fails if the web fonts do not
+load, if a page scrolls horizontally, or if the footer does not end at the
+bottom of the document. `design/snaps/` is git-ignored.

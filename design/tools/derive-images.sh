@@ -6,11 +6,12 @@
 #
 # The originals under images/ are never modified (design/BRIEF.md section 2);
 # derived copies go to images/derived/. Resizing goes through headless Chromium
-# (draw the image on a canvas, toDataURL('image/webp', 0.85)), the same route
-# as export-figures.sh, since the environment has no PIL or ImageMagick.
+# (draw the image on a canvas, toDataURL('image/webp', 0.85)), since the
+# environment has no PIL or ImageMagick.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-CHROME=/opt/pw-browsers/chromium-1194/chrome-linux/chrome
+# Headless Chromium from the Playwright install; override with CHROME=/path/to/chrome.
+CHROME="${CHROME:-$(ls -d /opt/pw-browsers/chromium /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -n1)}"
 
 derive() {
   local src="$1" dst="$2" w="$3" tmp

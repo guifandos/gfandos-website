@@ -40,7 +40,8 @@ const path = require('path');
 const fs = require('fs');
 const os = require('os');
 const ROOT = process.env.ROOT, OUT = process.env.OUT;
-const PAGES = ['index', 'research/index', 'publications', 'people', 'projects/index', 'teaching'];
+const PAGES = ['index', 'research/index', 'research/conservation', 'research/forecasting', 'research/intraspecific',
+                 'research/dispersal', 'publications', 'code', 'people', 'projects/index', 'teaching', 'outreach'];
 const WIDTHS = [1440, 390];
 
 (async () => {
