@@ -59,14 +59,22 @@ page-layout: full
 ## Former students
 
 <!--
-  TODO (author): complete the list of former students from the ANECA folder
-  (names, level, institution, year). Counts from the December 2026 CVA.
+  Only supervisions certified by the Secretaría Académica of the Facultad de
+  Ciencias Biológicas (UCM) are listed here, with the academic year and the
+  degree. Grades and thesis titles are deliberately left out: they are
+  personal data and add nothing on a public page.
+  TODO (author): the co-supervisions at Humboldt University and Potsdam
+  (2018-2022) have no certificate and are not listed. Add them if you want
+  them on the site.
+  TODO (author): the year of Diego Batallas's defence is not recorded in the
+  ANECA folder; add it if you want it stated.
 -->
 
-I have supervised eight MSc and five BSc theses, and was the academic tutor of Diego Batallas's PhD (UCM, defended 2026). Some highlights:
+**MSc theses, Universidad Complutense de Madrid.** Jacira João Capamba (2013-14) and Alejandra Zarzo Arias (2014-15), MSc in Conservation Biology. Raquel Iglesias García (2022-23), Raúl Contreras Martín (2023-24), Luis Sánchez Valverde, Alejandro Redondo Tomás, Juan Javier Román Crespo and Elena Herrero Esteban (2024-25), MSc in Zoology.
 
-- **Maria Pratzer** (BSc, Humboldt University): Large carnivore range expansion. Published in *Diversity and Distributions* (2023).
-- **Leon Nill** (BSc, Humboldt University): Landscape permeability for carnivores. Published in *Diversity and Distributions* (2023).
+**BSc theses, Biology degree, Universidad Complutense de Madrid.** Claudia Mediavilla Bailo (2022-23), Ángela Laín Losas (2023-24), Jaime González Alburquerque and Marcos de la Peña Blas (2024-25).
+
+**PhD, academic tutor.** Diego Batallas, Universidad Complutense de Madrid.
 
 ## People I work with regularly
 
