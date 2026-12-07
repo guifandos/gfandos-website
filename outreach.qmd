@@ -6,16 +6,25 @@ toc: true
 
 ## Field technology
 
-I'm fascinated by how new technology can transform ecological research. Currently I'm working with:
+<!--
+  TODO (author): trimmed from your text (a79b017:outreach.qmd). Cut: "I'm
+  fascinated by how new technology can transform ecological research.
+  Currently I'm working with:", "There's something exciting about checking
+  SD cards and discovering what walked past while you weren't there.",
+  "Passive acoustic monitoring opens up possibilities for studying species
+  that are hard to detect visually." and "I enjoy sharing science beyond
+  academic circles." The bold "Camera trapping:" and "Bioacoustics:" leads
+  became plain sentences. Restore anything you want.
+-->
 
-**Camera trapping**: Deploying camera trap networks in Mediterranean ecosystems as part of the [RIMed-Fauna](projects/remined.qmd) project. There's something exciting about checking SD cards and discovering what walked past while you weren't there.
+Camera trap networks in Mediterranean ecosystems, as part of the [RIMed-Fauna](projects/remined.qmd) project.
 
-**Bioacoustics**: Collaborating with [Raúl Bonal](https://scholar.google.es/citations?user=xKxS6YIAAAAJ) on AudioMoth deployments for acoustic wildlife monitoring. Passive acoustic monitoring opens up possibilities for studying species that are hard to detect visually.
+AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https://scholar.google.es/citations?user=xKxS6YIAAAAJ).
 
 
 ## Science communication
 
-I enjoy sharing science beyond academic circles. I've participated in public engagement events like **Pint of Science** (as speaker in Berlin and co-coordinator in Potsdam) and **La Noche de los Investigadores**, where I've run workshops on bat ecology and camera trapping.
+I've participated in public engagement events like **Pint of Science** (as speaker in Berlin and co-coordinator in Potsdam) and **La Noche de los Investigadores**, where I've run workshops on bat ecology and camera trapping.
 
 ::: {.banner}
 <!-- images/derived/outreach-field-1400.webp is a downscaled copy of
@@ -36,10 +45,10 @@ I serve as **Editor for Ardeola**, the scientific journal of the Spanish Ornitho
 
 Beyond current projects, I've participated in expeditions in:
 
-- **French Guiana**: Rainforest bird communities (CEBA projects)
-- **Honduras**: Small mammal research with Operation Wallacea
-- **Costa Rica**: Mammal ecology at La Selva Biological Station
-- **Spain & Morocco**: Various bird monitoring projects
+- French Guiana: Rainforest bird communities (CEBA projects)
+- Honduras: Small mammal research with Operation Wallacea
+- Costa Rica: Mammal ecology at La Selva Biological Station
+- Spain & Morocco: Various bird monitoring projects
 
 
 ## Open science

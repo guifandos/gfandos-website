@@ -53,7 +53,6 @@ Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Un
 [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)
 [ORCID](https://orcid.org/0000-0003-1579-9444)
 [GitHub](https://github.com/guifandos)
-[Prospective students](people.qmd#prospective-students)
 :::
 :::
 
@@ -162,7 +161,8 @@ This project synthesises intraspecific dispersal variation using European bird r
 
 ### [Wildlife in Mediterranean river ecosystems](projects/remined.qmd)
 
-Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability?
+Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.
+<!-- TODO (author): question "How does terrestrial wildlife cope with this variability?" cut from your text (a79b017:projects/index.qmd). Restore if you want it. -->
 
 [Team member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.]{.facts}
 :::

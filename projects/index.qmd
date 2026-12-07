@@ -16,7 +16,15 @@ page-layout: full
   project.
 -->
 
-## Funded work in progress
+<!--
+  TODO (author): to keep each tile to one factual sentence, these questions
+  from your text (a79b017:projects/index.qmd) were cut: "Why do individuals
+  of the same species disperse so differently?" (INTRADISP) and "How does
+  terrestrial wildlife cope with this variability, and how will climate
+  change affect these dynamics?" (RIMed-Fauna). Restore them if you want.
+-->
+
+## Current projects
 
 ::: {.tiles}
 
@@ -29,7 +37,7 @@ page-layout: full
 
 ### [Intraspecific dispersal variation in European birds](intradisp.qmd)
 
-Why do individuals of the same species disperse so differently? This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
+This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
 [Principal investigator. Hosted at UCM. Team: David Notario (MSc student and researcher), with collaborators at Potsdam University and the BTO.]{.facts}
 :::
@@ -44,7 +52,7 @@ Why do individuals of the same species disperse so differently? This project syn
 
 ### [Wildlife in Mediterranean river ecosystems](remined.qmd)
 
-Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability, and how will climate change affect these dynamics?
+Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.
 
 [Team member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (MSc student and researcher) and others.]{.facts}
 :::
@@ -119,7 +127,7 @@ Moving from pattern towards process for improved forecasts of species range dyna
 
 :::
 
-## Applied work on real conservation problems
+## Applied projects
 
 ::: {.project-list}
 
