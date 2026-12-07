@@ -1,6 +1,5 @@
 ---
 title: "People"
-subtitle: "Team members and collaborators"
 description: "Current and past team members, PhD and MSc students, and key collaborators in quantitative ecology and movement research."
 toc: false
 page-layout: full

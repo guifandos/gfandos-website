@@ -72,7 +72,7 @@ website:
         href: mailto:gfandos@ucm.es
         aria-label: Email
 
-  # Footer: three columns (address, elsewhere, fine print; BRIEF.md section 5).
+  # Footer: three columns (address, links, fine print; BRIEF.md section 5).
   # The UCM logo file (images/logos/ucm.svg) is a PNG with an .svg extension
   # and did not render; it is left out rather than re-encoded.
   page-footer:
@@ -83,14 +83,12 @@ website:
       C/ José Antonio Novais 12, 28040 Madrid, Spain\
       [gfandos@ucm.es](mailto:gfandos@ucm.es)
     center: |
-      **Elsewhere**\
+      **Links**\
       [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)\
       [ORCID 0000-0003-1579-9444](https://orcid.org/0000-0003-1579-9444)\
       [GitHub](https://github.com/guifandos) · [Zenodo](https://zenodo.org/search?q=fandos)\
       [UCM profile](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
     right: |
-      Open science: code and data for papers on GitHub, archived on Zenodo.
-
       © 2026 Guillermo Fandos · Made with [Quarto](https://quarto.org/)
 
   sidebar: false

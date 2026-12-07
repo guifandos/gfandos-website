@@ -5,3 +5,8 @@ _preview/
 design/snaps/
 
 **/*.quarto_ipynb
+
+# Stray root renders (the site renders to docs/; previews to _preview/)
+/site_libs/
+/*.html
+/index-listing.json
