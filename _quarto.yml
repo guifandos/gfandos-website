@@ -26,6 +26,7 @@ website:
 
   # Navigation
   navbar:
+    collapse-below: xl   # nine items: use the menu button below 1200 px
     # colours come from styles/lattice.scss ($navbar-bg / $navbar-fg)
     # TODO: add a logo file (navbar: logo:) or leave the wordmark as is
     left:
@@ -54,7 +55,7 @@ website:
         href: code.qmd
       - text: "Teaching"
         href: teaching.qmd
-      - text: "Outreach"
+      - text: "Transfer"
         href: outreach.qmd
     right:
       - icon: github

@@ -11,7 +11,7 @@
     "href": "teaching.html#current-courses-ucm",
     "title": "Teaching",
     "section": "Current courses (UCM)",
-    "text": "Current courses (UCM)\n\n\nGraduate\nMaster in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMaster in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nContinuing Education\nBioinformatics in Biodiversity, Ecology and Evolution: I coordinated this expert-level course (150h, 2024–25), which introduces biologists to computational tools for ecological and evolutionary analysis.\n\n\nDoctoral school\nIntroduction to R programming, UCM doctoral school."
+    "text": "Current courses (UCM)\n\n\nGraduate\nMaster in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMaster in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nContinuing Education\nBioinformatics in Biodiversity, Ecology and Evolution: I coordinated this expert-level course (150h, 2024–25), which introduces biologists to computational tools for ecological and evolutionary analysis.\n\n\nDoctoral school\nIntroduction to R programming (20 h), UCM doctoral school."
   },
   {
     "objectID": "teaching.html#earlier-teaching",
@@ -25,7 +25,7 @@
     "href": "teaching.html#workshops-and-training-courses",
     "title": "Teaching",
     "section": "Workshops and training courses",
-    "text": "Workshops and training courses\n\n2026 Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor).\n2026 Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).\n2025 Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).\n2023 Symposium on movement ecology, XVI AEET Congress (coordinator).\n2022 Renewable energies and animal movement, Elche (co-organiser, one week).\n2019 First RangeShiftR workshop, Berlin (organiser, one week).\n2019 Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).\n2016 Bird species distribution models with ring-recovery data, UCM (30 h)."
+    "text": "Workshops and training courses\n\n2026 Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; materials).\n2026 Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).\n2025 Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).\n2023 Symposium on movement ecology, XVI AEET Congress (coordinator).\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online (video, materials).\n2022 Renewable energies and animal movement, Elche (co-organiser, one week).\n2019 First RangeShiftR workshop, Berlin (organiser, one week).\n2019 Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).\n2016 Bird species distribution models with ring-recovery data, UCM (30 h)."
   },
   {
     "objectID": "teaching.html#teaching-materials",
@@ -261,42 +261,56 @@
   {
     "objectID": "outreach.html",
     "href": "outreach.html",
-    "title": "Outreach & Field Technology",
+    "title": "Transfer & outreach",
     "section": "",
-    "text": "Camera trap networks in Mediterranean ecosystems, as part of the RIMed-Fauna project.\nAudioMoth deployments for acoustic wildlife monitoring, with Raúl Bonal."
+    "text": "2024 Improving biodiversity predictions in a rapidly changing world. Research seminar, Museo Nacional de Ciencias Naturales (MNCN-CSIC), Madrid.\n\n\n\n2024 Data and modelling challenges for biodiversity dynamic predictions. European Ecological Forecasting Initiative seminar series (online).\n\n\n\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación (in Spanish). Seminar of the AEET Ecoinformatics working group; materials on Zenodo."
+  },
+  {
+    "objectID": "outreach.html#recorded-talks",
+    "href": "outreach.html#recorded-talks",
+    "title": "Transfer & outreach",
+    "section": "",
+    "text": "2024 Improving biodiversity predictions in a rapidly changing world. Research seminar, Museo Nacional de Ciencias Naturales (MNCN-CSIC), Madrid.\n\n\n\n2024 Data and modelling challenges for biodiversity dynamic predictions. European Ecological Forecasting Initiative seminar series (online).\n\n\n\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación (in Spanish). Seminar of the AEET Ecoinformatics working group; materials on Zenodo."
+  },
+  {
+    "objectID": "outreach.html#knowledge-transfer",
+    "href": "outreach.html#knowledge-transfer",
+    "title": "Transfer & outreach",
+    "section": "Knowledge transfer",
+    "text": "Knowledge transfer\n\nThe reporting protocol for species distribution models I co-authored, and whose web application I co-developed, is in the author guidelines of Ecography and Diversity and Distributions and is cited in the IUCN guidelines for identifying Key Biodiversity Areas.\nDistribution models for the 29 species of the Atlas and Red Book of the Bats of Spain (SECEMU), delivered to the Ministry for the Ecological Transition in 2026 (BATMOD, contract with CREAF).\nAn analysis of black stork breeding success for Saloro S.L. and the Junta de Castilla y León that informed the species’ assessment in the Red Book of the Birds of Spain (2021).\nEditor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife), for which I wrote one chapter and edited others.\nTraining in camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN), 2026."
   },
   {
     "objectID": "outreach.html#field-technology",
     "href": "outreach.html#field-technology",
-    "title": "Outreach & Field Technology",
-    "section": "",
-    "text": "Camera trap networks in Mediterranean ecosystems, as part of the RIMed-Fauna project.\nAudioMoth deployments for acoustic wildlife monitoring, with Raúl Bonal."
+    "title": "Transfer & outreach",
+    "section": "Field technology",
+    "text": "Field technology\n\nCamera trap networks in Mediterranean ecosystems, as part of the RIMed-Fauna project.\nAudioMoth deployments for acoustic wildlife monitoring, with Raúl Bonal."
   },
   {
     "objectID": "outreach.html#science-communication",
     "href": "outreach.html#science-communication",
-    "title": "Outreach & Field Technology",
+    "title": "Transfer & outreach",
     "section": "Science communication",
-    "text": "Science communication\nI’ve participated in public engagement events like Pint of Science (as speaker in Berlin and co-coordinator in Potsdam) and La Noche de los Investigadores, where I’ve run workshops on bat ecology and camera trapping.\n\n\n\n\n\nBirdwatching session during a field course.\n\n\n\nI’m also an active contributor and reviewer for eBird, helping maintain data quality for one of the largest citizen science projects in the world."
+    "text": "Science communication\nI’ve participated in public engagement events like Pint of Science (as speaker in Berlin and co-coordinator in Potsdam) and La Noche de los Investigadores, where I’ve run workshops on bat ecology and camera trapping.\n\n2024 Invited talk on predicting biodiversity, eMallorca Experience forum; coverage in Der Tagesspiegel and El País.\n2020–2021 Pint of Science Potsdam (co-coordinator).\n2019 Pint of Science Berlin, RangeShifter session (speaker).\n2013–2017 European Researchers’ Night: camera-trap and bat workshops.\n\n\n\n\n\n\nBirdwatching session during a field course.\n\n\n\nI’m also an active contributor and reviewer for eBird, helping maintain data quality for one of the largest citizen science projects in the world."
   },
   {
     "objectID": "outreach.html#editorial-work",
     "href": "outreach.html#editorial-work",
-    "title": "Outreach & Field Technology",
+    "title": "Transfer & outreach",
     "section": "Editorial work",
-    "text": "Editorial work\nI serve as Editor for Ardeola, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife). I also regularly review manuscripts for journals across ecology and conservation."
+    "text": "Editorial work\nI serve as Editor for Ardeola, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife), and since 2026 as Subject Editor for Ecography. I also regularly review manuscripts for journals across ecology and conservation."
   },
   {
     "objectID": "outreach.html#field-experience",
     "href": "outreach.html#field-experience",
-    "title": "Outreach & Field Technology",
+    "title": "Transfer & outreach",
     "section": "Field experience",
     "text": "Field experience\nBeyond current projects, I’ve participated in expeditions in:\n\nFrench Guiana: Rainforest bird communities (CEBA projects)\nHonduras: Small mammal research with Operation Wallacea\nCosta Rica: Mammal ecology at La Selva Biological Station\nSpain & Morocco: Various bird monitoring projects"
   },
   {
     "objectID": "outreach.html#open-science",
     "href": "outreach.html#open-science",
-    "title": "Outreach & Field Technology",
+    "title": "Transfer & outreach",
     "section": "Open science",
     "text": "Open science\nI’m committed to making research reproducible. Code and data for my papers are available on GitHub and archived on Zenodo."
   },

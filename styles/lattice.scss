@@ -360,3 +360,13 @@ footer.footer .nav-footer {
     &:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   }
 }
+
+// Recorded talks (outreach.qmd): responsive 16:9 YouTube embeds.
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px; margin: 8px 0 32px; }
+.video {
+  iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 1px solid var(--rule); background: var(--paper); }
+  p { margin: 10px 0 0; font-size: .92rem; }
+}
+
+// Keep each navbar label on one line ("Code & data").
+.navbar .nav-link, .navbar-title { white-space: nowrap; }
