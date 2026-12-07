@@ -19,13 +19,7 @@ listing:
     max-items: 5
 ---
 
-<!--
-  JSON-LD Person schema for search engines. Every value here must match
-  something that is on the site: the role line and the links in the hero,
-  the profile in the footer, and the four research themes. worksFor and
-  alumniOf are both UCM: he works there now and did the PhD there. The
-  Humboldt years were a research post, not a degree, so they are not here.
--->
+<!-- Person schema. Keep every value matching the hero, the footer and the research themes. -->
 
 ```{=html}
 <script type="application/ld+json">
