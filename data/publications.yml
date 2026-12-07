@@ -2,8 +2,15 @@
 #
 # Built from the public ORCID record 0000-0003-1579-9444 and Crossref
 # metadata (December 2026). To add a paper, copy one entry and edit it.
-# `selected: true` puts a paper on the home page. `type` is article or
-# preprint. Preprints that later appeared as articles are left out.
+# `selected: true` puts a paper on the home page. `type` is article,
+# chapter or preprint. Preprints that later appeared as articles are left out.
+- title: Anillamiento como fuente de información
+  authors: Fandos G, Leal A, Gordo Ó, Astudillo C, Del Moral JC
+  year: 2026
+  date: '2026-10-13'
+  journal: 'In: SEO/BirdLife (Gordo Ó, Morollón S, Del Moral JC, eds.) Atlas de migración: comportamiento espacial y dinámica temporal de las aves en España. SEO/BirdLife, Madrid'
+  doi: 10.31170/0112
+  type: chapter
 - title: Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population
   authors: Iglesias-Donoso A, Fandos G, Caballero-Díaz C, Megía-Palma R, Barrientos R
   year: 2026
