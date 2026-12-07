@@ -163,7 +163,7 @@ Mechanistic forecasts of range dynamics for Iberian steppe birds, built from ind
 
 This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
-[Principal investigator. Hosted at UCM, with Potsdam University and the BTO.]{.facts}
+[Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes).]{.facts}
 :::
 :::
 

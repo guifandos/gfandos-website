@@ -20,16 +20,18 @@ INTRADISP uses the EURING ring-recovery database to quantify intraspecific dispe
 - What environmental and individual factors predict this variation?
 - Can we build dispersal models that account for context-dependence?
 
+So far we have estimated dispersal kernels for 828 populations of 153 species. Populations of the same species differ consistently, and the differences are spatially structured (manuscript in preparation).
+
 ## Team
 
 - **Guillermo Fandos** (PI)
-- **David Notario Rincón** (MSc student & researcher)
+- **David Notario Rincón** (PhD student)
 - **Rafael Barrientos** (co-supervisor)
 - Collaborators: Damaris Zurell (Potsdam), Rob Robinson (BTO)
 
 ## Funding
 
-UCM Doctores Emergentes (PR17/24), 2024-2026.
+Universidad Complutense de Madrid, Doctores Emergentes (PR17/24), 2025–2026.
 
 ## Related Work
 
