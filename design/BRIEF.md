@@ -400,3 +400,112 @@ Past and applied projects keep the existing rail rows.
 
 **Credits block** gains: `Project tile: Salto del Gitano and the Tajo,
 Parque Nacional de Monfragüe, photo Guillermo Fandos.`
+
+## 12. De-AI, real content, maintainability (decided 7 December 2026)
+
+Supersedes §3, §4, §10 and §11 where they conflict. Goal: the site must
+read as made by a researcher, not as a Claude design. Less design, more of
+the author's own material. Sources: `design/sources/author-texts.md`
+(the author's own words), `design/sources/public-records.md` (verified
+facts), `data/publications.yml`, `data/news.yml`. Use nothing else; invent
+nothing. No CV anywhere (the author declined).
+
+### 12.1 Remove the Claude look
+- **Mono only for data**: DM Mono stays for years, dates, DOIs and the
+  project code line. Remove every mono uppercase letter-spaced kicker and
+  eyebrow (Research, Themes, Projects, Photographs, the department line
+  above the name, Data/Themes rails). Section titles are plain h2.
+- **Hero**: name (h1); role line `Quantitative ecologist · Assistant
+  Professor`; lede = the author's ORCID sentence, trimmed only for length:
+  "My main research line focuses on better understanding the ecological
+  processes that drive the distribution and abundance of animal populations
+  in space and time, by coupling field observations with computational
+  approaches based on big datasets, complex statistical models and
+  reproducible workflows." then "Assistant Professor in the Department of
+  Biodiversity, Ecology and Evolution, Universidad Complutense de Madrid.";
+  identity links (email · Google Scholar · ORCID · GitHub); portrait as
+  now. **No motto, no coloured left rule, no eyebrow.**
+- **No schematic figures anywhere.** Delete the kernel/sdm/range figures
+  from every page and delete `images/figures/`. A research line without a
+  real image has no image. Delete `design/_figures.js`,
+  `design/tools/export-figures.sh`, `design/_tpl_lattice.html`,
+  `design/build.py` and all `design/preview-*.html` and
+  `design/commons-candidates.json` (recoverable from git history at
+  351453a; say so in design/README.md).
+- **No rails on the research rows.** Each line is a title (link), one
+  paragraph, and, only where a real photo exists, the photo.
+- **Projects tiles stay** (§11), but the metadata `dl` becomes one plain
+  sentence, e.g. "Principal investigator. Hosted at UCM, with Potsdam
+  University and the BTO." Keep the mono code line.
+- **Credits**: the "Photographs" block goes. One plain line at the very
+  end of the home page: "Landscape: Sierras de Cabañeros, photo FrDr,
+  CC BY-SA 4.0 (Wikimedia Commons). Other photos by Guillermo Fandos." with
+  FrDr linking to the Commons file page. The CC BY-SA credit is mandatory.
+- **Copy rules for anything an agent writes** (labels, link text, alt
+  text): plain, short, no em dashes, no aphorisms, no "not X but Y".
+
+### 12.2 Home page, top to bottom
+1. Hero (12.1). 2. Cabañeros band as now.
+3. **Research**: h2 "Research"; intro = author's sentence "I like to apply
+   a hierarchical approach ranging from years to decades, from field plots
+   to entire continents, and from individuals to populations, species and
+   communities." Then the author's **four themes**, in his order, each with
+   his own text trimmed to 2–3 sentences (fix typos only):
+   - Biodiversity conservation and global change → research/conservation.qmd
+   - Improving biodiversity monitoring and modelling → research/forecasting.qmd,
+     with the AudioMoth photo and caption "Deploying an AudioMoth acoustic
+     recorder on an almond tree."
+   - Intraspecific variation and population dynamics → research/intraspecific.qmd (new)
+   - Animal movement in dynamic landscapes → research/dispersal.qmd
+4. Projects band with tiles (§11, adjusted by 12.1).
+5. **Selected publications**: a Quarto listing of `data/publications.yml`
+   filtered to `selected: true`, newest first, year in mono on the left;
+   link "All publications".
+6. **News**: a Quarto listing of `data/news.yml`, latest five, `when` in
+   mono on the left, `text` rendered as Markdown.
+7. **Service** (new, short, Damaris Zurell style): "Peer review for"
+   followed by the eight journals as one comma-separated line, and
+   "Member of" followed by the six societies, both from
+   public-records.md. No counts.
+8. Credit line (12.1).
+
+### 12.3 Other pages
+- **research/index.qmd**: the four themes with the author's full old-site
+  text (lightly trimmed, typos fixed, citations kept as written), each
+  linking to its subpage; drop the old "Approach"/"Collaborators" copy
+  only if it duplicates; keep collaborators.
+- **research/conservation.qmd, forecasting.qmd, dispersal.qmd**: titles
+  become the author's theme names; replace the opening text with his
+  old-site text for that theme; keep any existing factual lists
+  (publications by theme should link to publications.qmd instead of
+  repeating citations by hand). **research/intraspecific.qmd** is new,
+  built from his old-site text. Navbar Research menu: Overview + the four
+  themes with the same names.
+- **publications.qmd**: the full listing of `data/publications.yml`
+  grouped or sorted by year, articles first then a "Preprints" section;
+  links to Google Scholar and ORCID kept. No hand-written entries.
+- **code.qmd (new, navbar "Code & data")**: the lists in
+  public-records.md under "Code and data", with DOIs and GitHub links;
+  short plain intro: "Code and data for my papers are archived on Zenodo
+  and Dryad. Most of the code lives on GitHub." Link to
+  github.com/guifandos.
+- **teaching.qmd**: add "Teaching materials" with the two AEET items.
+- **projects/index.qmd**: add the two missing completed projects from
+  public-records.md (title, funder, years; no role, since none is
+  recorded). Keep site years for INCISE and INTRADISP.
+- **people.qmd**: unchanged apart from removing mono kickers; photo slots
+  stay empty with their TODO comments.
+
+### 12.4 Maintainability
+- Publications and news come only from `data/*.yml` through Quarto
+  listings with small EJS templates in `_templates/`. Adding a paper or a
+  news item = copying one YAML entry. The home page and the publications
+  page read the same file. Bold the author's surname in author strings in
+  the template, not in the data.
+- Reduce `styles/lattice.scss`: delete every rule no page uses after this
+  pass (rails, figure panels, strip, credits block, kickers, motto, hero
+  eyebrow). Target well under 500 lines. Avoid styling Quarto internals
+  where a plain class does the job.
+- Keep `design/tools/snap.sh`, `crop-image.sh`, `derive-images.sh` and
+  document in design/README.md that they need headless Chromium and
+  Playwright.
