@@ -48,6 +48,8 @@ Using individual marking, and an array of state-of-the-art methodologies such as
   trimmed from the collaborators sentence. Restore anything you want.
 -->
 
-Code and data for my papers are listed on the [Code & data](../code.qmd) page, kept on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
+## Collaborators
 
 I work regularly with researchers at Potsdam University (Germany), the British Trust for Ornithology (UK) and the Swiss Ornithological Institute. See the [People](../people.qmd) page.
+
+Code and data for my papers are listed on the [Code & data](../code.qmd) page, kept on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).

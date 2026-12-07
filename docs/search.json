@@ -4,7 +4,7 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Teaching is one of the most rewarding parts of my job. There’s something deeply satisfying about watching a student go from “I don’t understand R” to confidently analysing their own data, or seeing a field course spark someone’s passion for ecology.\nI believe in learning by doing, whether that means getting your hands dirty in the field or wrestling with real datasets in R. Theory matters, but it sticks better when you’ve experienced the messiness of actual ecological data."
+    "text": "Teaching is one of the most rewarding parts of my job. I believe in learning by doing, whether that means getting your hands dirty in the field or wrestling with real datasets in R."
   },
   {
     "objectID": "teaching.html#current-courses-ucm",
@@ -18,238 +18,84 @@
     "href": "teaching.html#teaching-materials",
     "title": "Teaching",
     "section": "Teaching materials",
-    "text": "Teaching materials\n\nQuantitative Conservation Biogeography: MSc course co-developed with Damaris Zurell at Potsdam University"
+    "text": "Teaching materials\n\nQuantitative Conservation Biogeography: MSc course co-developed with Damaris Zurell at Potsdam University\nSeminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación (Zenodo, 2026)\nPipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET (Zenodo, 2026)"
   },
   {
-    "objectID": "research/forecasting.html",
-    "href": "research/forecasting.html",
-    "title": "Biodiversity Forecasting",
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
     "section": "",
-    "text": "Schematic. Habitat suitability surface with occurrence records. Records cluster where people look, not only where the species is. Not fitted to data.\nClimate change is reshuffling species distributions worldwide. To respond effectively, we need to anticipate these changes, but our predictions are only as good as our models. I work on making species distribution models more reliable by building in ecological realism."
+    "text": "My main research line focuses on better understanding the ecological processes that drive the distribution and abundance of animal populations in space and time, by coupling field observations with computational approaches based on big datasets (both researcher-collected and citizen science), complex statistical models, and reproducible workflows. My experiences are multifaceted, yet they come together under my overarching career goal: advance into a more reliable predictive ecology and, as a consequence, provide critical knowledge to support better biodiversity conservation. I like to apply a hierarchical approach ranging from years to decades, from field plots to entire continents, and from individuals to populations, species and communities. I do this by developing and/or applying biologically realistic statistical models to data collected on individuals, populations and communities. My main lines of research are encompassed by the four overlapping themes below."
   },
   {
-    "objectID": "research/forecasting.html#the-limitation-of-correlative-models",
-    "href": "research/forecasting.html#the-limitation-of-correlative-models",
-    "title": "Biodiversity Forecasting",
-    "section": "The Limitation of Correlative Models",
-    "text": "The Limitation of Correlative Models\nMost species distribution models work by correlating where species occur with environmental conditions, then projecting to future climates. This works reasonably well for some purposes, but it misses crucial dynamics: Can the species actually disperse to newly suitable areas? Will populations persist through bad years? How do interactions with other species constrain distributions?"
+    "objectID": "research/index.html#biodiversity-conservation-and-global-change",
+    "href": "research/index.html#biodiversity-conservation-and-global-change",
+    "title": "Research",
+    "section": "Biodiversity conservation and global change",
+    "text": "Biodiversity conservation and global change\nHabitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.\nTherefore, an important tool for my research is the use of species distribution models (‘SDM’), and their use as a decision-support tool in conservation. I develop these SDMs by combining species distributions, environmental data, Geographic Information Systems (GIS) as well as different modelling approaches and across different spatial scales. Much of my research aims to identify the climate and anthropogenic factors that are responsible for observed variations in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling methods to understand better the seasonal drivers of migratory bird distribution (Fandos and Tellería et al. 2017; Fandos and Tellería 2020), and the effect of climate change on the distribution of different bird species (Tellería et al. 2016, Tellería et al. 2020b). Besides, integrating genetic data with these distribution models allowed me to investigate the evolutionary and ecological processes that shape birds’ ecological niches across multiple species (Friis et al. 2018). In general, together with other colleagues, I am trying to promote the right use of existing modelling tools by proposing a standard protocol for reporting SDMs (Zurell et al. 2020).\nUrbanisation is spreading rapidly at a global scale, and assessing patterns of biodiversity change due to anthropogenic threats is therefore crucial for conserving biodiversity. In that sense, my research attempts to fill this gap. I investigated the incursions of domestic carnivores from urban areas to the surrounding habitats (Fandos et al. 2012), and I have been involved in investigating the role of urban parks in the bat community (Tena et al. 2020). Moreover, in previous work (Tellería et al. 2020a), we showed how transboundary differences in relation to hunting pressure and agricultural intensification can explain species population decline in Spain.\nMore recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021)."
   },
   {
-    "objectID": "research/forecasting.html#process-based-approaches",
-    "href": "research/forecasting.html#process-based-approaches",
-    "title": "Biodiversity Forecasting",
-    "section": "Process-Based Approaches",
-    "text": "Process-Based Approaches\nI’m interested in models that incorporate these processes explicitly. This means combining species distribution models with population dynamics, dispersal kernels, and mechanistic constraints. The models become more complex, but also more honest about what drives species distributions.\nA concrete example: standard models might predict that a species “should” occur in northern Europe by 2050. But if that species only disperses 10 km per generation and there’s 500 km of unsuitable habitat in between, it’s not getting there. Process-based models can capture this."
+    "objectID": "research/index.html#improving-biodiversity-monitoring-and-modelling",
+    "href": "research/index.html#improving-biodiversity-monitoring-and-modelling",
+    "title": "Research",
+    "section": "Improving biodiversity monitoring and modelling",
+    "text": "Improving biodiversity monitoring and modelling\n\n\n\n\nDeploying an AudioMoth acoustic recorder on an almond tree.\n\n\n\nGlobal biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems."
   },
   {
-    "objectID": "research/forecasting.html#data-integration",
-    "href": "research/forecasting.html#data-integration",
-    "title": "Biodiversity Forecasting",
-    "section": "Data Integration",
-    "text": "Data Integration\nGood models need good data. I work on integrating different data sources (standardised monitoring surveys, citizen science observations, ringing recoveries) to improve both the spatial coverage and the temporal dynamics we can capture. Each data type has biases, but combining them thoughtfully can give us a more complete picture."
+    "objectID": "research/index.html#intraspecific-variation-and-population-dynamics",
+    "href": "research/index.html#intraspecific-variation-and-population-dynamics",
+    "title": "Research",
+    "section": "Intraspecific variation and population dynamics",
+    "text": "Intraspecific variation and population dynamics\nAlthough many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al. 2020).\nI analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al. 2021)."
   },
   {
-    "objectID": "research/forecasting.html#selected-publications",
-    "href": "research/forecasting.html#selected-publications",
-    "title": "Biodiversity Forecasting",
-    "section": "Selected publications",
-    "text": "Selected publications\n\n\n2022\nSpatially explicit models for decision‐making in animal conservation and restoration\nZurell, D., König, C., Malchow, A. K., et al. & Fandos, G. · Ecography\ndoi.org/10.1111/ecog.05787\n\n\n2021\nCan dynamic occupancy models improve predictions of species’ range dynamics?\nBriscoe, N., Zurell, D., Elith, J., König, C., Fandos, G., et al. · Global Change Biology 27, 4269–4282\n\n\n2020\nA standard protocol for reporting species distribution models.\nZurell, D., Franklin, J., König, C., …, Fandos, G., …, & Merow, C. · Ecography 43(9), 1261-1277"
+    "objectID": "research/index.html#animal-movement-in-dynamic-landscapes",
+    "href": "research/index.html#animal-movement-in-dynamic-landscapes",
+    "title": "Research",
+    "section": "Animal movement in dynamic landscapes",
+    "text": "Animal movement in dynamic landscapes\nUsing individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change."
   },
   {
-    "objectID": "research/conservation.html",
-    "href": "research/conservation.html",
-    "title": "Conservation Applications",
+    "objectID": "research/index.html#collaborators",
+    "href": "research/index.html#collaborators",
+    "title": "Research",
+    "section": "Collaborators",
+    "text": "Collaborators\nI work regularly with researchers at Potsdam University (Germany), the British Trust for Ornithology (UK) and the Swiss Ornithological Institute. See the People page.\nCode and data for my papers are listed on the Code & data page, kept on GitHub and archived on Zenodo."
+  },
+  {
+    "objectID": "research/dispersal.html",
+    "href": "research/dispersal.html",
+    "title": "Animal movement in dynamic landscapes",
     "section": "",
-    "text": "Schematic. Occupied area today against a projected contour. The gap between them is where management decisions sit. Not fitted to data.\nI try to make my research useful beyond academia. This means working on questions that matter for conservation practice and collaborating with people who can actually implement the results."
+    "text": "Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change."
   },
   {
-    "objectID": "research/conservation.html#large-carnivore-expansion",
-    "href": "research/conservation.html#large-carnivore-expansion",
-    "title": "Conservation Applications",
-    "section": "Large Carnivore Expansion",
-    "text": "Large Carnivore Expansion\nOne line of work I’m proud of focuses on large carnivores in Iberia. Wolves, bears, and lynx are expanding their ranges across Spain and Portugal, which is good news for conservation, but also a management challenge. Where will they go next? Which areas are critical for connectivity? Where are conflicts with humans most likely?\nI supervised students who tackled these questions using species distribution models and landscape connectivity analysis. The results identify priority areas for proactive conservation: places where action now could facilitate successful recolonisation rather than scrambling to respond after conflicts emerge."
+    "objectID": "research/dispersal.html#publications",
+    "href": "research/dispersal.html#publications",
+    "title": "Animal movement in dynamic landscapes",
+    "section": "Publications",
+    "text": "Publications\nPapers on this theme are listed with all the others on the Publications page."
   },
   {
-    "objectID": "research/conservation.html#threatened-species-assessment",
-    "href": "research/conservation.html#threatened-species-assessment",
-    "title": "Conservation Applications",
-    "section": "Threatened Species Assessment",
-    "text": "Threatened Species Assessment\nI’ve also worked on improving population assessments for data-deficient species. Traditional monitoring often suffers from “preferential sampling”, meaning we collect data where it’s convenient, not necessarily where it’s representative. I developed occupancy models that correct for this bias, applied to 22 years of Black Stork monitoring data in Spain.\nThe resulting population estimates were more robust than previous assessments and contributed to the species’ evaluation in the Spanish Red List."
-  },
-  {
-    "objectID": "research/conservation.html#current-applied-work",
-    "href": "research/conservation.html#current-applied-work",
-    "title": "Conservation Applications",
-    "section": "Current Applied Work",
-    "text": "Current Applied Work\nCurrently, I’m involved in projects on Mediterranean river ecosystems (RIMed-Fauna) and bat habitat modelling. These applied contracts keep me grounded in real conservation problems and remind me why the methodological work matters."
-  },
-  {
-    "objectID": "research/conservation.html#selected-publications",
-    "href": "research/conservation.html#selected-publications",
-    "title": "Conservation Applications",
-    "section": "Selected publications",
-    "text": "Selected publications\n\n\n2023\nLarge carnivore range expansion in Iberia in relation to different scenarios of permeability of human‐dominated landscapes.\nPratzer, M., Nill, L., Kuemmerle, T., Zurell, D., & Fandos, G. · Diversity and Distributions 29(1), 75-88\n\n\n2021\nDynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling.\nFandos, G., Kéry, M., Cano‐Alonso, L. S., Carbonell, I., & Tellería, J. L. · Ecosphere 12(4), e03469\n\n\n2021\nHabitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco.\nRomero‐Muñoz, A., Fandos, G., Benítez‐López, A., & Kuemmerle, T. · Global Change Biology 27(4), 755-767"
-  },
-  {
-    "objectID": "projects/remined.html",
-    "href": "projects/remined.html",
-    "title": "RIMed-Fauna",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Mediterranean rivers are defined by extremes. Winter floods reshape channels; summer droughts leave only disconnected pools, or nothing at all. This hydrological variability creates unique challenges for wildlife, and climate change is making these extremes more intense."
+    "text": "For a complete and updated list, see my Google Scholar or ORCID. Code and data for my papers are on the Code & data page."
   },
   {
-    "objectID": "projects/remined.html#the-context",
-    "href": "projects/remined.html#the-context",
-    "title": "RIMed-Fauna",
-    "section": "",
-    "text": "Mediterranean rivers are defined by extremes. Winter floods reshape channels; summer droughts leave only disconnected pools, or nothing at all. This hydrological variability creates unique challenges for wildlife, and climate change is making these extremes more intense."
+    "objectID": "publications.html#articles",
+    "href": "publications.html#articles",
+    "title": "Publications",
+    "section": "Articles",
+    "text": "Articles\n\n\n\n2026\n\nViability analysis and the importance of fine-scale variables influencing roadkills of a toad population\nIglesias-Donoso A, Fandos G, Caballero-Díaz C, Megía-Palma R, Barrientos R. The Journal of Wildlife Management 90: e70272\ndoi:10.1002/jwmg.70272\n\n\n\n2026\n\nRevisiting avian wingtip shape indices: a comparison of methods with empirical data\nde la Hera I, Torres-Sánchez M, Arroyo JL, Rodríguez R, Fandos G, Gordo O. Ibis: ibi.70142\ndoi:10.1111/ibi.70142\n\n\n\n2026\n\nHabitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes\nWolff J, Fandos G, Albert CH, Bocedi G, Travis JMJ, Zurell D. Oikos 2026: e12209\ndoi:10.1002/oik.12209\n\n\n\n2026\n\nMultidimensional diversity assessment of cave-associated bats in Brazil reveals major conservation gaps\nPerea S, de Oliveira HFM, Silva DC, de la Sancha NU, da Silva JM, Domingos FMCB, Fandos G. Biodiversity and Conservation 35: 141\ndoi:10.1007/s10531-026-03335-7\n\n\n\n2026\n\nSimple mechanistic traits outperform complex syndromes in predicting avian dispersal distances\nFandos G, Robinson RA, Zurell D. Communications Biology 9: 376\ndoi:10.1038/s42003-026-09676-x\n\n\n\n2025\n\nCould bi-axial orientation explain range expansion in a migratory songbird?\nWynn J, Fandos G, Delmore K, Van Doren BM, Fransson T, Liedvogel M. Journal of Avian Biology 2025: e03196\ndoi:10.1111/jav.03196\n\n\n\n2024\n\nFitting individual-based models of spatial population dynamics to long-term monitoring data\nMalchow AK, Fandos G, Kormann UG, Grüebler MU, Kéry M, Hartig F, Zurell D. Ecological Applications 34: e2966\ndoi:10.1002/eap.2966\n\n\n\n2023\n\nNearby night lighting, rather than sky glow, is associated with habitat selection by a top predator in human-dominated landscapes\nBarrientos R, Vickers W, Longcore T, Abelson ES, Dellinger J, Waetjen DP, Fandos G, Shilling FM. Philosophical Transactions of the Royal Society B: Biological Sciences 378: 20220370\ndoi:10.1098/rstb.2022.0370\n\n\n\n2023\n\nLarge carnivore range expansion in Iberia in relation to different scenarios of permeability of human-dominated landscapes\nPratzer M, Nill L, Kuemmerle T, Zurell D, Fandos G. Diversity and Distributions 29: 75–88\ndoi:10.1111/ddi.13645\n\n\n\n2023\n\nStandardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds\nFandos G, Talluto L, Fiedler W, Robinson RA, Thorup K, Zurell D. Journal of Animal Ecology 92: 158–170\ndoi:10.1111/1365-2656.13838\n\n\n\n2022\n\nUnderstanding spatial patterns of poaching pressure using ranger logbook data to optimize future patrolling strategies\nGhoddousi A, Van Cayzeele C, Negahdar P, …, Fandos G, … Kuemmerle T. Ecological Applications 32: e2601\ndoi:10.1002/eap.2601\n\n\n\n2022\n\nSpatially explicit models for decision-making in animal conservation and restoration\nZurell D, König C, Malchow AK, Kapitza S, Bocedi G, Travis J, Fandos G. Ecography 2022: ecog.05787\ndoi:10.1111/ecog.05787\n\n\n\n2021\n\nCan dynamic occupancy models improve predictions of species’ range dynamics? A test using Swiss birds\nBriscoe NJ, Zurell D, Elith J, …, Fandos G, … Guillera-Arroita G. Global Change Biology 27: 4269–4282\ndoi:10.1111/gcb.15723\n\n\n\n2021\n\nDynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling\nFandos G, Kéry M, Cano-Alonso LS, Carbonell I, Luis Tellería J. Ecosphere 12: e03469\ndoi:10.1002/ecs2.3469\n\n\n\n2021\n\nHabitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco\nRomero-Muñoz A, Fandos G, Benítez-López A, Kuemmerle T. Global Change Biology 27: 755–767\ndoi:10.1111/gcb.15418\n\n\n\n2020\n\nMind the gap: Effects of canopy clearings on temperate forest bat assemblages\nTena E, de Paz Ó, de la Peña R, Fandos G, Redondo M, Tellería JL. Forest Ecology and Management 474: 118341\ndoi:10.1016/j.foreco.2020.118341\n\n\n\n2020\n\nDistribution of the European turtle dove (Streptopelia turtur) at the edge of the South-Western Palaearctic: transboundary differences and conservation prospects\nTellería JL, Carbonell R, Fandos G, … Ramírez Á. European Journal of Wildlife Research 66: 74\ndoi:10.1007/s10344-020-01414-w\n\n\n\n2020\n\nA standard protocol for reporting species distribution models\nZurell D, Franklin J, König C, …, Fandos G, … Merow C. Ecography 43: 1261–1277\ndoi:10.1111/ecog.04960\n\n\n\n2020\n\nSeasonal niche tracking of climate emerges at the population level in a migratory bird\nFandos G, Rotics S, Sapir N, Fiedler W, Kaatz M, Wikelski M, Nathan R, Zurell D. Proceedings of the Royal Society B: Biological Sciences 287: 20201799\ndoi:10.1098/rspb.2020.1799\n\n\n\n2020\n\nWinter Bird Richness Distribution in the South-Western Palearctic: Current Patterns and Potential Changes\nTellería JL, Fandos G, Fernández-López J. Ardeola 68: 17–32\ndoi:10.13157/arla.68.1.2021.ra2\n\n\n\n2020\n\nSize does matter: Passive sampling in urban parks of a regional bat assemblage\nTena E, Fandos G, de Paz Ó, de la Peña R, Tellería JL. Urban Ecosystems 23: 227–234\ndoi:10.1007/s11252-019-00913-2\n\n\n\n2020\n\nSeasonal niche-tracking behaviour of two partially migratory passerines\nFandos G, Tellería JL. Ibis 162: 307–317\ndoi:10.1111/ibi.12721\n\n\n\n2019\n\nBioExtreme hackathon en el Museum für Naturkunde de Berlín, Alemania\nVarela S, Sbrocco E, Tarroso P, …, Fandos G, … Tietje M. Ecosistemas 28: 129\ndoi:10.7818/ecos.1707\n\n\n\n2019\n\nConstraints on raptor distribution at the southwestern boundary of the Palaearctic: implications for conservation\nTellería JL, Fandos G, Tena E, Carbonell R, Onrubia A, Qninba A, Ramírez Á. Biodiversity and Conservation 28: 603–619\ndoi:10.1007/s10531-018-1677-9\n\n\n\n2018\n\nGenome-wide signals of drift and local adaptation during rapid lineage divergence in a songbird\nFriis G, Fandos G, Zellmer AJ, McCormack JE, Faircloth BC, Milá B. Molecular Ecology 27: 5137–5153\ndoi:10.1111/mec.14946\n\n\n\n2018\n\nLinking seasonal home range size with habitat selection and movement in a mountain ungulate\nViana DS, Granados JE, Fandos P, …, Fandos G, … Soriguer RC. Movement Ecology 6: 1\ndoi:10.1186/s40462-017-0119-8\n\n\n\n2018\n\nRange compression of migratory passerines in wintering grounds of the Western Mediterranean: conservation prospects\nFandos G, Tellería JL. Bird Conservation International 28: 462–474\ndoi:10.1017/s0959270917000120\n\n\n\n2018\n\nHabitat segregation by breeding origin in the declining populations of European Robins wintering in southern Iberia\nDe La Hera I, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL. Ibis 160: 355–364\ndoi:10.1111/ibi.12549\n\n\n\n2017\n\nStable Isotope Analysis Reveals Biases in the Performance of a Morphological Method to Distinguish the Migratory Behaviour of European Robins Erithacus Rubecula\nHera IDL, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL. Ardeola 64: 67–76\ndoi:10.13157/arla.64.2.2017.sc1\n\n\n\n2016\n\nEffect of Climate Change on Mediterranean Winter Ranges of Two Migratory Passerines\nTellería JL, Fernández-López J, Fandos G. PLOS ONE 11: e0146958\ndoi:10.1371/journal.pone.0146958\n\n\n\n2014\n\nWinter Distribution of Passerine Richness in the Maghreb (North Africa): A Conservation Assessment\nTellería JL, Fandos G, López JF, Onrubia A, Refoyo P. Ardeola 61: 335–350\ndoi:10.13157/arla.61.2.2014.335\n\n\n\n2014\n\nUsing ring records and field surveys to predict the winter distribution of a migratory passerine\nTellería JL, Fernández-López J, Fandos G. Bird Study 61: 527–536\ndoi:10.1080/00063657.2014.953033\n\n\n\n2014\n\nEffect of wildlife refuges on small carnivores in a hunting area in Mediterranean habitat\nFernández-López J, Fandos G, Cano-Alonso LS, García FJ, Tellería JL. Hystrix-Italian Journal of Mammalogy\ndoi:10.4404/hystrix-25.1-9437\n\n\n\n2012\n\nIncursion of domestic carnivores around urban areas: a test in central Spain\nFandos G, Fernández-López J, Tellería JL. mammalia 76\ndoi:10.1515/mammalia-2011-0050\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects/remined.html#the-project",
-    "href": "projects/remined.html#the-project",
-    "title": "RIMed-Fauna",
-    "section": "The Project",
-    "text": "The Project\nRIMed-Fauna investigates how terrestrial vertebrates (mammals, birds, reptiles, amphibians) adapt to the temporal dynamics of Mediterranean river systems. We’re working in Spanish National Parks to understand:\n\nWhich species depend on river corridors and how?\nWhere are critical refugia during drought?\nHow will predicted changes in river flow affect wildlife communities?"
-  },
-  {
-    "objectID": "projects/remined.html#my-role",
-    "href": "projects/remined.html#my-role",
-    "title": "RIMed-Fauna",
-    "section": "My Role",
-    "text": "My Role\nI contribute species distribution modelling expertise and supervise Claudia Mediavilla’s MSc research within the project. We’re building models that integrate hydrological variability with wildlife occurrence data, a methodological challenge because most SDM approaches assume static environments.\nWe’re also deploying camera traps to monitor wildlife use of riparian habitats across seasons."
-  },
-  {
-    "objectID": "projects/remined.html#team",
-    "href": "projects/remined.html#team",
-    "title": "RIMed-Fauna",
-    "section": "Team",
-    "text": "Team\n\nPI: María del Mar Sánchez-Montoya (University of Murcia)\nClaudia Mediavilla (MSc student & researcher)\nRafael Barrientos (co-supervisor)\nMulti-institutional team across Spanish universities"
-  },
-  {
-    "objectID": "projects/remined.html#funding",
-    "href": "projects/remined.html#funding",
-    "title": "RIMed-Fauna",
-    "section": "Funding",
-    "text": "Funding\nRed de Parques Nacionales, 2024-2027."
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Active"
-  },
-  {
-    "objectID": "projects/index.html#completed-projects",
-    "href": "projects/index.html#completed-projects",
-    "title": "Projects",
-    "section": "Completed projects",
-    "text": "Completed projects"
-  },
-  {
-    "objectID": "projects/index.html#applied-work-on-real-conservation-problems",
-    "href": "projects/index.html#applied-work-on-real-conservation-problems",
-    "title": "Projects",
-    "section": "Applied work on real conservation problems",
-    "text": "Applied work on real conservation problems"
-  },
-  {
-    "objectID": "outreach.html",
-    "href": "outreach.html",
-    "title": "Outreach & Field Technology",
-    "section": "",
-    "text": "I’m fascinated by how new technology can transform ecological research. Currently I’m working with:\nCamera trapping: Deploying camera trap networks in Mediterranean ecosystems as part of the RIMed-Fauna project. There’s something exciting about checking SD cards and discovering what walked past while you weren’t there.\nBioacoustics: Collaborating with Raúl Bonal on AudioMoth deployments for acoustic wildlife monitoring. Passive acoustic monitoring opens up possibilities for studying species that are hard to detect visually."
-  },
-  {
-    "objectID": "outreach.html#field-technology",
-    "href": "outreach.html#field-technology",
-    "title": "Outreach & Field Technology",
-    "section": "",
-    "text": "I’m fascinated by how new technology can transform ecological research. Currently I’m working with:\nCamera trapping: Deploying camera trap networks in Mediterranean ecosystems as part of the RIMed-Fauna project. There’s something exciting about checking SD cards and discovering what walked past while you weren’t there.\nBioacoustics: Collaborating with Raúl Bonal on AudioMoth deployments for acoustic wildlife monitoring. Passive acoustic monitoring opens up possibilities for studying species that are hard to detect visually."
-  },
-  {
-    "objectID": "outreach.html#science-communication",
-    "href": "outreach.html#science-communication",
-    "title": "Outreach & Field Technology",
-    "section": "Science communication",
-    "text": "Science communication\nI enjoy sharing science beyond academic circles. I’ve participated in public engagement events like Pint of Science (as speaker in Berlin and co-coordinator in Potsdam) and La Noche de los Investigadores, where I’ve run workshops on bat ecology and camera trapping.\n\n\n\n\n\nBirdwatching session during a field course.\n\n\n\nI’m also an active contributor and reviewer for eBird, helping maintain data quality for one of the largest citizen science projects in the world."
-  },
-  {
-    "objectID": "outreach.html#editorial-work",
-    "href": "outreach.html#editorial-work",
-    "title": "Outreach & Field Technology",
-    "section": "Editorial work",
-    "text": "Editorial work\nI serve as Editor for Ardeola, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife). I also regularly review manuscripts for journals across ecology and conservation."
-  },
-  {
-    "objectID": "outreach.html#field-experience",
-    "href": "outreach.html#field-experience",
-    "title": "Outreach & Field Technology",
-    "section": "Field experience",
-    "text": "Field experience\nBeyond current projects, I’ve participated in expeditions in:\n\nFrench Guiana: Rainforest bird communities (CEBA projects)\nHonduras: Small mammal research with Operation Wallacea\nCosta Rica: Mammal ecology at La Selva Biological Station\nSpain & Morocco: Various bird monitoring projects"
-  },
-  {
-    "objectID": "outreach.html#open-science",
-    "href": "outreach.html#open-science",
-    "title": "Outreach & Field Technology",
-    "section": "Open science",
-    "text": "Open science\nI’m committed to making research reproducible. Code and data for my papers are available on GitHub and archived on Zenodo."
-  },
-  {
-    "objectID": "index.html#understanding-and-forecasting-where-species-live-and-how-that-is-changing",
-    "href": "index.html#understanding-and-forecasting-where-species-live-and-how-that-is-changing",
-    "title": "Guillermo Fandos",
-    "section": "Understanding and forecasting where species live, and how that is changing",
-    "text": "Understanding and forecasting where species live, and how that is changing"
-  },
-  {
-    "objectID": "index.html#funded-work-in-progress",
-    "href": "index.html#funded-work-in-progress",
-    "title": "Guillermo Fandos",
-    "section": "Funded work in progress",
-    "text": "Funded work in progress"
-  },
-  {
-    "objectID": "index.html#selected-publications",
-    "href": "index.html#selected-publications",
-    "title": "Guillermo Fandos",
-    "section": "Selected publications",
-    "text": "Selected publications"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Guillermo Fandos",
-    "section": "News",
-    "text": "News"
-  },
-  {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "People",
-    "section": "",
-    "text": "Current members"
-  },
-  {
-    "objectID": "people.html#former-students",
-    "href": "people.html#former-students",
-    "title": "People",
-    "section": "Former students",
-    "text": "Former students"
-  },
-  {
-    "objectID": "people.html#people-i-work-with-regularly",
-    "href": "people.html#people-i-work-with-regularly",
-    "title": "People",
-    "section": "People I work with regularly",
-    "text": "People I work with regularly"
-  },
-  {
-    "objectID": "people.html#prospective-students",
-    "href": "people.html#prospective-students",
-    "title": "People",
-    "section": "Prospective students",
-    "text": "Prospective students"
+    "objectID": "publications.html#preprints",
+    "href": "publications.html#preprints",
+    "title": "Publications",
+    "section": "Preprints",
+    "text": "Preprints\n\n\n\n2026\n\nNorth American bird occupancy dynamics attributed to climate and land use change\nSchifferle K, Briscoe NJ, Fandos G, Heinicke S, Reyer CPO, Sauer IJ, Urban MC, Zurell D. bioRxiv\ndoi:10.64898/2026.08.24.746675\n\n\n\n2025\n\nConsistent covariation of dispersal, life history and thermal niche across terrestrial arthropods\nLogghe G, Batsleer F, Fandos G, Maes D, Bonte D. bioRxiv\ndoi:10.1101/2025.01.10.632369\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/intradisp.html",
@@ -294,80 +140,262 @@
     "text": "Related Work\nThis project builds directly on our 2023 paper in Journal of Animal Ecology that established standardised dispersal kernels for 234 European bird species."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
     "section": "",
-    "text": "For a complete and updated list, see my Google Scholar or ORCID."
+    "text": "MSc student & researcher · INTRADISP\nDavid is working on bird range dynamics under climate change, using ring-recovery data to understand how dispersal varies across environmental gradients.\nCo-supervised with Rafael Barrientos.\n\n\n\n\n\n\n\n\nMSc student & researcher · RIMed-Fauna\nClaudia is studying wildlife in Mediterranean river ecosystems, combining camera trapping with species distribution modelling to understand how vertebrates cope with hydrological variability.\nCo-supervised with María del Mar Sánchez-Montoya and Rafael Barrientos.\n\n\n\n\n\n\n\n\nPhD student · CE3C (Portugal)\nHugo works on carnivore dynamics and biotic interactions, exploring how species interactions shape distribution patterns.\nCo-supervised with Alejandra Zarzo."
   },
   {
-    "objectID": "publications.html#selected-papers",
-    "href": "publications.html#selected-papers",
-    "title": "Publications",
-    "section": "Selected papers",
-    "text": "Selected papers\n\n\n2026 Dispersal\nDispersal syndromes across the tree of life\nFandos, G., Robinson, R. A., & Zurell, D. · Communications Biology\nnature.com/articles/s42003-026-09676-x\n\n\n2023 Dispersal\nStandardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds\nFandos, G., Talluto, M., Fiedler, W., Robinson, R. A., Thorup, K., & Zurell, D. · Journal of Animal Ecology 92(1): 158–170\ndoi.org/10.1111/1365-2656.13838\n\n\n2023 Conservation\nLarge carnivore range expansion in Iberia in relation to different scenarios of permeability of human-dominated landscapes\nPratzer, M., Nill, L., Kuemmerle, T., Zurell, D., & Fandos, G. · Diversity and Distributions 29(1): 75–88\ndoi.org/10.1111/ddi.13644\n\n\n2022 Methods\nSpatially explicit models for decision-making in animal conservation and restoration\nZurell, D., König, C., Malchow, A. K., Kapitza, S., Bocedi, G., Travis, J., & Fandos, G. · Ecography\ndoi.org/10.1111/ecog.05787\n\n\n2021 Methods\nCan dynamic occupancy models improve predictions of species’ range dynamics?\nBriscoe, N., Zurell, D., Elith, J., König, C., Fandos, G., et al. · Global Change Biology 27: 4269–4282\ndoi.org/10.1111/gcb.15723\n\n\n2021 Methods\nDynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling\nFandos, G., Kéry, M., Cano-Alonso, L. S., Carbonell, I., & Tellería, J. L. · Ecosphere 12(4): e03469\ndoi.org/10.1002/ecs2.3469\n\n\n2021 Conservation\nHabitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco\nRomero-Muñoz, A., Fandos, G., Benítez-López, A., & Kuemmerle, T. · Global Change Biology 27(4): 755–767\ndoi.org/10.1111/gcb.15424\n\n\n2020 Movement\nSeasonal niche tracking of climate emerges at the population level in a migratory bird\nFandos, G., Rotics, S., Sapir, N., Fiedler, W., Kaatz, M., Wikelski, M., Nathan, R., & Zurell, D. · Proceedings of the Royal Society B 287(1935): 20201799\ndoi.org/10.1098/rspb.2020.1799\n\n\n2020 Movement\nSeasonal niche-tracking behaviour of two partially migratory passerines\nFandos, G., & Tellería, J. L. · Ibis 162(2): 307–317\ndoi.org/10.1111/ibi.12721\n\n\n2020 Methods\nA standard protocol for reporting species distribution models\nZurell, D., Franklin, J., König, C., …, Fandos, G., …, & Merow, C. · Ecography 43(9): 1261–1277\ndoi.org/10.1111/ecog.04960\n\n\n2018 Conservation\nRange compression of migratory passerines in wintering grounds of the Western Mediterranean: conservation prospects\nFandos, G., & Tellería, J. L. · Bird Conservation International 28(3): 462–474\ndoi.org/10.1017/S0959270917000491"
-  },
-  {
-    "objectID": "publications.html#code-and-data",
-    "href": "publications.html#code-and-data",
-    "title": "Publications",
-    "section": "Code and data",
-    "text": "Code and data\nI share code and data for my papers whenever possible:\n\nGitHub: Analysis workflows and R scripts\nZenodo: Archived datasets and code"
-  },
-  {
-    "objectID": "research/dispersal.html",
-    "href": "research/dispersal.html",
-    "title": "Animal movement and dispersal",
+    "objectID": "people.html#the-group",
+    "href": "people.html#the-group",
+    "title": "People",
     "section": "",
-    "text": "Schematic. Dispersal kernel on a linear distance axis. The ochre area is the long-distance tail: rare, and the part that governs range expansion. Not fitted to data.\nAnimal movement connects individuals to their environment across scales: from daily foraging decisions to seasonal migrations across continents. Understanding these movements is central to ecology and conservation, because they determine how populations are connected, how species track changing environments, and how individuals find resources and mates."
+    "text": "MSc student & researcher · INTRADISP\nDavid is working on bird range dynamics under climate change, using ring-recovery data to understand how dispersal varies across environmental gradients.\nCo-supervised with Rafael Barrientos.\n\n\n\n\n\n\n\n\nMSc student & researcher · RIMed-Fauna\nClaudia is studying wildlife in Mediterranean river ecosystems, combining camera trapping with species distribution modelling to understand how vertebrates cope with hydrological variability.\nCo-supervised with María del Mar Sánchez-Montoya and Rafael Barrientos.\n\n\n\n\n\n\n\n\nPhD student · CE3C (Portugal)\nHugo works on carnivore dynamics and biotic interactions, exploring how species interactions shape distribution patterns.\nCo-supervised with Alejandra Zarzo."
   },
   {
-    "objectID": "research/dispersal.html#dispersal-the-missing-piece",
-    "href": "research/dispersal.html#dispersal-the-missing-piece",
-    "title": "Animal movement and dispersal",
-    "section": "Dispersal: the missing piece",
-    "text": "Dispersal: the missing piece\nDispersal (the movement of individuals from their birthplace to where they breed) drives almost everything in ecology. It determines gene flow, shapes range boundaries, allows colonisation of new areas, and rescues declining populations. Yet for most species, we simply don’t know how far individuals disperse.\nTraditional approaches to studying dispersal face a fundamental challenge: you need to track individuals from birth to breeding, which is logistically impossible at large scales. Radio-tracking gives detailed data but for tiny sample sizes. Genetic methods tell you about long-term patterns but miss the ecological timescales we care about."
+    "objectID": "people.html#former-students",
+    "href": "people.html#former-students",
+    "title": "People",
+    "section": "Former students",
+    "text": "Former students\nI have supervised 11 MSc and 5 BSc thesis students. Some highlights:\n\nMaria Pratzer (MSc, Humboldt University): Large carnivore range expansion. Published in Diversity and Distributions (2023).\nLeon Nill (MSc, Humboldt University): Landscape permeability for carnivores. Published in Diversity and Distributions (2023)."
   },
   {
-    "objectID": "research/dispersal.html#estimating-dispersal-from-bird-ringing-data",
-    "href": "research/dispersal.html#estimating-dispersal-from-bird-ringing-data",
-    "title": "Animal movement and dispersal",
-    "section": "Estimating dispersal from bird ringing data",
-    "text": "Estimating dispersal from bird ringing data\nI’ve been working with bird ringing data: millions of records from decades of systematic marking across Europe. The challenge is that these data weren’t designed to study dispersal; they’re full of biases (ringers cluster near cities, recoveries depend on human density, etc.).\nTogether with collaborators, I developed Bayesian methods that account for these biases and extract reliable dispersal estimates. This produced the first standardised dispersal kernels for over 200 European bird species (Fandos et al. 2023, JAE)."
+    "objectID": "people.html#people-i-work-with-regularly",
+    "href": "people.html#people-i-work-with-regularly",
+    "title": "People",
+    "section": "People I work with regularly",
+    "text": "People I work with regularly\n\nDamaris Zurell (Potsdam University): Dispersal, dynamic SDMs\nRob Robinson (BTO, UK): Ring-recovery analysis\nRafael Barrientos (UCM): Road ecology, conservation\nÁlvaro Luna (UCM): Urban ecology, invasion biology\nRaúl Bonal (UCM): Bioacoustics\nMarc Kéry (Swiss Ornithological Institute): Occupancy modelling\nTobias Kuemmerle (Humboldt University): Land-use change"
   },
   {
-    "objectID": "research/dispersal.html#what-we-have-found",
-    "href": "research/dispersal.html#what-we-have-found",
-    "title": "Animal movement and dispersal",
-    "section": "What we have found",
-    "text": "What we have found\nThe big surprise from this work? Long-distance dispersal is far more common than we thought. Even “sedentary” species occasionally move hundreds of kilometres. This matters because these rare long-distance events are exactly what drive range expansions and maintain connectivity between distant populations.\nI’m now exploring why dispersal varies so much within species. The same species can show very different dispersal patterns depending on population density, habitat quality, or individual condition. Understanding this context-dependence is crucial for predicting how species will respond to environmental change."
+    "objectID": "people.html#prospective-students",
+    "href": "people.html#prospective-students",
+    "title": "People",
+    "section": "Prospective students",
+    "text": "Prospective students\nI am always happy to hear from motivated students interested in ecology, movement, or quantitative methods. If you are considering a TFM or PhD and our research aligns with your interests, get in touch: gfandos@ucm.es."
   },
   {
-    "objectID": "research/dispersal.html#selected-publications",
-    "href": "research/dispersal.html#selected-publications",
-    "title": "Animal movement and dispersal",
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Guillermo Fandos",
+    "section": "Research",
+    "text": "Research\n\nI like to apply a hierarchical approach ranging from years to decades, from field plots to entire continents, and from individuals to populations, species and communities.\n\n\n\n\nBiodiversity conservation and global change\nHabitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.\n\n\n\nImproving biodiversity monitoring and modelling\nEffective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.\n\n\n\n\n\nDeploying an AudioMoth acoustic recorder on an almond tree.\n\n\n\n\n\nIntraspecific variation and population dynamics\nAlthough many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020).\n\n\nAnimal movement in dynamic landscapes\nUsing individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.\n\n\n\nResearch overview"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Guillermo Fandos",
+    "section": "Projects",
+    "text": "Projects\n\n\n\n\n\n\n\nINTRADISP · 2024–2026\n\nIntraspecific dispersal variation in European birds\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM, with Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\nWildlife in Mediterranean river ecosystems\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. \nTeam member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\nSocial organisation and parasite sharing among rainforest understory birds\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by J. Pérez-Tris and funded by CEBA.\n\n\n\n\n\nAll projects"
+  },
+  {
+    "objectID": "index.html#selected-publications",
+    "href": "index.html#selected-publications",
+    "title": "Guillermo Fandos",
     "section": "Selected publications",
-    "text": "Selected publications\n\n\n2026\nDispersal syndromes across the tree of life\nFandos, G., Robinson, R. A., & Zurell, D. · Communications Biology\nwww.nature.com/articles/s42003-026-09676-x\n\n\n2023\nStandardised empirical dispersal kernels emphasise the pervasiveness of long‐distance dispersal in European birds\nFandos, G., Talluto, M., Fiedler, W., Robinson, R. A., Thorup, K., & Zurell, D. · Journal of Animal Ecology 92(1), 158-170\ndoi.org/10.1111/1365-2656.13838\n\n\n2020\nSeasonal niche tracking of climate emerges at the population level in a migratory bird.\nFandos, G., Rotics, S., Sapir, N., et al. · Proceedings of the Royal Society B 287(1935), 20201799"
+    "text": "Selected publications\n\n\n\n2026\n\nSimple mechanistic traits outperform complex syndromes in predicting avian dispersal distances\nFandos G, Robinson RA, Zurell D. Communications Biology 9: 376\n\n\n\n2023\n\nLarge carnivore range expansion in Iberia in relation to different scenarios of permeability of human-dominated landscapes\nPratzer M, Nill L, Kuemmerle T, Zurell D, Fandos G. Diversity and Distributions 29: 75–88\n\n\n\n2023\n\nStandardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds\nFandos G, Talluto L, Fiedler W, Robinson RA, Thorup K, Zurell D. Journal of Animal Ecology 92: 158–170\n\n\n\n2021\n\nHabitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco\nRomero-Muñoz A, Fandos G, Benítez-López A, Kuemmerle T. Global Change Biology 27: 755–767\n\n\n\n2020\n\nA standard protocol for reporting species distribution models\nZurell D, Franklin J, König C, …, Fandos G, … Merow C. Ecography 43: 1261–1277\n\n\n\n2020\n\nSeasonal niche tracking of climate emerges at the population level in a migratory bird\nFandos G, Rotics S, Sapir N, Fiedler W, Kaatz M, Wikelski M, Nathan R, Zurell D. Proceedings of the Royal Society B: Biological Sciences 287: 20201799\n\n\n\nNo matching items\n\n\nAll publications"
   },
   {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research",
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Guillermo Fandos",
+    "section": "News",
+    "text": "News\n\n\n\nNov 2026\n\nNew paper in The Journal of Wildlife Management led by A. Iglesias-Donoso: Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population.\n\n\n\nOct 2026\n\nNew paper in Ibis led by I. de la Hera: Revisiting avian wingtip shape indices: a comparison of methods with empirical data.\n\n\n\nSep 2026\n\nAEET Ecoinformatics seminar and workshop materials on Zenodo: Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación and Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET.\n\n\n\nAug 2026\n\nNew paper in Oikos led by J. Wolff: Habitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes.\n\n\n\nAug 2026\n\nNew preprint in bioRxiv led by K. Schifferle: North American bird occupancy dynamics attributed to climate and land use change.\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#service",
+    "href": "index.html#service",
+    "title": "Guillermo Fandos",
+    "section": "Service",
+    "text": "Service\n\nPeer review for Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.\nMember of Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), International Biogeography Society, British Ornithologists’ Union."
+  },
+  {
+    "objectID": "code.html",
+    "href": "code.html",
+    "title": "Code & data",
     "section": "",
-    "text": "My research focuses on the ecological processes that drive the distribution and abundance of animal populations. I combine fieldwork, large-scale data synthesis (bird ringing, citizen science), and quantitative modelling to tackle questions across spatial and temporal scales."
+    "text": "Code and data for my papers are archived on Zenodo and Dryad. Most of the code lives on GitHub: github.com/guifandos."
   },
   {
-    "objectID": "research/index.html#understanding-and-forecasting-where-species-live-and-how-that-is-changing",
-    "href": "research/index.html#understanding-and-forecasting-where-species-live-and-how-that-is-changing",
-    "title": "Research",
-    "section": "Understanding and forecasting where species live, and how that is changing",
-    "text": "Understanding and forecasting where species live, and how that is changing"
+    "objectID": "code.html#software-and-code",
+    "href": "code.html#software-and-code",
+    "title": "Code & data",
+    "section": "Software and code",
+    "text": "Software and code\n\n\n2026\n\nImpacts of renewable energy facilities on animal movement: dataset and code\nArrondo, Fandos, Tucker, Gallagher et al.\ndoi:10.5281/zenodo.20311943 · GitHub\n\n\n\n2026\n\nSpecies Distribution Modelling Pipeline for Iberian Bats\nFandos, Cabezas-León, Alcalde, Ibáñez et al.\ndoi:10.5281/zenodo.19693956 · GitHub\n\n\n\n2026\n\nCode and data for: Simple mechanistic traits outperform complex syndromes in predicting avian dispersal distances\nFandos, Robinson, Zurell\ndoi:10.5281/zenodo.18381686 · GitHub\n\n\n\n2023\n\nMountain lion habitat selection (v0.1)\nBarrientos, Vickers, Longcore, Abelson et al.\ndoi:10.5281/zenodo.7661219 · GitHub\n\n\n\n2023\n\nFitting individual-based models of spatial population dynamics to long-term monitoring data (workflow)\nMalchow, Fandos, Kormann, Grüebler et al.\ndoi:10.5281/zenodo.10435418\n\n\n\n2021\n\nEuropean bird dispersal (v1.0.3)\nFandos, Talluto, Fiedler, Robinson et al.\ndoi:10.5281/zenodo.7191344 · GitHub\n\n\n\n2020\n\nPreferential sampling, Black Stork (data and code)\nFandos\ndoi:10.5281/zenodo.3688055 · GitHub"
   },
   {
-    "objectID": "research/index.html#big-datasets-and-quantitative-methods",
-    "href": "research/index.html#big-datasets-and-quantitative-methods",
-    "title": "Research",
-    "section": "Big datasets and quantitative methods",
-    "text": "Big datasets and quantitative methods"
+    "objectID": "code.html#datasets",
+    "href": "code.html#datasets",
+    "title": "Code & data",
+    "section": "Datasets",
+    "text": "Datasets\n\n\n2025\n\nData from: Bat winter foraging habitat use in working forests: a multispecies spatial occupancy approach\nPerea, Fandos, Larsen-Gray, Greene et al.\ndoi:10.5281/zenodo.14680637\n\n\n\n2024\n\nConsistent covariation of dispersal, life history and thermal niches across terrestrial arthropods\nLogghe, Batsleer, Fandos, Maes et al.\ndoi:10.5281/zenodo.14527806\n\n\n\n2021\n\nSpatially explicit models for decision-making in animal conservation and restoration\nZurell, Koenig, Malchow, Kapitza et al.\ndoi:10.5061/dryad.crjdfn34p\n\n\n\n2021\n\nDynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling\nFandos, Kéry, Cano-Alonso, Carbonell et al.\ndoi:10.5281/zenodo.15024804\n\n\n\n2020\n\nSeasonal niche tracking of climate emerges at the population level in a migratory bird\nFandos, Rotics, Sapir, Fiedler et al.\ndoi:10.5061/dryad.x0k6djhgx\n\n\n\n2018\n\nData from: Genome-wide signals of drift and local adaptation during rapid lineage divergence in a songbird\nFriis, Fandos, Zellmer, McCormack et al.\ndoi:10.5061/dryad.0nb2307"
+  },
+  {
+    "objectID": "code.html#teaching-materials",
+    "href": "code.html#teaching-materials",
+    "title": "Code & data",
+    "section": "Teaching materials",
+    "text": "Teaching materials\n\n\n2026\n\nSeminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación\nFandos\ndoi:10.5281/zenodo.22921708\n\n\n\n2026\n\nPipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET\nFandos\ndoi:10.5281/zenodo.22923912"
+  },
+  {
+    "objectID": "code.html#reports",
+    "href": "code.html#reports",
+    "title": "Code & data",
+    "section": "Reports",
+    "text": "Reports\n\n\n2024\n\nImpactos-CC: conocer y potenciar los impactos de la ciencia ciudadana en España. Informe final\nPelacho, Serrano-Sanz, Lucea, Álvaro et al.\ndoi:10.5281/zenodo.14925892"
+  },
+  {
+    "objectID": "outreach.html",
+    "href": "outreach.html",
+    "title": "Outreach & Field Technology",
+    "section": "",
+    "text": "Camera trap networks in Mediterranean ecosystems, as part of the RIMed-Fauna project.\nAudioMoth deployments for acoustic wildlife monitoring, with Raúl Bonal."
+  },
+  {
+    "objectID": "outreach.html#field-technology",
+    "href": "outreach.html#field-technology",
+    "title": "Outreach & Field Technology",
+    "section": "",
+    "text": "Camera trap networks in Mediterranean ecosystems, as part of the RIMed-Fauna project.\nAudioMoth deployments for acoustic wildlife monitoring, with Raúl Bonal."
+  },
+  {
+    "objectID": "outreach.html#science-communication",
+    "href": "outreach.html#science-communication",
+    "title": "Outreach & Field Technology",
+    "section": "Science communication",
+    "text": "Science communication\nI’ve participated in public engagement events like Pint of Science (as speaker in Berlin and co-coordinator in Potsdam) and La Noche de los Investigadores, where I’ve run workshops on bat ecology and camera trapping.\n\n\n\n\n\nBirdwatching session during a field course.\n\n\n\nI’m also an active contributor and reviewer for eBird, helping maintain data quality for one of the largest citizen science projects in the world."
+  },
+  {
+    "objectID": "outreach.html#editorial-work",
+    "href": "outreach.html#editorial-work",
+    "title": "Outreach & Field Technology",
+    "section": "Editorial work",
+    "text": "Editorial work\nI serve as Editor for Ardeola, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife). I also regularly review manuscripts for journals across ecology and conservation."
+  },
+  {
+    "objectID": "outreach.html#field-experience",
+    "href": "outreach.html#field-experience",
+    "title": "Outreach & Field Technology",
+    "section": "Field experience",
+    "text": "Field experience\nBeyond current projects, I’ve participated in expeditions in:\n\nFrench Guiana: Rainforest bird communities (CEBA projects)\nHonduras: Small mammal research with Operation Wallacea\nCosta Rica: Mammal ecology at La Selva Biological Station\nSpain & Morocco: Various bird monitoring projects"
+  },
+  {
+    "objectID": "outreach.html#open-science",
+    "href": "outreach.html#open-science",
+    "title": "Outreach & Field Technology",
+    "section": "Open science",
+    "text": "Open science\nI’m committed to making research reproducible. Code and data for my papers are available on GitHub and archived on Zenodo."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "INTRADISP · 2024–2026\n\n\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM. Team: David Notario (MSc student and researcher), with collaborators at Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\n\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.\nTeam member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (MSc student and researcher) and others.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\n\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by Javier Pérez-Tris and funded by CEBA."
+  },
+  {
+    "objectID": "projects/index.html#current-projects",
+    "href": "projects/index.html#current-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "INTRADISP · 2024–2026\n\n\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM. Team: David Notario (MSc student and researcher), with collaborators at Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\n\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.\nTeam member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (MSc student and researcher) and others.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\n\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by Javier Pérez-Tris and funded by CEBA."
+  },
+  {
+    "objectID": "projects/index.html#completed-projects",
+    "href": "projects/index.html#completed-projects",
+    "title": "Projects",
+    "section": "Completed projects",
+    "text": "Completed projects\n\n\nINCISE · 2022–2023\n\nIntegration of citizen science and standardised survey data\nIntegration of citizen science and standardised survey data to study biodiversity dynamics. Resigned after one year upon obtaining the UCM position.\nPrincipal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.\n\n\n\nBIOPIC · 2018–2023\n\nDemography, dispersal and biotic interactions under global change\nDisentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.\nWork package leader. Led by Damaris Zurell and funded by the German Research Foundation (DFG).\n\n\n\nRangeDyn · 2019–2021\n\nFrom pattern towards process in forecasts of species range dynamics\nMoving from pattern towards process for improved forecasts of species range dynamics.\nCore team. Led by Damaris Zurell and funded by the DAAD.\n\n\n\n2017–2018\n\nConservadurismo de nicho en poblaciones periféricas de aves\nFunded by a Proyecto de Investigación Santander-UCM.\n\n\n\n2013–2017\n\nConservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio\nFunded by the Ministerio de Ciencia e Innovación."
+  },
+  {
+    "objectID": "projects/index.html#applied-projects",
+    "href": "projects/index.html#applied-projects",
+    "title": "Projects",
+    "section": "Applied projects",
+    "text": "Applied projects\n\n\nBat atlas · 2024–2025\n\nBat habitat modelling\nSpatial distribution models for the Spanish Bat Atlas.\nContract with TRAGSA.\n\n\n\nBlack Stork · 2017–2018\n\nBlack Stork demography\nPopulation dynamics modelling that informed the Spanish Red List assessment.\nContract with the Junta de Castilla y León."
+  },
+  {
+    "objectID": "projects/remined.html",
+    "href": "projects/remined.html",
+    "title": "RIMed-Fauna",
+    "section": "",
+    "text": "Mediterranean rivers are defined by extremes. Winter floods reshape channels; summer droughts leave only disconnected pools, or nothing at all. This hydrological variability creates unique challenges for wildlife, and climate change is making these extremes more intense."
+  },
+  {
+    "objectID": "projects/remined.html#the-context",
+    "href": "projects/remined.html#the-context",
+    "title": "RIMed-Fauna",
+    "section": "",
+    "text": "Mediterranean rivers are defined by extremes. Winter floods reshape channels; summer droughts leave only disconnected pools, or nothing at all. This hydrological variability creates unique challenges for wildlife, and climate change is making these extremes more intense."
+  },
+  {
+    "objectID": "projects/remined.html#the-project",
+    "href": "projects/remined.html#the-project",
+    "title": "RIMed-Fauna",
+    "section": "The Project",
+    "text": "The Project\nRIMed-Fauna investigates how terrestrial vertebrates (mammals, birds, reptiles, amphibians) adapt to the temporal dynamics of Mediterranean river systems. We’re working in Spanish National Parks to understand:\n\nWhich species depend on river corridors and how?\nWhere are critical refugia during drought?\nHow will predicted changes in river flow affect wildlife communities?"
+  },
+  {
+    "objectID": "projects/remined.html#my-role",
+    "href": "projects/remined.html#my-role",
+    "title": "RIMed-Fauna",
+    "section": "My Role",
+    "text": "My Role\nI contribute species distribution modelling expertise and supervise Claudia Mediavilla’s MSc research within the project. We’re building models that integrate hydrological variability with wildlife occurrence data, a methodological challenge because most SDM approaches assume static environments.\nWe’re also deploying camera traps to monitor wildlife use of riparian habitats across seasons."
+  },
+  {
+    "objectID": "projects/remined.html#team",
+    "href": "projects/remined.html#team",
+    "title": "RIMed-Fauna",
+    "section": "Team",
+    "text": "Team\n\nPI: María del Mar Sánchez-Montoya (University of Murcia)\nClaudia Mediavilla (MSc student & researcher)\nRafael Barrientos (co-supervisor)\nMulti-institutional team across Spanish universities"
+  },
+  {
+    "objectID": "projects/remined.html#funding",
+    "href": "projects/remined.html#funding",
+    "title": "RIMed-Fauna",
+    "section": "Funding",
+    "text": "Funding\nRed de Parques Nacionales, 2024-2027."
+  },
+  {
+    "objectID": "research/conservation.html",
+    "href": "research/conservation.html",
+    "title": "Biodiversity conservation and global change",
+    "section": "",
+    "text": "Habitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.\nTherefore, an important tool for my research is the use of species distribution models (‘SDM’), and their use as a decision-support tool in conservation. I develop these SDMs by combining species distributions, environmental data, Geographic Information Systems (GIS) as well as different modelling approaches and across different spatial scales. Much of my research aims to identify the climate and anthropogenic factors that are responsible for observed variations in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling methods to understand better the seasonal drivers of migratory bird distribution (Fandos and Tellería et al. 2017; Fandos and Tellería 2020), and the effect of climate change on the distribution of different bird species (Tellería et al. 2016, Tellería et al. 2020b). Besides, integrating genetic data with these distribution models allowed me to investigate the evolutionary and ecological processes that shape birds’ ecological niches across multiple species (Friis et al. 2018). In general, together with other colleagues, I am trying to promote the right use of existing modelling tools by proposing a standard protocol for reporting SDMs (Zurell et al. 2020).\nUrbanisation is spreading rapidly at a global scale, and assessing patterns of biodiversity change due to anthropogenic threats is therefore crucial for conserving biodiversity. In that sense, my research attempts to fill this gap. I investigated the incursions of domestic carnivores from urban areas to the surrounding habitats (Fandos et al. 2012), and I have been involved in investigating the role of urban parks in the bat community (Tena et al. 2020). Moreover, in previous work (Tellería et al. 2020a), we showed how transboundary differences in relation to hunting pressure and agricultural intensification can explain species population decline in Spain.\nMore recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021)."
+  },
+  {
+    "objectID": "research/conservation.html#publications",
+    "href": "research/conservation.html#publications",
+    "title": "Biodiversity conservation and global change",
+    "section": "Publications",
+    "text": "Publications\nPapers on this theme are listed with all the others on the Publications page."
+  },
+  {
+    "objectID": "research/forecasting.html",
+    "href": "research/forecasting.html",
+    "title": "Improving biodiversity monitoring and modelling",
+    "section": "",
+    "text": "Deploying an AudioMoth acoustic recorder on an almond tree.\nGlobal biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems."
+  },
+  {
+    "objectID": "research/forecasting.html#publications",
+    "href": "research/forecasting.html#publications",
+    "title": "Improving biodiversity monitoring and modelling",
+    "section": "Publications",
+    "text": "Publications\nPapers on this theme are listed with all the others on the Publications page."
+  },
+  {
+    "objectID": "research/intraspecific.html",
+    "href": "research/intraspecific.html",
+    "title": "Intraspecific variation and population dynamics",
+    "section": "",
+    "text": "Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al. 2020).\nI analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al. 2021)."
+  },
+  {
+    "objectID": "research/intraspecific.html#publications",
+    "href": "research/intraspecific.html#publications",
+    "title": "Intraspecific variation and population dynamics",
+    "section": "Publications",
+    "text": "Publications\nPapers on this theme are listed with all the others on the Publications page."
   }
 ]
