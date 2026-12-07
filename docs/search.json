@@ -4,14 +4,28 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Teaching is one of the most rewarding parts of my job. I believe in learning by doing, whether that means getting your hands dirty in the field or wrestling with real datasets in R."
+    "text": "Teaching is one of the most rewarding parts of my job. I believe in learning by doing, whether that means getting your hands dirty in the field or wrestling with real datasets in R.\nI have taught more than 1,000 hours at universities in Spain and Germany, and my teaching was rated very positive in the DOCENTIA-UCM evaluation."
   },
   {
     "objectID": "teaching.html#current-courses-ucm",
     "href": "teaching.html#current-courses-ucm",
     "title": "Teaching",
     "section": "Current courses (UCM)",
-    "text": "Current courses (UCM)\n\n\nGraduate\nMaster in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMaster in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nContinuing Education\nBioinformatics in Biodiversity, Ecology and Evolution: I coordinate this expert-level course (150h) that introduces biologists to computational tools for ecological and evolutionary analysis."
+    "text": "Current courses (UCM)\n\n\nGraduate\nMaster in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMaster in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nContinuing Education\nBioinformatics in Biodiversity, Ecology and Evolution: I coordinated this expert-level course (150h, 2024–25), which introduces biologists to computational tools for ecological and evolutionary analysis.\n\n\nDoctoral school\nIntroduction to R programming, UCM doctoral school."
+  },
+  {
+    "objectID": "teaching.html#earlier-teaching",
+    "href": "teaching.html#earlier-teaching",
+    "title": "Teaching",
+    "section": "Earlier teaching",
+    "text": "Earlier teaching\n\nMSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): quantitative conservation biogeography, macroecology and statistics."
+  },
+  {
+    "objectID": "teaching.html#workshops-and-training-courses",
+    "href": "teaching.html#workshops-and-training-courses",
+    "title": "Teaching",
+    "section": "Workshops and training courses",
+    "text": "Workshops and training courses\n\n2026 Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor).\n2026 Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).\n2025 Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).\n2023 Symposium on movement ecology, XVI AEET Congress (coordinator).\n2022 Renewable energies and animal movement, Elche (co-organiser, one week).\n2019 First RangeShiftR workshop, Berlin (organiser, one week).\n2019 Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).\n2016 Bird species distribution models with ring-recovery data, UCM (30 h)."
   },
   {
     "objectID": "teaching.html#teaching-materials",
@@ -158,7 +172,7 @@
     "href": "people.html#former-students",
     "title": "People",
     "section": "Former students",
-    "text": "Former students\nI have supervised 11 MSc and 5 BSc thesis students. Some highlights:\n\nMaria Pratzer (MSc, Humboldt University): Large carnivore range expansion. Published in Diversity and Distributions (2023).\nLeon Nill (MSc, Humboldt University): Landscape permeability for carnivores. Published in Diversity and Distributions (2023)."
+    "text": "Former students\nI have supervised eight MSc and five BSc theses, and was the academic tutor of Diego Batallas’s PhD (UCM, defended 2026). Some highlights:\n\nMaria Pratzer (BSc, Humboldt University): Large carnivore range expansion. Published in Diversity and Distributions (2023).\nLeon Nill (BSc, Humboldt University): Landscape permeability for carnivores. Published in Diversity and Distributions (2023)."
   },
   {
     "objectID": "people.html#people-i-work-with-regularly",
@@ -186,7 +200,7 @@
     "href": "index.html#projects",
     "title": "Guillermo Fandos",
     "section": "Projects",
-    "text": "Projects\n\n\n\n\n\n\n\nRANGESTEP · 2026–2030\n\nFrom individual movement to range dynamics in Iberian steppe birds\nMechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.\nPrincipal investigator. Funded by the Agencia Estatal de Investigación and FEDER.\n\n\n\n\n\n\n\n\nINTRADISP · 2025–2026\n\nIntraspecific dispersal variation in European birds\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM, with Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\nWildlife in Mediterranean river ecosystems\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. \nTeam member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\nSocial organisation and parasite sharing among rainforest understory birds\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by J. Pérez-Tris and funded by CEBA.\n\n\n\n\n\nAll projects"
+    "text": "Projects\n\n\n\n\n\n\n\nRANGESTEP · 2027–2030\n\nFrom individual movement to range dynamics in Iberian steppe birds\nMechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.\nPrincipal investigator. Funded by the Agencia Estatal de Investigación and FEDER.\n\n\n\n\n\n\n\n\nINTRADISP · 2025–2026\n\nIntraspecific dispersal variation in European birds\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM, with Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\nWildlife in Mediterranean river ecosystems\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. \nTeam member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\nSocial organisation and parasite sharing among rainforest understory birds\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by J. Pérez-Tris and funded by CEBA.\n\n\n\n\n\nAll projects"
   },
   {
     "objectID": "index.html#selected-publications",
@@ -203,11 +217,11 @@
     "text": "News\n\n\n\nNov 2026\n\nNew paper in The Journal of Wildlife Management led by A. Iglesias-Donoso: Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population.\n\n\n\nOct 2026\n\nNew paper in Ibis led by I. de la Hera: Revisiting avian wingtip shape indices: a comparison of methods with empirical data.\n\n\n\nSep 2026\n\nAEET Ecoinformatics seminar and workshop materials on Zenodo: Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación and Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET.\n\n\n\nAug 2026\n\nNew paper in Oikos led by J. Wolff: Habitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes.\n\n\n\nAug 2026\n\nNew preprint in bioRxiv led by K. Schifferle: North American bird occupancy dynamics attributed to climate and land use change.\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html#service",
-    "href": "index.html#service",
+    "objectID": "index.html#service-and-recognition",
+    "href": "index.html#service-and-recognition",
     "title": "Guillermo Fandos",
-    "section": "Service",
-    "text": "Service\n\nSubject Editor for Ecography (since 2026).\nPeer review for Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.\nGrant review for CONICET, Argentina (2020).\nPhD examination committees at Humboldt-Universität zu Berlin (2019), Universidad Complutense de Madrid (2023) and Universidad Pablo de Olavide (2026).\nMember of Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), International Biogeography Society, British Ornithologists’ Union."
+    "section": "Service and recognition",
+    "text": "Service and recognition\n\nAccreditation R3 certificate as established researcher (AEI, 2026); one research sexenio (2013–2020) and one teaching quinquenio.\nSubject Editor for Ecography (since 2026), editor of Ardeola, and editor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife).\nPeer review for more than 20 journals, including Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.\nGrant review for the Agencia Estatal de Investigación (Spain), the Agence Nationale de la Recherche (France), the National Science Centre (Poland) and FONCyT (Argentina).\nPhD examination committees: four, at Humboldt-Universität zu Berlin, Universidad Complutense de Madrid and Universidad Pablo de Olavide.\nMember of Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), British Ecological Society."
   },
   {
     "objectID": "code.html",
@@ -291,21 +305,21 @@
     "href": "projects/index.html#current-projects",
     "title": "Projects",
     "section": "Current projects",
-    "text": "Current projects\n\n\n\n\n\n\nRANGESTEP · 2026–2030\n\nFrom individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds\nMechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.\nPrincipal investigator. Funded by the Agencia Estatal de Investigación and FEDER (PID2025-170606NA-I00). Team: Carlos A. Martín, Rafael Barrientos and David Notario (PhD student), with partners at CIBIO-InBIO, CTFC, Universidad Europea and Biodiversity Node.\n\n\n\n\n\n\n\n\nINTRADISP · 2025–2026\n\nIntraspecific dispersal variation in European birds\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Hosted at UCM, with collaborators at Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\nWildlife in Mediterranean river ecosystems\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.\nTeam member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (PhD student) and others.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\nSocial organisation and parasite sharing among rainforest understory birds\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member. Led by Javier Pérez-Tris and funded by CEBA."
+    "text": "Current projects\n\n\n\n\n\n\nRANGESTEP · 2027–2030\n\nFrom individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds\nMechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.\nPrincipal investigator. Funded by the Agencia Estatal de Investigación and FEDER (PID2025-170606NA-I00). Team: Carlos A. Martín, Rafael Barrientos and David Notario (PhD student), with partners at CIBIO-InBIO, CTFC, Universidad Europea and Biodiversity Node.\n\n\n\n\n\n\n\n\nINTRADISP · 2025–2026\n\nIntraspecific dispersal variation in European birds\nThis project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.\nPrincipal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes, PR17/24), with collaborators at Potsdam University and the BTO.\n\n\n\n\n\n\n\n\nRIMed-Fauna · 2024–2027\n\nWildlife in Mediterranean river ecosystems\nMediterranean rivers are extreme environments: flooding in winter, bone-dry in summer.\nTeam member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (PhD student) and others.\n\n\n\n\n\n\n\n\nSHAREPOINT · 2025–2027\n\nSocial organisation and parasite sharing among rainforest understory birds\nField-based research in French Guiana combining network analysis with disease ecology.\nTeam member; co-leader of the field campaign in French Guiana. Led by Javier Pérez-Tris and funded by CEBA."
   },
   {
     "objectID": "projects/index.html#completed-projects",
     "href": "projects/index.html#completed-projects",
     "title": "Projects",
     "section": "Completed projects",
-    "text": "Completed projects\n\n\nINCISE · 2022–2025\n\nIntegration of citizen science and standardised survey data\nIntegration of citizen science and standardised survey data to study biodiversity dynamics. Resigned after one year upon obtaining the UCM position.\nPrincipal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.\n\n\n\nBIOPIC · 2018–2023\n\nDemography, dispersal and biotic interactions under global change\nDisentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.\nWork package leader. Led by Damaris Zurell and funded by the German Research Foundation (DFG).\n\n\n\nRangeDyn · 2019–2021\n\nFrom pattern towards process in forecasts of species range dynamics\nMoving from pattern towards process for improved forecasts of species range dynamics.\nCore team. Led by Damaris Zurell and funded by the DAAD.\n\n\n\n2017–2018\n\nConservadurismo de nicho en poblaciones periféricas de aves\nFunded by a Proyecto de Investigación Santander-UCM.\n\n\n\n2013–2017\n\nConservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio\nFunded by the Ministerio de Ciencia e Innovación."
+    "text": "Completed projects\n\n\nINCISE · 2022–2025\n\nIntegration of citizen science and standardised survey data\nIntegration of citizen science and standardised survey data to study biodiversity dynamics. Resigned after one year upon obtaining the UCM position.\nPrincipal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.\n\n\n\nBIOPIC · 2018–2023\n\nDemography, dispersal and biotic interactions under global change\nDisentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.\nCore team member, leading the dispersal work package. Led by Damaris Zurell and funded by the German Research Foundation (DFG).\n\n\n\nImpactos-CC · 2021–2024\n\nUnderstanding and enhancing the impacts of citizen science in Spain\nTeam member. Funded by FECYT and led by Ibercivis and the Spanish Citizen Science Observatory.\n\n\n\nRangeDyn · 2019–2021\n\nFrom pattern towards process in forecasts of species range dynamics\nMoving from pattern towards process for improved forecasts of species range dynamics.\nTeam member. Led by Damaris Zurell and funded by the DAAD.\n\n\n\n2017–2018\n\nConservadurismo de nicho en poblaciones periféricas de aves\nFunded by a Proyecto de Investigación Santander-UCM.\n\n\n\n2013–2017\n\nConservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio\nFunded by the Ministerio de Ciencia e Innovación."
   },
   {
     "objectID": "projects/index.html#applied-projects",
     "href": "projects/index.html#applied-projects",
     "title": "Projects",
     "section": "Applied projects",
-    "text": "Applied projects\n\n\n\nBat atlas · 2024–2025\n\nBat habitat modelling\nSpatial distribution models for the Spanish Bat Atlas.\nContract with TRAGSA.\n\n\n\nBlack Stork · 2017–2018\n\nBlack Stork demography\nPopulation dynamics modelling that informed the Spanish Red List assessment.\nContract with the Junta de Castilla y León."
+    "text": "Applied projects\n\n\nBATMOD · 2024–2025\n\nSpatial modelling of bat habitat suitability in Mediterranean infrastructures\nDistribution models for the 29 species of the Atlas and Red Book of the Bats of Spain (SECEMU), delivered to the Ministry for the Ecological Transition in 2026.\nPrincipal investigator. Contract with CREAF.\n\n\n\nDemoCiN · 2018–2019\n\nBreeding success and demography of the black stork in Castilla y León\nAnalysis of black stork breeding success that informed the assessment of the species in the Red Book of the Birds of Spain (2021).\nPrincipal investigator. Contract with Saloro S.L. and the Junta de Castilla y León."
   },
   {
     "objectID": "projects/remined.html",
@@ -390,12 +404,5 @@
     "title": "Intraspecific variation and population dynamics",
     "section": "Publications",
     "text": "Publications\nPapers on this theme are listed with all the others on the Publications page."
-  },
-  {
-    "objectID": "index.html#service-and-recognition",
-    "href": "index.html#service-and-recognition",
-    "title": "Guillermo Fandos",
-    "section": "Service and recognition",
-    "text": "Service and recognition\n\nAccreditation R3 certificate as established researcher (2026); one research sexenio (six-year research merit, CNEAI).\nSubject Editor for Ecography (since 2026) and editor of Ardeola.\nPeer review for Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.\nGrant review for the Agencia Estatal de Investigación (Spain), CONICET (Argentina) and national research agencies in France and Poland.\nPhD examination committees at Humboldt-Universität zu Berlin (2019), Universidad Complutense de Madrid (2023) and Universidad Pablo de Olavide (2026).\nMember of Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), International Biogeography Society, British Ornithologists’ Union."
   }
 ]

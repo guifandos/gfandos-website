@@ -142,7 +142,7 @@ Using individual marking, and an array of state-of-the-art methodologies such as
 <!-- TODO: photo (steppe birds) -->
 :::
 ::: {.body}
-[RANGESTEP · 2026–2030]{.code}
+[RANGESTEP · 2027–2030]{.code}
 
 ### [From individual movement to range dynamics in Iberian steppe birds](projects/index.qmd#rangestep)
 
@@ -239,17 +239,17 @@ Field-based research in French Guiana combining network analysis with disease ec
 ## Service and recognition
 
 ::: {.service}
-**Accreditation** R3 certificate as established researcher (2026); one research sexenio (six-year research merit, CNEAI).
+**Accreditation** R3 certificate as established researcher (AEI, 2026); one research sexenio (2013–2020) and one teaching quinquenio.
 
-**Subject Editor** for *Ecography* (since 2026) and **editor** of *Ardeola*.
+**Subject Editor** for *Ecography* (since 2026), **editor** of *Ardeola*, and editor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife).
 
-**Peer review for** Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.
+**Peer review for** more than 20 journals, including Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.
 
-**Grant review** for the Agencia Estatal de Investigación (Spain), CONICET (Argentina) and national research agencies in France and Poland.
+**Grant review** for the Agencia Estatal de Investigación (Spain), the Agence Nationale de la Recherche (France), the National Science Centre (Poland) and FONCyT (Argentina).
 
-**PhD examination committees** at Humboldt-Universität zu Berlin (2019), Universidad Complutense de Madrid (2023) and Universidad Pablo de Olavide (2026).
+**PhD examination committees**: four, at Humboldt-Universität zu Berlin, Universidad Complutense de Madrid and Universidad Pablo de Olavide.
 
-**Member of** Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), International Biogeography Society, British Ornithologists' Union.
+**Member of** Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), British Ecological Society.
 :::
 
 :::
