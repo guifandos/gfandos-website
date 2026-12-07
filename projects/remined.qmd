@@ -20,14 +20,14 @@ Mediterranean rivers are defined by extremes. Winter floods reshape channels; su
 
 ## My Role
 
-I contribute species distribution modelling expertise and supervise Claudia Mediavilla's MSc research within the project. We're building models that integrate hydrological variability with wildlife occurrence data, a methodological challenge because most SDM approaches assume static environments.
+I carry out the camera-trap and movement analyses, working with Claudia Mediavilla Bailo, a PhD student in the project. We're building models that integrate hydrological variability with wildlife occurrence data, a methodological challenge because most SDM approaches assume static environments.
 
 We're also deploying camera traps to monitor wildlife use of riparian habitats across seasons.
 
 ## Team
 
-- **PI**: María del Mar Sánchez-Montoya (University of Murcia)
-- **Claudia Mediavilla** (MSc student & researcher)
+- **PI**: María del Mar Sánchez-Montoya (Universidad Complutense de Madrid)
+- **Claudia Mediavilla Bailo** (PhD student)
 - **Rafael Barrientos** (co-supervisor)
 - Multi-institutional team across Spanish universities
 
