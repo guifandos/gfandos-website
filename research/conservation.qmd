@@ -12,13 +12,6 @@ Urbanisation is spreading rapidly at a global scale, and assessing patterns of b
 
 More recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021).
 
-<!--
-  TODO (author): the sections added in February 2026 below this text were removed
-  in December 2026 because they were not in your old-site text and some details
-  went beyond the papers. They are in git history (commits a79b017 and 9957d85). Restore any
-  of them in your own words if you want them back.
--->
-
 ## Publications
 
 Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.

@@ -47,17 +47,6 @@ toc: true
 
 ## Field technology
 
-<!--
-  TODO (author): trimmed from your text (a79b017:outreach.qmd). Cut: "I'm
-  fascinated by how new technology can transform ecological research.
-  Currently I'm working with:", "There's something exciting about checking
-  SD cards and discovering what walked past while you weren't there.",
-  "Passive acoustic monitoring opens up possibilities for studying species
-  that are hard to detect visually." and "I enjoy sharing science beyond
-  academic circles." The bold "Camera trapping:" and "Bioacoustics:" leads
-  became plain sentences. Restore anything you want.
--->
-
 Camera trap networks in Mediterranean ecosystems, as part of the [RIMed-Fauna](projects/remined.qmd) project.
 
 AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https://scholar.google.es/citations?user=xKxS6YIAAAAJ).
