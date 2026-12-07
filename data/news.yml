@@ -1,0 +1,31 @@
+# News, newest first. The home page shows the latest five.
+# To add an item, copy one entry: `date` sorts, `when` is what is shown,
+# `text` is Markdown. Items from April 2026 on were added from the public
+# ORCID and Zenodo records (December 2026); reword them in your own voice.
+- date: '2026-11-01'
+  when: Nov 2026
+  text: 'New paper in *The Journal of Wildlife Management*, led by A. Iglesias-Donoso: [Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population](https://doi.org/10.1002/jwmg.70272).'
+- date: '2026-10-01'
+  when: Oct 2026
+  text: 'New paper in *Ibis*, led by I. de la Hera: [Revisiting avian wingtip shape indices](https://doi.org/10.1111/ibi.70142).'
+- date: '2026-09-23'
+  when: Sep 2026
+  text: 'Materials from my AEET Ecoinformatics workshops are on Zenodo: [occupancy models for citizen-science data](https://doi.org/10.5281/zenodo.22921708) and [reproducible pipelines with targets](https://doi.org/10.5281/zenodo.22923912).'
+- date: '2026-08-02'
+  when: Aug 2026
+  text: 'New paper in *Oikos*, led by J. Wolff, on how habitat fragmentation shapes within-species variation in dispersal kernels: [read it](https://doi.org/10.1002/oik.12209).'
+- date: '2026-08-01'
+  when: Aug 2026
+  text: 'New preprint on North American bird occupancy dynamics under climate and land-use change, led by K. Schifferle: [bioRxiv](https://doi.org/10.64898/2026.08.24.746675).'
+- date: '2026-04-01'
+  when: Apr 2026
+  text: 'New paper in *Biodiversity and Conservation* on cave-associated bats in Brazil, led by S. Perea: [read it](https://doi.org/10.1007/s10531-026-03335-7).'
+- date: '2026-02-02'
+  when: Feb 2026
+  text: 'New paper in *Communications Biology*: [Simple mechanistic traits outperform complex syndromes in predicting avian dispersal distances](https://doi.org/10.1038/s42003-026-09676-x) (Fandos, Robinson and Zurell). Code and data on [Zenodo](https://doi.org/10.5281/zenodo.18381686).'
+- date: '2026-02-01'
+  when: Feb 2026
+  text: In Vienna for the [EUFLYNET](https://www.cost.eu/actions/CA22117/) COST Action meeting on bird migration research.
+- date: '2025-01-01'
+  when: '2025'
+  text: Welcome to **David Notario** and **Claudia Mediavilla**, joining as researchers on [INTRADISP](projects/intradisp.qmd) and [RIMed-Fauna](projects/remined.qmd).
