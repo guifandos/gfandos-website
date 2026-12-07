@@ -124,7 +124,7 @@ main.content { padding-block: clamp(28px, 4vw, 48px) clamp(48px, 7vw, 86px); }
   padding-inline: var(--gutter);
   box-sizing: border-box;
 }
-.quarto-title .title { font-size: 2.2rem; margin-bottom: .3rem; }
+.quarto-title .title { font-size: clamp(1.75rem, 5vw, 2.2rem); margin-bottom: .3rem; }
 .quarto-title .subtitle.lead { font-size: 1rem; color: var(--ink-soft); margin: .5rem 0 0; }   // project subpages only
 #title-block-header { margin-bottom: clamp(24px, 3vw, 40px); }
 .quarto-title-meta, #title-block-header .description { display: none; }   // not used on this site
@@ -162,7 +162,7 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
     align-items: end;
     padding-block: clamp(48px, 7vw, 84px) clamp(32px, 4vw, 48px);
   }
-  h1 { font-size: 2.4rem; letter-spacing: -0.01em; line-height: 1.1; margin: 0; }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); letter-spacing: -0.01em; line-height: 1.1; margin: 0; }
   .role {
     font-family: var(--grotesk); font-weight: 500; font-size: clamp(1rem, 1.6vw, 1.2rem);
     color: var(--ink-soft); margin: 12px 0 0;
