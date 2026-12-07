@@ -53,6 +53,7 @@ Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Un
 [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)
 [ORCID](https://orcid.org/0000-0003-1579-9444)
 [GitHub](https://github.com/guifandos)
+[Prospective students](people.qmd#prospective-students)
 :::
 :::
 
@@ -67,7 +68,7 @@ Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Un
 ![](images/derived/cabaneros-band-1800.webp){fig-alt="Sierras de Cabañeros, Parque Nacional de Cabañeros: layered hills in evening haze"}
 :::
 
-::: {.band #research}
+::: {.band}
 ::: {.wrap}
 
 ## Research
@@ -115,14 +116,13 @@ Using individual marking, and an array of state-of-the-art methodologies such as
 :::
 
 ::: {.more}
-[Research overview →](research/index.qmd)
-[Considering a TFM or PhD? Get in touch →](people.qmd#prospective-students)
+[Research overview](research/index.qmd)
 :::
 
 :::
 :::
 
-::: {.band .projects-band #projects}
+::: {.band}
 ::: {.wrap}
 
 ## Projects
@@ -145,9 +145,9 @@ Using individual marking, and an array of state-of-the-art methodologies such as
 ::: {.body}
 [INTRADISP · 2024–2026]{.code}
 
-### [Why individuals of one species disperse differently](projects/intradisp.qmd)
+### [Intraspecific dispersal variation in European birds](projects/intradisp.qmd)
 
-Synthesising intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
+This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
 
 [Principal investigator. Hosted at UCM, with Potsdam University and the BTO.]{.facts}
 :::
@@ -160,9 +160,9 @@ Synthesising intraspecific dispersal variation using European bird ringing data 
 ::: {.body}
 [RIMed-Fauna · 2024–2027]{.code}
 
-### [Wildlife in Mediterranean rivers](projects/remined.qmd)
+### [Wildlife in Mediterranean river ecosystems](projects/remined.qmd)
 
-Mediterranean rivers flood in winter and run dry in summer. Camera trapping and distribution modelling in National Parks to see how terrestrial wildlife copes with that variability.
+Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability?
 
 [Team member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.]{.facts}
 :::
@@ -175,9 +175,9 @@ Mediterranean rivers flood in winter and run dry in summer. Camera trapping and 
 ::: {.body}
 [SHAREPOINT · 2025–2027]{.code}
 
-### [Social organisation and parasite sharing](projects/index.qmd#sharepoint)
+### [Social organisation and parasite sharing among rainforest understory birds](projects/index.qmd#sharepoint)
 
-Rainforest understory birds in French Guiana: field-based research combining network analysis with disease ecology.
+Field-based research in French Guiana combining network analysis with disease ecology.
 
 [Team member. Led by J. Pérez-Tris and funded by CEBA.]{.facts}
 :::
@@ -186,7 +186,7 @@ Rainforest understory birds in French Guiana: field-based research combining net
 :::
 
 ::: {.more}
-[All projects, including past ones →](projects/index.qmd)
+[All projects](projects/index.qmd)
 :::
 
 :::
@@ -201,13 +201,13 @@ Rainforest understory birds in French Guiana: field-based research combining net
 :::
 
 ::: {.more}
-[All publications →](publications.qmd)
+[All publications](publications.qmd)
 :::
 
 :::
 :::
 
-::: {.band .paper #news}
+::: {.band}
 ::: {.wrap}
 
 ## News
@@ -218,7 +218,7 @@ Rainforest understory birds in French Guiana: field-based research combining net
 :::
 :::
 
-::: {.band #service}
+::: {.band}
 ::: {.wrap}
 
 ## Service
@@ -232,8 +232,6 @@ Rainforest understory birds in French Guiana: field-based research combining net
 :::
 :::
 
-::: {.credit}
-::: {.wrap}
+::: {.credit .wrap}
 Landscape: Sierras de Cabañeros, photo [FrDr](https://commons.wikimedia.org/wiki/File:Parque_nacional_de_Caba%C3%B1eros_40.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (Wikimedia Commons). Other photos by Guillermo Fandos.
-:::
 :::

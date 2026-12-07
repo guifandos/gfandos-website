@@ -1,6 +1,5 @@
 ---
 title: "Teaching"
-subtitle: "Courses and open materials"
 description: "Teaching at Universidad Complutense de Madrid: courses in ecology, zoology, bioinformatics, and quantitative conservation biogeography."
 toc: true
 ---

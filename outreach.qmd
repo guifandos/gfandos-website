@@ -1,6 +1,5 @@
 ---
 title: "Outreach & Field Technology"
-subtitle: "Science communication, editorial work, and field innovation"
 description: "Science outreach, field technology (camera trapping, bioacoustics, AudioMoth), editorial work for Ardeola, open science practices, and international field experience."
 toc: true
 ---

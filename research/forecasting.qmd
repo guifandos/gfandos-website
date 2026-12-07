@@ -1,8 +1,7 @@
 ---
 title: "Improving biodiversity monitoring and modelling"
-subtitle: "Better models for better predictions"
-description: "Improving species distribution models with ecological processes: dispersal limitations, population dynamics, and data integration from citizen science and monitoring surveys."
-toc: true
+description: "Improving biodiversity monitoring and modelling"
+toc: false
 ---
 
 ::: {.photo .photo-right}
@@ -11,19 +10,12 @@ toc: true
 
 Global biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
 
-## The Limitation of Correlative Models
-
-Most species distribution models work by correlating where species occur with environmental conditions, then projecting to future climates. This works reasonably well for some purposes, but it misses crucial dynamics: Can the species actually disperse to newly suitable areas? Will populations persist through bad years? How do interactions with other species constrain distributions?
-
-## Process-Based Approaches
-
-I'm interested in models that incorporate these processes explicitly. This means combining species distribution models with population dynamics, dispersal kernels, and mechanistic constraints. The models become more complex, but also more honest about what drives species distributions.
-
-A concrete example: standard models might predict that a species "should" occur in northern Europe by 2050. But if that species only disperses 10 km per generation and there's 500 km of unsuitable habitat in between, it's not getting there. Process-based models can capture this.
-
-## Data Integration
-
-Good models need good data. I work on integrating different data sources (standardised monitoring surveys, citizen science observations, ringing recoveries) to improve both the spatial coverage and the temporal dynamics we can capture. Each data type has biases, but combining them thoughtfully can give us a more complete picture.
+<!--
+  TODO (author): the sections added in February 2026 below this text were removed
+  in December 2026 because they were not in your old-site text and some details
+  went beyond the papers. They are in git history (commits a79b017 and 9957d85). Restore any
+  of them in your own words if you want them back.
+-->
 
 ## Publications
 

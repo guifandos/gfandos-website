@@ -1,6 +1,5 @@
 ---
 title: "Projects"
-subtitle: "Current and past research projects"
 description: "Research projects on intraspecific dispersal variation (INTRADISP), Mediterranean river wildlife (RIMed-Fauna), and past projects on species distribution modelling and global change."
 toc: false
 page-layout: full

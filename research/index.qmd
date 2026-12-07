@@ -41,8 +41,8 @@ Using individual marking, and an array of state-of-the-art methodologies such as
 
 ## Big datasets and quantitative methods
 
-- **Ring-recovery data** from EURING and national schemes, one of the largest individual-level animal movement datasets in the world
-- **Citizen science observations** (especially eBird)
+- **Ring-recovery data** from EURING and national schemes
+- **Citizen science observations**
 - **Bayesian hierarchical models** implemented in R
 - **Camera trapping and bioacoustic monitoring** in the field
 
