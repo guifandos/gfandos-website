@@ -139,10 +139,25 @@ Using individual marking, and an array of state-of-the-art methodologies such as
 
 ::: {.tile}
 ::: {.img .blank}
+<!-- TODO: photo (steppe birds) -->
+:::
+::: {.body}
+[RANGESTEP · 2026–2030]{.code}
+
+### [From individual movement to range dynamics in Iberian steppe birds](projects/index.qmd#rangestep)
+
+Mechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.
+
+[Principal investigator. Funded by the Agencia Estatal de Investigación and FEDER.]{.facts}
+:::
+:::
+
+::: {.tile}
+::: {.img .blank}
 <!-- TODO: photo (a ringing photograph) -->
 :::
 ::: {.body}
-[INTRADISP · 2024–2026]{.code}
+[INTRADISP · 2025–2026]{.code}
 
 ### [Intraspecific dispersal variation in European birds](projects/intradisp.qmd)
 
@@ -224,7 +239,13 @@ Field-based research in French Guiana combining network analysis with disease ec
 ## Service
 
 ::: {.service}
+**Subject Editor** for *Ecography* (since 2026).
+
 **Peer review for** Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.
+
+**Grant review** for CONICET, Argentina (2020).
+
+**PhD examination committees** at Humboldt-Universität zu Berlin (2019), Universidad Complutense de Madrid (2023) and Universidad Pablo de Olavide (2026).
 
 **Member of** Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), International Biogeography Society, British Ornithologists' Union.
 :::

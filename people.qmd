@@ -18,40 +18,40 @@ page-layout: full
 
 ::: {.people}
 
+<!--
+  Each paragraph below is written by the person (60 to 80 words, third
+  person). Until it arrives the block shows only the photo slot, the name
+  and the role line; paste the paragraph where the TODO comment is.
+-->
+
 ::: {.person}
 ::: {.photo-slot}
 <!-- TODO: photo — add images/people/david.jpg when available -->
 :::
 ### David Notario Rincón
-[MSc student & researcher · INTRADISP]{.role}
+[PhD student, Universidad Complutense de Madrid · [RANGESTEP](projects/index.qmd#rangestep)]{.role}
 
-David is working on bird range dynamics under climate change, using ring-recovery data to understand how dispersal varies across environmental gradients.
-
-Co-supervised with Rafael Barrientos.
+<!-- TODO: paragraph from David -->
 :::
 
 ::: {.person}
 ::: {.photo-slot}
 <!-- TODO: photo — add images/people/claudia.jpg when available -->
 :::
-### Claudia Mediavilla
-[MSc student & researcher · [RIMed-Fauna](projects/remined.qmd)]{.role}
+### Claudia Mediavilla Bailo
+[PhD student, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd)]{.role}
 
-Claudia is studying wildlife in Mediterranean river ecosystems, combining camera trapping with species distribution modelling to understand how vertebrates cope with hydrological variability.
-
-Co-supervised with María del Mar Sánchez-Montoya and Rafael Barrientos.
+<!-- TODO: paragraph from Claudia -->
 :::
 
 ::: {.person}
 ::: {.photo-slot}
 <!-- TODO: photo — add images/people/hugo.jpg when available -->
 :::
-### Hugo Díaz Santaolalla
-[PhD student · CE3C (Portugal)]{.role}
+### Hugo Díez-Santaolalla
+[PhD student, University of Lisbon (CE3C) · co-supervised with Alejandra Zarzo-Arias and Luis Miguel Rosalino]{.role}
 
-Hugo works on carnivore dynamics and biotic interactions, exploring how species interactions shape distribution patterns.
-
-Co-supervised with Alejandra Zarzo.
+<!-- TODO: paragraph from Hugo -->
 :::
 
 :::

@@ -11,7 +11,7 @@ const showDoi = typeof templateParams !== 'undefined' && templateParams.doi;
 %>
 ::: {.pubs}
 <% for (const item of items) { %>
-::: {.pub}
+::: {.pub year="<%= item.year %>"}
 [<%= item.year %>]{.year}
 
 ::: {.ref}
