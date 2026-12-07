@@ -6,7 +6,7 @@
 //
 // The author's own name is bolded here, not in the data. Only "Fandos G" is
 // matched, so co-authors who share the surname are not bolded.
-const bold = (s) => String(s ?? '').replace(/\bFandos G\b/g, '**Fandos&nbsp;G**');
+const bold = (s) => String(s ?? '').replace(/\bFandos G\b/g, '**Fandos\u00a0G**');
 const showDoi = typeof templateParams !== 'undefined' && templateParams.doi;
 %>
 ::: {.pubs}
