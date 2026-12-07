@@ -49,7 +49,7 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 
 ### Doctoral school
 
-**Introduction to R programming**, UCM doctoral school.
+**Introduction to R programming** (20 h), UCM doctoral school.
 
 :::
 
@@ -59,10 +59,11 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 
 ## Workshops and training courses
 
-- [2026]{.year} Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor).
+- [2026]{.year} Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; [materials](https://doi.org/10.5281/zenodo.22923912)).
 - [2026]{.year} Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).
 - [2025]{.year} Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).
 - [2023]{.year} Symposium on movement ecology, XVI AEET Congress (coordinator).
+- [2022]{.year} Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online ([video](https://www.youtube.com/watch?v=OKEtldANpHA), [materials](https://doi.org/10.5281/zenodo.22921708)).
 - [2022]{.year} Renewable energies and animal movement, Elche (co-organiser, one week).
 - [2019]{.year} First RangeShiftR workshop, Berlin (organiser, one week).
 - [2019]{.year} Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).

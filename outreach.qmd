@@ -1,8 +1,49 @@
 ---
-title: "Outreach & Field Technology"
-description: "Science outreach, field technology (camera trapping, bioacoustics, AudioMoth), editorial work for Ardeola, open science practices, and international field experience."
+title: "Transfer & outreach"
+description: "Recorded talks, knowledge transfer to conservation agencies, science communication, field technology, editorial work and open science."
 toc: true
 ---
+
+## Recorded talks
+
+<!--
+  One ::: {.video} block per talk: an iframe from youtube-nocookie.com (the
+  video id is the part after watch?v=), then a caption line. Videos load only
+  when scrolled into view (loading="lazy").
+-->
+
+::: {.videos}
+
+::: {.video}
+```{=html}
+<iframe src="https://www.youtube-nocookie.com/embed/IyUoQRprhqM" title="Improving biodiversity predictions in a rapidly changing world" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+[2024]{.year} **Improving biodiversity predictions in a rapidly changing world.** Research seminar, Museo Nacional de Ciencias Naturales (MNCN-CSIC), Madrid.
+:::
+
+::: {.video}
+```{=html}
+<iframe src="https://www.youtube-nocookie.com/embed/RQBhAX_XDmw" title="Data and modelling challenges for biodiversity dynamic predictions" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+[2024]{.year} **Data and modelling challenges for biodiversity dynamic predictions.** European Ecological Forecasting Initiative seminar series (online).
+:::
+
+::: {.video}
+```{=html}
+<iframe src="https://www.youtube-nocookie.com/embed/OKEtldANpHA" title="Análisis de la ciencia ciudadana mediante modelos de ocupación" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+[2022]{.year} **Análisis de la ciencia ciudadana mediante modelos de ocupación** (in Spanish). Seminar of the AEET Ecoinformatics working group; [materials on Zenodo](https://doi.org/10.5281/zenodo.22921708).
+:::
+
+:::
+
+## Knowledge transfer
+
+- The [reporting protocol for species distribution models](https://doi.org/10.1111/ecog.04960) I co-authored, and whose web application I co-developed, is in the author guidelines of *Ecography* and *Diversity and Distributions* and is cited in the IUCN guidelines for identifying Key Biodiversity Areas.
+- Distribution models for the 29 species of the Atlas and Red Book of the Bats of Spain (SECEMU), delivered to the Ministry for the Ecological Transition in 2026 ([BATMOD](projects/index.qmd#batmod), contract with CREAF).
+- An analysis of black stork breeding success for Saloro S.L. and the Junta de Castilla y León that informed the species' assessment in the Red Book of the Birds of Spain (2021).
+- Editor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife), for which I wrote one chapter and edited others.
+- Training in camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN), 2026.
 
 ## Field technology
 
@@ -26,6 +67,11 @@ AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https
 
 I've participated in public engagement events like **Pint of Science** (as speaker in Berlin and co-coordinator in Potsdam) and **La Noche de los Investigadores**, where I've run workshops on bat ecology and camera trapping.
 
+- [2024]{.year} Invited talk on predicting biodiversity, eMallorca Experience forum; coverage in *Der Tagesspiegel* and *El País*.
+- [2020–2021]{.year} Pint of Science Potsdam (co-coordinator).
+- [2019]{.year} Pint of Science Berlin, RangeShifter session (speaker).
+- [2013–2017]{.year} European Researchers' Night: camera-trap and bat workshops.
+
 ::: {.banner}
 <!-- images/derived/outreach-field-1400.webp is a downscaled copy of
      images/outreach-field.jpg made by design/tools/derive-images.sh;
@@ -38,7 +84,7 @@ I'm also an active contributor and reviewer for [eBird](https://ebird.org/home),
 
 ## Editorial work
 
-I serve as **Editor for Ardeola**, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife). I also regularly review manuscripts for journals across ecology and conservation.
+I serve as **Editor for Ardeola**, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife), and since 2026 as **Subject Editor for *Ecography***. I also regularly review manuscripts for journals across ecology and conservation.
 
 
 ## Field experience
