@@ -1,1 +1,16 @@
 /.quarto/
+design/*.part
+design/avatar.b64
+_preview/
+design/snaps/
+
+**/*.quarto_ipynb
+
+# Stray root renders (the site renders to docs/; previews to _preview/)
+/site_libs/
+/*.html
+/index-listing.json
+
+# macOS
+.DS_Store
+**/.DS_Store

@@ -1,6 +1,5 @@
 ---
 title: "Teaching"
-subtitle: "Courses and open materials"
 description: "Teaching at Universidad Complutense de Madrid: courses in ecology, zoology, bioinformatics, and quantitative conservation biogeography."
 toc: true
 ---
@@ -9,11 +8,15 @@ Teaching is one of the most rewarding parts of my job. There's something deeply 
 
 I believe in learning by doing, whether that means getting your hands dirty in the field or wrestling with real datasets in R. Theory matters, but it sticks better when you've experienced the messiness of actual ecological data.
 
-![Field course at the Strait of Gibraltar](images/teaching-group.jpg){width=100% fig-alt="Field course with students"}
+I have taught more than 1,000 hours at universities in Spain and Germany, and my teaching was rated very positive in the DOCENTIA-UCM evaluation.
 
----
+::: {.banner}
+![Field course at the Strait of Gibraltar.](images/teaching-group.jpg){fig-alt="Field course with students"}
+:::
 
-## Current Courses (UCM)
+## Current courses (UCM)
+
+::: {.courses}
 
 ### Graduate
 
@@ -35,10 +38,32 @@ I believe in learning by doing, whether that means getting your hands dirty in t
 
 ### Continuing Education
 
-**[Bioinformatics in Biodiversity, Ecology and Evolution](https://www.ucm.es/bioinformatica-biodiversidad)**: I coordinate this expert-level course (150h) that introduces biologists to computational tools for ecological and evolutionary analysis.
+**[Bioinformatics in Biodiversity, Ecology and Evolution](https://www.ucm.es/bioinformatica-biodiversidad)**: I coordinated this expert-level course (150h, 2024–25), which introduces biologists to computational tools for ecological and evolutionary analysis.
 
----
+### Doctoral school
 
-## Teaching Materials
+**Introduction to R programming** (20 h), UCM doctoral school.
+
+:::
+
+## Earlier teaching
+
+- MSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): quantitative conservation biogeography, macroecology and statistics.
+
+## Workshops and training courses
+
+- [2026]{.year} Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; [materials](https://doi.org/10.5281/zenodo.22923912)).
+- [2026]{.year} Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).
+- [2025]{.year} Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).
+- [2023]{.year} Symposium on movement ecology, XVI AEET Congress (coordinator).
+- [2022]{.year} Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online ([video](https://www.youtube.com/watch?v=OKEtldANpHA), [materials](https://doi.org/10.5281/zenodo.22921708)).
+- [2022]{.year} Renewable energies and animal movement, Elche (co-organiser, one week).
+- [2019]{.year} First RangeShiftR workshop, Berlin (organiser, one week).
+- [2019]{.year} Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).
+- [2016]{.year} Bird species distribution models with ring-recovery data, UCM (30 h).
+
+## Teaching materials
 
 - [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/): MSc course co-developed with [Damaris Zurell](https://damariszurell.github.io/) at Potsdam University
+- [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) (Zenodo, 2026)
+- [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912) (Zenodo, 2026)

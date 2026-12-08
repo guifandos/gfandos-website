@@ -1,0 +1,335 @@
+# Publications: the single source for publications.qmd and the home page.
+#
+# Built from the public ORCID record 0000-0003-1579-9444 and Crossref
+# metadata (December 2026). To add a paper, copy one entry and edit it.
+# `selected: true` puts a paper on the home page. `type` is article,
+# chapter or preprint. Preprints that later appeared as articles are left out.
+- title: Anillamiento como fuente de información
+  authors: Fandos G, Leal A, Gordo Ó, Astudillo C, Del Moral JC
+  year: 2026
+  date: '2026-10-13'
+  journal: 'In: SEO/BirdLife (Gordo Ó, Morollón S, Del Moral JC, eds.) Atlas de migración: comportamiento espacial y dinámica temporal de las aves en España. SEO/BirdLife, Madrid'
+  doi: 10.31170/0112
+  type: chapter
+- title: Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population
+  authors: Iglesias-Donoso A, Fandos G, Caballero-Díaz C, Megía-Palma R, Barrientos R
+  year: 2026
+  date: '2026-11-01'
+  journal: The Journal of Wildlife Management
+  volume: '90'
+  pages: e70272
+  doi: 10.1002/jwmg.70272
+  type: article
+- title: 'Revisiting avian wingtip shape indices: a comparison of methods with empirical data'
+  authors: de la Hera I, Torres-Sánchez M, Arroyo JL, Rodríguez R, Fandos G, Gordo O
+  year: 2026
+  date: '2026-10-01'
+  journal: Ibis
+  pages: ibi.70142
+  doi: 10.1111/ibi.70142
+  type: article
+- title: Habitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes
+  authors: Wolff J, Fandos G, Albert CH, Bocedi G, Travis JMJ, Zurell D
+  year: 2026
+  date: '2026-08-01'
+  journal: Oikos
+  volume: '2026'
+  pages: e12209
+  doi: 10.1002/oik.12209
+  type: article
+- title: North American bird occupancy dynamics attributed to climate and land use change
+  authors: Schifferle K, Briscoe NJ, Fandos G, Heinicke S, Reyer CPO, Sauer IJ, Urban MC, Zurell D
+  year: 2026
+  date: '2026-08-01'
+  journal: bioRxiv
+  doi: 10.64898/2026.08.24.746675
+  type: preprint
+- title: Multidimensional diversity assessment of cave-associated bats in Brazil reveals major conservation gaps
+  authors: Perea S, de Oliveira HFM, Silva DC, de la Sancha NU, da Silva JM, Domingos FMCB, Fandos G
+  year: 2026
+  date: '2026-04-01'
+  journal: Biodiversity and Conservation
+  volume: '35'
+  pages: '141'
+  doi: 10.1007/s10531-026-03335-7
+  type: article
+- title: Simple mechanistic traits outperform complex syndromes in predicting avian dispersal distances
+  authors: Fandos G, Robinson RA, Zurell D
+  year: 2026
+  date: '2026-02-01'
+  journal: Communications Biology
+  volume: '9'
+  pages: '376'
+  doi: 10.1038/s42003-026-09676-x
+  type: article
+  selected: true
+- title: Could bi-axial orientation explain range expansion in a migratory songbird?
+  authors: Wynn J, Fandos G, Delmore K, Van Doren BM, Fransson T, Liedvogel M
+  year: 2025
+  date: '2025-01-01'
+  journal: Journal of Avian Biology
+  volume: '2025'
+  pages: e03196
+  doi: 10.1111/jav.03196
+  type: article
+- title: Consistent covariation of dispersal, life history and thermal niche across terrestrial arthropods
+  authors: Logghe G, Batsleer F, Fandos G, Maes D, Bonte D
+  year: 2025
+  date: '2025-01-01'
+  journal: bioRxiv
+  doi: 10.1101/2025.01.10.632369
+  type: preprint
+- title: Fitting individual-based models of spatial population dynamics to long-term monitoring data
+  authors: Malchow AK, Fandos G, Kormann UG, Grüebler MU, Kéry M, Hartig F, Zurell D
+  year: 2024
+  date: '2024-06-01'
+  journal: Ecological Applications
+  volume: '34'
+  pages: e2966
+  doi: 10.1002/eap.2966
+  type: article
+- title: Nearby night lighting, rather than sky glow, is associated with habitat selection by a top predator in human-dominated landscapes
+  authors: Barrientos R, Vickers W, Longcore T, Abelson ES, Dellinger J, Waetjen DP, Fandos G, Shilling FM
+  year: 2023
+  date: '2023-12-01'
+  journal: 'Philosophical Transactions of the Royal Society B: Biological Sciences'
+  volume: '378'
+  pages: '20220370'
+  doi: 10.1098/rstb.2022.0370
+  type: article
+- title: Large carnivore range expansion in Iberia in relation to different scenarios of permeability of human-dominated landscapes
+  authors: Pratzer M, Nill L, Kuemmerle T, Zurell D, Fandos G
+  year: 2023
+  date: '2023-01-01'
+  journal: Diversity and Distributions
+  volume: '29'
+  pages: 75–88
+  doi: 10.1111/ddi.13645
+  type: article
+  selected: true
+- title: Standardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds
+  authors: Fandos G, Talluto L, Fiedler W, Robinson RA, Thorup K, Zurell D
+  year: 2023
+  date: '2023-01-01'
+  journal: Journal of Animal Ecology
+  volume: '92'
+  pages: 158–170
+  doi: 10.1111/1365-2656.13838
+  type: article
+  selected: true
+- title: Understanding spatial patterns of poaching pressure using ranger logbook data to optimize future patrolling strategies
+  authors: Ghoddousi A, Van Cayzeele C, Negahdar P, …, Fandos G, … Kuemmerle T
+  year: 2022
+  date: '2022-07-01'
+  journal: Ecological Applications
+  volume: '32'
+  pages: e2601
+  doi: 10.1002/eap.2601
+  type: article
+- title: Spatially explicit models for decision-making in animal conservation and restoration
+  authors: Zurell D, König C, Malchow AK, Kapitza S, Bocedi G, Travis J, Fandos G
+  year: 2022
+  date: '2022-04-01'
+  journal: Ecography
+  volume: '2022'
+  pages: ecog.05787
+  doi: 10.1111/ecog.05787
+  type: article
+- title: Can dynamic occupancy models improve predictions of species' range dynamics? A test using Swiss birds
+  authors: Briscoe NJ, Zurell D, Elith J, …, Fandos G, … Guillera-Arroita G
+  year: 2021
+  date: '2021-09-01'
+  journal: Global Change Biology
+  volume: '27'
+  pages: 4269–4282
+  doi: 10.1111/gcb.15723
+  type: article
+- title: Dynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling
+  authors: Fandos G, Kéry M, Cano-Alonso LS, Carbonell I, Luis Tellería J
+  year: 2021
+  date: '2021-04-01'
+  journal: Ecosphere
+  volume: '12'
+  pages: e03469
+  doi: 10.1002/ecs2.3469
+  type: article
+- title: Habitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco
+  authors: Romero-Muñoz A, Fandos G, Benítez-López A, Kuemmerle T
+  year: 2021
+  date: '2021-02-01'
+  journal: Global Change Biology
+  volume: '27'
+  pages: 755–767
+  doi: 10.1111/gcb.15418
+  type: article
+  selected: true
+- title: 'Mind the gap: Effects of canopy clearings on temperate forest bat assemblages'
+  authors: Tena E, de Paz Ó, de la Peña R, Fandos G, Redondo M, Tellería JL
+  year: 2020
+  date: '2020-10-01'
+  journal: Forest Ecology and Management
+  volume: '474'
+  pages: '118341'
+  doi: 10.1016/j.foreco.2020.118341
+  type: article
+- title: 'Distribution of the European turtle dove (Streptopelia turtur) at the edge of the South-Western Palaearctic: transboundary differences and conservation prospects'
+  authors: Tellería JL, Carbonell R, Fandos G, … Ramírez Á
+  year: 2020
+  date: '2020-10-01'
+  journal: European Journal of Wildlife Research
+  volume: '66'
+  pages: '74'
+  doi: 10.1007/s10344-020-01414-w
+  type: article
+- title: A standard protocol for reporting species distribution models
+  authors: Zurell D, Franklin J, König C, …, Fandos G, … Merow C
+  year: 2020
+  date: '2020-09-01'
+  journal: Ecography
+  volume: '43'
+  pages: 1261–1277
+  doi: 10.1111/ecog.04960
+  type: article
+  selected: true
+- title: Seasonal niche tracking of climate emerges at the population level in a migratory bird
+  authors: Fandos G, Rotics S, Sapir N, Fiedler W, Kaatz M, Wikelski M, Nathan R, Zurell D
+  year: 2020
+  date: '2020-09-01'
+  journal: 'Proceedings of the Royal Society B: Biological Sciences'
+  volume: '287'
+  pages: '20201799'
+  doi: 10.1098/rspb.2020.1799
+  type: article
+  selected: true
+- title: 'Winter Bird Richness Distribution in the South-Western Palearctic: Current Patterns and Potential Changes'
+  authors: Tellería JL, Fandos G, Fernández-López J
+  year: 2020
+  date: '2020-07-01'
+  journal: Ardeola
+  volume: '68'
+  pages: 17–32
+  doi: 10.13157/arla.68.1.2021.ra2
+  type: article
+- title: 'Size does matter: Passive sampling in urban parks of a regional bat assemblage'
+  authors: Tena E, Fandos G, de Paz Ó, de la Peña R, Tellería JL
+  year: 2020
+  date: '2020-04-01'
+  journal: Urban Ecosystems
+  volume: '23'
+  pages: 227–234
+  doi: 10.1007/s11252-019-00913-2
+  type: article
+- title: Seasonal niche-tracking behaviour of two partially migratory passerines
+  authors: Fandos G, Tellería JL
+  year: 2020
+  date: '2020-04-01'
+  journal: Ibis
+  volume: '162'
+  pages: 307–317
+  doi: 10.1111/ibi.12721
+  type: article
+- title: BioExtreme hackathon en el Museum für Naturkunde de Berlín, Alemania
+  authors: Varela S, Sbrocco E, Tarroso P, …, Fandos G, … Tietje M
+  year: 2019
+  date: '2019-04-01'
+  journal: Ecosistemas
+  volume: '28'
+  pages: '129'
+  doi: 10.7818/ecos.1707
+  type: article
+- title: 'Constraints on raptor distribution at the southwestern boundary of the Palaearctic: implications for conservation'
+  authors: Tellería JL, Fandos G, Tena E, Carbonell R, Onrubia A, Qninba A, Ramírez Á
+  year: 2019
+  date: '2019-03-01'
+  journal: Biodiversity and Conservation
+  volume: '28'
+  pages: 603–619
+  doi: 10.1007/s10531-018-1677-9
+  type: article
+- title: Genome-wide signals of drift and local adaptation during rapid lineage divergence in a songbird
+  authors: Friis G, Fandos G, Zellmer AJ, McCormack JE, Faircloth BC, Milá B
+  year: 2018
+  date: '2018-12-01'
+  journal: Molecular Ecology
+  volume: '27'
+  pages: 5137–5153
+  doi: 10.1111/mec.14946
+  type: article
+- title: Linking seasonal home range size with habitat selection and movement in a mountain ungulate
+  authors: Viana DS, Granados JE, Fandos P, …, Fandos G, … Soriguer RC
+  year: 2018
+  date: '2018-12-01'
+  journal: Movement Ecology
+  volume: '6'
+  pages: '1'
+  doi: 10.1186/s40462-017-0119-8
+  type: article
+- title: 'Range compression of migratory passerines in wintering grounds of the Western Mediterranean: conservation prospects'
+  authors: Fandos G, Tellería JL
+  year: 2018
+  date: '2018-09-01'
+  journal: Bird Conservation International
+  volume: '28'
+  pages: 462–474
+  doi: 10.1017/s0959270917000120
+  type: article
+- title: Habitat segregation by breeding origin in the declining populations of European Robins wintering in southern Iberia
+  authors: De La Hera I, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
+  year: 2018
+  date: '2018-04-01'
+  journal: Ibis
+  volume: '160'
+  pages: 355–364
+  doi: 10.1111/ibi.12549
+  type: article
+- title: Stable Isotope Analysis Reveals Biases in the Performance of a Morphological Method to Distinguish the Migratory Behaviour of European Robins Erithacus Rubecula
+  authors: Hera IDL, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
+  year: 2017
+  date: '2017-07-01'
+  journal: Ardeola
+  volume: '64'
+  pages: 67–76
+  doi: 10.13157/arla.64.2.2017.sc1
+  type: article
+- title: Effect of Climate Change on Mediterranean Winter Ranges of Two Migratory Passerines
+  authors: Tellería JL, Fernández-López J, Fandos G
+  year: 2016
+  date: '2016-01-01'
+  journal: PLOS ONE
+  volume: '11'
+  pages: e0146958
+  doi: 10.1371/journal.pone.0146958
+  type: article
+- title: 'Winter Distribution of Passerine Richness in the Maghreb (North Africa): A Conservation Assessment'
+  authors: Tellería JL, Fandos G, López JF, Onrubia A, Refoyo P
+  year: 2014
+  date: '2014-12-01'
+  journal: Ardeola
+  volume: '61'
+  pages: 335–350
+  doi: 10.13157/arla.61.2.2014.335
+  type: article
+- title: Using ring records and field surveys to predict the winter distribution of a migratory passerine
+  authors: Tellería JL, Fernández-López J, Fandos G
+  year: 2014
+  date: '2014-10-01'
+  journal: Bird Study
+  volume: '61'
+  pages: 527–536
+  doi: 10.1080/00063657.2014.953033
+  type: article
+- title: Effect of wildlife refuges on small carnivores in a hunting area in Mediterranean habitat
+  authors: Fernández-López J, Fandos G, Cano-Alonso LS, García FJ, Tellería JL
+  year: 2014
+  date: '2014-01-01'
+  journal: Hystrix-Italian Journal of Mammalogy
+  doi: 10.4404/hystrix-25.1-9437
+  type: article
+- title: 'Incursion of domestic carnivores around urban areas: a test in central Spain'
+  authors: Fandos G, Fernández-López J, Tellería JL
+  year: 2012
+  date: '2012-01-01'
+  journal: mammalia
+  volume: '76'
+  doi: 10.1515/mammalia-2011-0050
+  type: article

@@ -1,123 +1,307 @@
 ---
 title: "Guillermo Fandos"
-subtitle: "Spatial Ecologist & Conservation Scientist"
-description: "Guillermo Fandos - spatial ecologist and Assistant Professor at Universidad Complutense de Madrid. Research on animal dispersal, species distribution modelling, and biodiversity forecasting."
+description: "Guillermo Fandos - quantitative ecologist and Assistant Professor at Universidad Complutense de Madrid. Research on animal dispersal, species distribution modelling, and biodiversity forecasting."
 image: images/avatar.jpg
-image-alt: "Guillermo Fandos, spatial ecologist"
+image-alt: "Guillermo Fandos, quantitative ecologist"
 toc: false
-about:
-  id: hero
-  template: trestles
-  image-shape: round
-  image-width: 15em
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:gfandos@ucm.es
-    - icon: mortarboard-fill
-      text: Google Scholar
-      href: https://scholar.google.es/citations?user=8zRbuNgAAAAJ
-    - icon: building
-      text: UCM Profile
-      href: https://produccioncientifica.ucm.es/investigadores/446092/detalle
-    - icon: github
-      text: GitHub
-      href: https://github.com/guifandos
-    - icon: person-badge
-      text: ORCID
-      href: https://orcid.org/0000-0003-1579-9444
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/g_fandos
-page-layout: full
+page-layout: custom
+listing:
+  - id: selected-publications
+    contents: data/publications.yml
+    template: _templates/publications.ejs.md
+    include:
+      selected: true
+    sort: "date desc"
+  - id: latest-news
+    contents: data/news.yml
+    template: _templates/news.ejs.md
+    sort: "date desc"
+    max-items: 5
 ---
 
-:::{#hero}
+<!-- Person schema. Keep every value matching the hero, the footer and the research themes. -->
 
-I am a spatial ecologist interested in the processes that drive the distribution and abundance of animal populations. My work combines fieldwork, large-scale data synthesis, and quantitative modelling to tackle questions in conservation biology, biogeography, and movement ecology.
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Guillermo Fandos",
+  "jobTitle": "Assistant Professor",
+  "email": "gfandos@ucm.es",
+  "url": "https://www.gfandos.com",
+  "image": "https://www.gfandos.com/images/avatar.jpg",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Complutense de Madrid",
+    "department": {
+      "@type": "Organization",
+      "name": "Departamento de Biodiversidad, Ecología y Evolución"
+    }
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad Complutense de Madrid"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0003-1579-9444",
+    "https://scholar.google.es/citations?user=8zRbuNgAAAAJ",
+    "https://www.researchgate.net/profile/Guillermo-Fandos",
+    "https://github.com/guifandos",
+    "https://twitter.com/g_fandos",
+    "https://produccioncientifica.ucm.es/investigadores/446092/detalle"
+  ],
+  "knowsAbout": [
+    "quantitative ecology",
+    "species distribution modelling",
+    "biodiversity conservation and global change",
+    "biodiversity monitoring and modelling",
+    "intraspecific variation and population dynamics",
+    "animal movement in dynamic landscapes"
+  ]
+}
+</script>
+```
 
-I work as **Assistant Professor** at [Universidad Complutense de Madrid](https://www.ucm.es/bee/directorio/?id=29786), where I combine research with teaching.
+<!--
+  Home page. Every section is a fenced div (::: {.class}) styled in
+  styles/lattice.scss.
+  Publications and news are not written here: they come from
+  data/publications.yml (entries with `selected: true`) and data/news.yml
+  (latest five) through the listings declared above, rendered by the
+  templates in _templates/. To add a paper or a news item, edit the YAML.
+  Projects are ::: {.tile} blocks inside ::: {.tiles}; see the comment above
+  them for how to add one or swap a photograph in.
+  The landscape band is CC BY-SA 4.0 (Wikimedia Commons): keep the credit
+  line at the end of the page if you keep the image.
+-->
 
-### Interests
+::: {.hero}
+::: {.wrap .hero-grid}
 
-- Conservation biology
-- Biogeography
-- Biodiversity modelling
-- Citizen science
-- Movement ecology
+::: {.hero-text}
+# Guillermo Fandos
 
-### Education
+::: {.role}
+Quantitative ecologist · Universidad Complutense de Madrid
+:::
 
-- **PhD in Ecology**, 2017 -- Universidad Complutense de Madrid
-- **MSc Conservation Biology**, 2012 -- Universidad Complutense de Madrid
-- **BSc Biology**, 2011 -- Universidad Complutense de Madrid
+<!-- Lede adapted to the first person from the author's own Ecography
+     Subject Editor bio (October 2026); "acoustic" added at his request. -->
+::: {.lede}
+I study how animal movement and dispersal shape where species occur, and how those patterns can be monitored and forecast. My work combines species distribution models, hierarchical and occupancy–detection models, and the integration of structured surveys with citizen-science, camera-trap and acoustic data, to study biodiversity change while accounting for observation bias and sampling effort.
+
+Assistant Professor in the [Department of Biodiversity, Ecology and Evolution](https://www.ucm.es/bee), [Universidad Complutense de Madrid](https://www.ucm.es/), and member of the research group [Biología Evolutiva y de la Conservación](https://www.ucm.es/bcv).
+:::
+
+::: {.idlinks}
+[gfandos@ucm.es](mailto:gfandos@ucm.es)
+[Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)
+[ORCID](https://orcid.org/0000-0003-1579-9444)
+[ResearchGate](https://www.researchgate.net/profile/Guillermo-Fandos)
+[GitHub](https://github.com/guifandos)
+[UCM research portal](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
+:::
+:::
+
+::: {.portrait}
+![](images/avatar.jpg){fig-alt="Portrait of Guillermo Fandos"}
+:::
+
+:::
+:::
+
+::: {.place}
+![](images/derived/cabaneros-band-1800.webp){fig-alt="Sierras de Cabañeros, Parque Nacional de Cabañeros: layered hills in evening haze"}
+:::
+
+::: {.band}
+::: {.wrap}
+
+## Research
+
+::: {.intro}
+I like to apply a hierarchical approach ranging from years to decades, from field plots to entire continents, and from individuals to populations, species and communities.
+:::
+
+<!--
+  The four themes, in the author's order, with his own text (design/sources/
+  author-texts.md). A theme is a ::: {.theme} block: a linked h3 and one
+  paragraph. Only a theme with a real photograph gets a ::: {.photo} block.
+-->
+::: {.themes}
+
+::: {.theme}
+### [Biodiversity conservation and global change](research/conservation.qmd)
+
+Habitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.
+:::
+
+::: {.theme .with-photo}
+::: {.text}
+### [Improving biodiversity monitoring and modelling](research/forecasting.qmd)
+
+Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
+:::
+::: {.photo}
+![Deploying an AudioMoth acoustic recorder on an almond tree.](images/derived/audiomoth-fig-1200.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree"}
+:::
+:::
+
+::: {.theme}
+### [Intraspecific variation and population dynamics](research/intraspecific.qmd)
+
+Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020).
+:::
+
+::: {.theme}
+### [Animal movement in dynamic landscapes](research/dispersal.qmd)
+
+Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
+:::
 
 :::
 
----
-
-## What I Do
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-4}
-### Movement & Dispersal
-Understanding how animals move across landscapes, from daily foraging to lifetime dispersal events, and what this means for population connectivity and range dynamics.
-:::
-
-::: {.g-col-12 .g-col-md-4}
-### Conservation & Global Change
-Translating ecological models into conservation tools for threatened species, large carnivore management, and habitat connectivity under climate change.
-:::
-
-::: {.g-col-12 .g-col-md-4}
-### Teaching & Mentoring
-Training students in quantitative ecology, from R programming basics to advanced species distribution modelling.
+::: {.more}
+[Research overview](research/index.qmd)
 :::
 
 :::
-
-[More about my research](research/index.qmd)
-
----
-
-## Current Projects
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-### [INTRADISP](projects/intradisp.qmd)
-**Principal Investigator**
-Why do individuals of the same species disperse so differently? We're using European bird ringing data to find out.
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### [RIMed-Fauna](projects/remined.qmd)
-**Team member**
-How does wildlife adapt to the extreme seasonality of Mediterranean rivers? Camera trapping and SDMs in National Parks.
+::: {.band}
+::: {.wrap}
+
+## Projects
+
+<!--
+  Project tiles (BRIEF.md sections 11 and 12). Each ::: {.tile} holds an
+  ::: {.img} block and a ::: {.body} block: mono code line (acronym · years),
+  a title whose link makes the whole tile clickable, one paragraph, then one
+  plain sentence with role, host, PI or funder. A tile without a photograph
+  uses ::: {.img .blank} with nothing inside; to add the photo later, replace
+  that empty block with ::: {.img} and an image line (see the RIMed-Fauna
+  tile).
+-->
+::: {.tiles}
+
+::: {.tile}
+::: {.img .blank}
+<!-- TODO: photo (steppe birds) -->
+:::
+::: {.body}
+[RANGESTEP · 2027–2030]{.code}
+
+### [From individual movement to range dynamics in Iberian steppe birds](projects/index.qmd#rangestep)
+
+Mechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.
+
+[Principal investigator. Funded by the Agencia Estatal de Investigación and FEDER.]{.facts}
+:::
+:::
+
+::: {.tile}
+::: {.img .blank}
+<!-- TODO: photo (a ringing photograph) -->
+:::
+::: {.body}
+[INTRADISP · 2025–2026]{.code}
+
+### [Intraspecific dispersal variation in European birds](projects/intradisp.qmd)
+
+Why do individuals of the same species disperse so differently? This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
+
+[Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes).]{.facts}
+:::
+:::
+
+::: {.tile}
+::: {.img}
+![](images/derived/monfrague-card-900.webp){fig-alt="Salto del Gitano and the Tajo at dusk, Parque Nacional de Monfragüe"}
+:::
+::: {.body}
+[RIMed-Fauna · 2024–2027]{.code}
+
+### [Wildlife in Mediterranean river ecosystems](projects/remined.qmd)
+
+Mediterranean rivers are extreme environments: flooding in winter, bone-dry in summer. How does terrestrial wildlife cope with this variability, and how will climate change affect these dynamics?
+
+[Team member. Led by M. M. Sánchez-Montoya and funded by the Red de Parques Nacionales.]{.facts}
+:::
+:::
+
+::: {.tile}
+::: {.img .blank}
+<!-- TODO: photo -->
+:::
+::: {.body}
+[SHAREPOINT · 2025–2027]{.code}
+
+### [Social organisation and parasite sharing among rainforest understory birds](projects/index.qmd#sharepoint)
+
+Field-based research in French Guiana combining network analysis with disease ecology.
+
+[Team member. Led by J. Pérez-Tris and funded by CEBA.]{.facts}
+:::
 :::
 
 :::
 
+::: {.more}
 [All projects](projects/index.qmd)
+:::
 
----
+:::
+:::
+
+::: {.band #publications}
+::: {.wrap}
+
+## Selected publications
+
+::: {#selected-publications}
+:::
+
+::: {.more}
+[All publications](publications.qmd)
+:::
+
+:::
+:::
+
+::: {.band}
+::: {.wrap}
 
 ## News
 
-- **Feb 2026**: New paper in *Communications Biology*: [Dispersal syndromes across the tree of life](https://www.nature.com/articles/s42003-026-09676-x) (Fandos et al. 2026)
-- **Feb 2026**: In Vienna for the [EUFLYNET](https://www.cost.eu/actions/CA22117/) COST Action meeting on bird migration research
-- **2025**: Welcome to **David Notario** and **Claudia Mediavilla** joining as researchers in our projects
+::: {#latest-news}
+:::
 
----
+:::
+:::
 
-## Contact
+::: {.band}
+::: {.wrap}
 
-**Guillermo Fandos**
-Dept. Biodiversidad, Ecologia y Evolucion
-Universidad Complutense de Madrid
-C/ Jose Antonio Novais 12, 28040 Madrid
+## Service and recognition
 
-![Universidad Complutense de Madrid](images/logos/ucm.svg){width=120 fig-alt="UCM logo"}
+::: {.service}
+**Accreditation** R3 certificate as established researcher (AEI, 2026); one research sexenio (2013–2020) and one teaching quinquenio.
 
-[gfandos@ucm.es](mailto:gfandos@ucm.es)
+**Subject Editor** for *Ecography* (since 2026), **editor** of *Ardeola*, and content coordinator and scientific committee member of the [Atlas de migración de las aves en España](https://atlasmigracion.seo.org/es/) (SEO/BirdLife, 2026).
+
+**Peer review for** more than 20 journals, including Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.
+
+**Grant review** for the Agencia Estatal de Investigación (Spain), the Agence Nationale de la Recherche (France), the National Science Centre (Poland) and FONCyT (Argentina).
+
+**PhD examination committees**: four, at Humboldt-Universität zu Berlin, Universidad Complutense de Madrid and Universidad Pablo de Olavide.
+
+**Member of** Asociación Española de Ecología Terrestre (AEET), Sociedad Española de Ornitología (SEO/BirdLife), Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM), Sociedad Española para la Conservación y Estudio de los Murciélagos (SECEMU), British Ecological Society.
+:::
+
+:::
+:::
+
+::: {.credit .wrap}
+Landscape: Sierras de Cabañeros, photo [FrDr](https://commons.wikimedia.org/wiki/File:Parque_nacional_de_Caba%C3%B1eros_40.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (Wikimedia Commons). Other photos by Guillermo Fandos.
+:::

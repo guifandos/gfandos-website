@@ -1,57 +1,38 @@
-# Guillermo Fandos - Personal Website
+# Guillermo Fandos - personal website
 
 Academic website built with [Quarto](https://quarto.org/).
 
-## Quick Start
+## Build
 
 ```bash
-# 1. Add your photo
-cp /path/to/your/photo.jpg images/avatar.jpg
-
-# 2. Preview locally
-quarto preview
-
-# 3. Build
-quarto render
+quarto preview    # local preview while editing
+quarto render     # writes the site to docs/
 ```
 
-## Deploy to GitHub Pages
+The rendered site goes to `docs/` (`output-dir` in `_quarto.yml`). GitHub
+Pages serves it from that folder, so commit `docs/` after rendering. There is
+no GitHub Actions workflow.
 
-1. Create a new repository on GitHub
-2. Push this folder
-3. Go to Settings > Pages > Source: GitHub Actions
-4. The workflow will deploy automatically on each push
+## Adding content
 
-## Images to Add Later
+- **A paper**: copy one entry in `data/publications.yml` and edit it. Add
+  `selected: true` to show it on the home page. Both the home page and
+  `publications.qmd` read this file.
+- **A news item**: copy one entry in `data/news.yml`. The home page shows the
+  latest five.
+- **A team photo**: save it as `images/people/<name>.jpg` and put
+  `![](images/people/<name>.jpg){fig-alt="..."}` inside that person's
+  `::: {.photo-slot}` block in `people.qmd`, replacing the TODO comment.
+- **A project photo**: in `index.qmd` or `projects/index.qmd`, change the
+  tile's `::: {.img .blank}` to `::: {.img}` and replace the TODO comment with
+  an image line, as in the RIMed-Fauna tile.
+- **Text**: edit the `.qmd` pages. Site settings, navbar and footer are in
+  `_quarto.yml`; colours, type and layout classes are in `styles/lattice.scss`.
 
-When you have them, add these images:
+## Design notes and tools
 
-```
-images/
-├── avatar.jpg              ✅ Required (your portrait)
-├── hero-field.jpg          Optional (fieldwork photo for homepage)
-├── logo.png                Optional (navbar logo)
-├── favicon.png             Optional (browser tab icon)
-├── people/
-│   ├── david.jpg           Optional (team photos)
-│   ├── claudia.jpg
-│   └── hugo.jpg
-└── research/
-    ├── dispersal.jpg       Optional (research line images)
-    ├── forecasting.jpg
-    └── conservation.jpg
-```
-
-After adding images, uncomment the relevant lines in:
-- `index.qmd` (hero image)
-- `people.qmd` (team photos)
-- `research/index.qmd` (research line images)
-
-## Customize
-
-- Edit `_quarto.yml` for site settings
-- Edit `.qmd` files for content
-- Edit `styles/custom.scss` for colors/fonts
+See `design/README.md` for the design brief, the content sources and the
+screenshot tools.
 
 ## Contact
 
