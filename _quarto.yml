@@ -8,8 +8,6 @@ project:
   render:
     - "*.qmd"
     - "**/*.qmd"
-    - "!AUDIT-REPORT.md"
-    - "!ACTION-PLAN.md"
 
 website:
   title: "Guillermo Fandos"
@@ -70,6 +68,9 @@ website:
       - icon: person-badge
         href: https://orcid.org/0000-0003-1579-9444
         aria-label: ORCID
+      - icon: journal-text
+        href: https://www.researchgate.net/profile/Guillermo-Fandos
+        aria-label: ResearchGate
       - icon: envelope
         href: mailto:gfandos@ucm.es
         aria-label: Email

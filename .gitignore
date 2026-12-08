@@ -10,3 +10,7 @@ design/snaps/
 /site_libs/
 /*.html
 /index-listing.json
+
+# macOS
+.DS_Store
+**/.DS_Store

@@ -39,15 +39,6 @@ I analysed intraspecific seasonal niche dynamics comparing migratory and sedenta
 
 Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
 
-<!--
-  TODO (author): from your text (a79b017:research/index.qmd) the
-  "Big datasets and quantitative methods" bullet list (ring-recovery data,
-  citizen science, Bayesian hierarchical models, camera trapping and
-  bioacoustics) and "I am committed to open science." were cut because the
-  themes above already cover them; "and several other institutions" was
-  trimmed from the collaborators sentence. Restore anything you want.
--->
-
 ## Collaborators
 
 I work regularly with researchers at Potsdam University (Germany), the British Trust for Ornithology (UK) and the Swiss Ornithological Institute. See the [People](../people.qmd) page.

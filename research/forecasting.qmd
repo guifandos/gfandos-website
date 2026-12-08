@@ -10,13 +10,6 @@ toc: false
 
 Global biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
 
-<!--
-  TODO (author): the sections added in February 2026 below this text were removed
-  in December 2026 because they were not in your old-site text and some details
-  went beyond the papers. They are in git history (commits a79b017 and 9957d85). Restore any
-  of them in your own words if you want them back.
--->
-
 ## Publications
 
 Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.
