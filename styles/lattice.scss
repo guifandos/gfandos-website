@@ -157,9 +157,9 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
 .hero {
   .hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 272px;   // text, portrait
-    gap: clamp(28px, 5vw, 72px);
-    align-items: end;
+    grid-template-columns: minmax(0, 1fr) 300px;   // text, portrait
+    gap: clamp(28px, 4vw, 56px);
+    align-items: start;                            // portrait top aligns with the name
     padding-block: clamp(48px, 7vw, 84px) clamp(32px, 4vw, 48px);
   }
   h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); letter-spacing: -0.01em; line-height: 1.1; margin: 0; }
@@ -175,6 +175,7 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
   }
 }
 .portrait {
+  margin-top: .35rem;                             // optical alignment with the h1 cap height
   p { margin: 0; }
   img {
     width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 28%;

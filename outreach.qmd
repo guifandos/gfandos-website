@@ -42,7 +42,7 @@ toc: true
 - The [reporting protocol for species distribution models](https://doi.org/10.1111/ecog.04960) I co-authored, and whose web application I co-developed, is in the author guidelines of *Ecography* and *Diversity and Distributions* and is cited in the IUCN guidelines for identifying Key Biodiversity Areas.
 - Distribution models for the 29 species of the Atlas and Red Book of the Bats of Spain (SECEMU), delivered to the Ministry for the Ecological Transition in 2026 ([BATMOD](projects/index.qmd#batmod), contract with CREAF).
 - An analysis of black stork breeding success for Saloro S.L. and the Junta de Castilla y León that informed the species' assessment in the Red Book of the Birds of Spain (2021).
-- Editor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife), for which I wrote one chapter and edited others.
+- Content coordinator and scientific committee member of the [Atlas de migración de las aves en España](https://atlasmigracion.seo.org/es/) (SEO/BirdLife, 2026), where I wrote the chapter on ringing as a source of information and coordinated species accounts.
 - Training in camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN), 2026.
 
 ## Field technology
@@ -54,12 +54,12 @@ AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https
 
 ## Science communication
 
-I've participated in public engagement events like **Pint of Science** (as speaker in Berlin and co-coordinator in Potsdam) and **La Noche de los Investigadores**, where I've run workshops on bat ecology and camera trapping.
-
-- [2024]{.year} Invited talk on predicting biodiversity, eMallorca Experience forum; coverage in *Der Tagesspiegel* and *El País*.
+- [2024]{.year} [Comprender y predecir la biodiversidad en un mundo cambiante](https://2024.emallorcaexperience.ultimahora.es/eforum.html), invited talk at the eForum, eMallorca Experience, Palma.
+- [2024]{.year} Coverage of my research in *El País* and *Der Tagesspiegel*.
 - [2020–2021]{.year} Pint of Science Potsdam (co-coordinator).
 - [2019]{.year} Pint of Science Berlin, RangeShifter session (speaker).
-- [2013–2017]{.year} European Researchers' Night: camera-trap and bat workshops.
+- [2015–2016]{.year} European Bat Night in Madrid, with SECEMU.
+- [2013–2017]{.year} European Researchers' Night (La Noche de los Investigadores): camera-trap and bat workshops.
 
 ::: {.banner}
 <!-- images/derived/outreach-field-1400.webp is a downscaled copy of

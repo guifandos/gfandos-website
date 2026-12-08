@@ -81,8 +81,9 @@ website:
   page-footer:
     left: |
       **Guillermo Fandos**\
-      Dept. Biodiversidad, Ecología y Evolución\
-      Facultad de Ciencias Biológicas, Universidad Complutense de Madrid\
+      [Dept. Biodiversidad, Ecología y Evolución](https://www.ucm.es/bee)\
+      Facultad de Ciencias Biológicas, [Universidad Complutense de Madrid](https://www.ucm.es/)\
+      Research group [Biología Evolutiva y de la Conservación](https://www.ucm.es/bcv)\
       C/ José Antonio Novais 12, 28040 Madrid, Spain\
       [gfandos@ucm.es](mailto:gfandos@ucm.es)
     center: |
@@ -90,7 +91,7 @@ website:
       [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)\
       [ORCID 0000-0003-1579-9444](https://orcid.org/0000-0003-1579-9444)\
       [GitHub](https://github.com/guifandos) · [Zenodo](https://zenodo.org/search?q=fandos)\
-      [UCM profile](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
+      [UCM research portal](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
     right: |
       © 2026 Guillermo Fandos · Made with [Quarto](https://quarto.org/)
 

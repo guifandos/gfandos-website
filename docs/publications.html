@@ -51,7 +51,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-3e9488d45120704331c9444941e45ff4.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d68b86859cdbf68011a60539fe8e46be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2bdddb15ea2abf93ba3957b64ca194fe.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,6 +97,28 @@ ul.task-list li input[type="checkbox"] {
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-articles'] = new List('listing-articles', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-chapters .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-year','listing-date','listing-journal','listing-doi','listing-type',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-date","listing-journal","listing-doi","listing-type"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-chapters'] = new List('listing-chapters', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -260,6 +282,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul class="collapse">
   <li><a href="#articles" id="toc-articles" class="nav-link active" data-scroll-target="#articles">Articles</a></li>
+  <li><a href="#book-chapters" id="toc-book-chapters" class="nav-link" data-scroll-target="#book-chapters">Book chapters</a></li>
   <li><a href="#preprints" id="toc-preprints" class="nav-link" data-scroll-target="#preprints">Preprints</a></li>
   </ul>
 </nav>
@@ -582,6 +605,22 @@ ul.task-list li input[type="checkbox"] {
 <nav id="articles-pagination" class="listing-pagination" aria-label="Page Navigation">
   <ul class="pagination"></ul>
 </nav>
+</div>
+</section>
+<section id="book-chapters" class="level2">
+<h2 class="anchored" data-anchor-id="book-chapters">Book chapters</h2>
+<div id="listing-chapters" class="quarto-listing quarto-listing-container-custom">
+<div class="pubs">
+<div class="pub" data-year="2026">
+<p><span class="year">2026</span></p>
+<div class="ref">
+<p><a href="https://doi.org/10.31170/0112" class="title">Anillamiento como fuente de información</a></p>
+<p><strong>Fandos&nbsp;G</strong>, Leal A, Gordo Ó, Astudillo C, Del Moral JC. <em>In: SEO/BirdLife (Gordo Ó, Morollón S, Del Moral JC, eds.) Atlas de migración: comportamiento espacial y dinámica temporal de las aves en España. SEO/BirdLife, Madrid</em></p>
+<p><a href="https://doi.org/10.31170/0112" class="doi">doi:10.31170/0112</a></p>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="preprints" class="level2">
@@ -1118,8 +1157,9 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p><strong>Guillermo Fandos</strong><br>
-Dept. Biodiversidad, Ecología y Evolución<br>
-Facultad de Ciencias Biológicas, Universidad Complutense de Madrid<br>
+<a href="https://www.ucm.es/bee">Dept. Biodiversidad, Ecología y Evolución</a><br>
+Facultad de Ciencias Biológicas, <a href="https://www.ucm.es/">Universidad Complutense de Madrid</a><br>
+Research group <a href="https://www.ucm.es/bcv">Biología Evolutiva y de la Conservación</a><br>
 C/ José Antonio Novais 12, 28040 Madrid, Spain<br>
 <a href="mailto:gfandos@ucm.es">gfandos@ucm.es</a></p>
 </div>   
@@ -1128,7 +1168,7 @@ C/ José Antonio Novais 12, 28040 Madrid, Spain<br>
 <a href="https://scholar.google.es/citations?user=8zRbuNgAAAAJ">Google Scholar</a><br>
 <a href="https://orcid.org/0000-0003-1579-9444">ORCID 0000-0003-1579-9444</a><br>
 <a href="https://github.com/guifandos">GitHub</a> · <a href="https://zenodo.org/search?q=fandos">Zenodo</a><br>
-<a href="https://produccioncientifica.ucm.es/investigadores/446092/detalle">UCM profile</a></p>
+<a href="https://produccioncientifica.ucm.es/investigadores/446092/detalle">UCM research portal</a></p>
 </div>
     <div class="nav-footer-right">
 <p>© 2026 Guillermo Fandos · Made with <a href="https://quarto.org/">Quarto</a></p>
