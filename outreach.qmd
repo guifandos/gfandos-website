@@ -66,10 +66,8 @@ AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https
 ## Science communication
 
 - [2024]{.year} [Comprender y predecir la biodiversidad en un mundo cambiante](https://2024.emallorcaexperience.ultimahora.es/eforum.html), invited talk at the eForum, eMallorca Experience, Palma.
-- [2024]{.year} Coverage of my research in *El País* and *Der Tagesspiegel*.
-- [2020–2021]{.year} Pint of Science Potsdam (co-coordinator).
-- [2019]{.year} Pint of Science Berlin, RangeShifter session (speaker).
-- [2015–2016]{.year} European Bat Night in Madrid, with SECEMU.
+- [2024]{.year} Interview in OpenMind (BBVA), with *El País* Materia: [Guillermo Fandos, el estadista de la conservación](https://web.archive.org/web/20240812101349/https://www.bbvaopenmind.com/ciencia/matematicas/guillermo-fandos-solucion-conservacion-pasa-por-los-datos/) (archived copy).
+- [2020]{.year} Our white stork tracking study in the University of Potsdam supplement of *Der Tagesspiegel* and *PNN*: [Wanderungsbewegungen der Störche](https://www.uni-potsdam.de/fileadmin/projects/presse/docs/beilagen_tagesspiegel_pnn/Uni-BeilageNov2020.pdf) (PDF, November 2020).
 - [2013–2017]{.year} European Researchers' Night (La Noche de los Investigadores): camera-trap and bat workshops.
 
 ::: {.banner}
