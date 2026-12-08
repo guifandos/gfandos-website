@@ -83,13 +83,15 @@ listing:
 # Guillermo Fandos
 
 ::: {.role}
-Quantitative ecologist · Assistant Professor
+Quantitative ecologist · Universidad Complutense de Madrid
 :::
 
+<!-- Lede adapted to the first person from the author's own Ecography
+     Subject Editor bio (October 2026); "acoustic" added at his request. -->
 ::: {.lede}
-My main research line focuses on better understanding the ecological processes that drive the distribution and abundance of animal populations in space and time, by coupling field observations with computational approaches based on big datasets, complex statistical models and reproducible workflows.
+I study how animal movement and dispersal shape where species occur, and how those patterns can be monitored and forecast. My work combines species distribution models, hierarchical and occupancy–detection models, and the integration of structured surveys with citizen-science, camera-trap and acoustic data, to study biodiversity change while accounting for observation bias and sampling effort.
 
-Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Universidad Complutense de Madrid.
+Assistant Professor in the [Department of Biodiversity, Ecology and Evolution](https://www.ucm.es/bee), [Universidad Complutense de Madrid](https://www.ucm.es/), and member of the research group [Biología Evolutiva y de la Conservación](https://www.ucm.es/bcv).
 :::
 
 ::: {.idlinks}
@@ -98,6 +100,7 @@ Assistant Professor in the Department of Biodiversity, Ecology and Evolution, Un
 [ORCID](https://orcid.org/0000-0003-1579-9444)
 [ResearchGate](https://www.researchgate.net/profile/Guillermo-Fandos)
 [GitHub](https://github.com/guifandos)
+[UCM research portal](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
 :::
 :::
 
@@ -285,7 +288,7 @@ Field-based research in French Guiana combining network analysis with disease ec
 ::: {.service}
 **Accreditation** R3 certificate as established researcher (AEI, 2026); one research sexenio (2013–2020) and one teaching quinquenio.
 
-**Subject Editor** for *Ecography* (since 2026), **editor** of *Ardeola*, and editor and scientific committee member of the Spanish Bird Migration Atlas (SEO/BirdLife).
+**Subject Editor** for *Ecography* (since 2026), **editor** of *Ardeola*, and content coordinator and scientific committee member of the [Atlas de migración de las aves en España](https://atlasmigracion.seo.org/es/) (SEO/BirdLife, 2026).
 
 **Peer review for** more than 20 journals, including Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology, Journal of Ornithology.
 

@@ -13,6 +13,14 @@ listing:
     include:
       type: article
     sort: "date desc"
+  - id: chapters
+    contents: data/publications.yml
+    template: _templates/publications.ejs.md
+    template-params:
+      doi: true
+    include:
+      type: chapter
+    sort: "date desc"
   - id: preprints
     contents: data/publications.yml
     template: _templates/publications.ejs.md
@@ -38,6 +46,11 @@ For a complete and updated list, see my [Google Scholar](https://scholar.google.
 ## Articles
 
 ::: {#articles}
+:::
+
+## Book chapters
+
+::: {#chapters}
 :::
 
 ## Preprints
