@@ -1,11 +1,66 @@
 ---
 title: "Animal movement in dynamic landscapes"
-description: "Animal movement in dynamic landscapes"
+subtitle: "How far do animals move, and what does that decide?"
+description: "How far animals move and what it decides: dispersal kernels for 234 European bird species from ring recoveries, and the flyways of tracked birds between Europe and Africa."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/dispersal.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/dispersal.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/dispersal.html">
 toc: false
+listing:
+  - id: theme-papers
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs.md
+    sort: "date desc"
+    include:
+      themes: "*movement*"
 ---
 
-Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
+Where an animal can get to decides which of the places it could live it actually reaches. Individual marking, camera traps, GPS trackers, stable isotopes and molecular sequencing each show part of how animals move, and combining them is much of the work in this theme. Below are the dispersal kernels we estimated for European birds from ring recoveries; we have since asked which traits predict how far a species disperses, and simple mechanistic traits did better than complex syndromes ([Fandos et al. 2026](https://doi.org/10.1038/s42003-026-09676-x)).
 
-## Publications
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../images/derived/dispersal-kernels-780.webp" width="780" height="650">
+  <img src="../images/derived/dispersal-kernels-1400.webp" alt="Two hundred and thirty-four curves, one per bird species, showing the proportion of individuals dispersing farther than a given distance on a logarithmic axis. Most curves fall away between a few hundred metres and ten kilometres, and a long fan of them continues past a hundred kilometres." width="1400" height="611" loading="lazy">
+</picture>
+```
 
-Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.
+Dispersal kernels for 234 European bird species, one line per species, estimated from ring recoveries. From [Fandos et al. (2023), *Journal of Animal Ecology* 92:158–170](https://doi.org/10.1111/1365-2656.13838); [data and code](https://doi.org/10.5281/zenodo.7191344).
+
+```{=html}
+<details>
+<summary>What the lines say</summary>
+```
+Each line is the proportion of individuals dispersing farther than a given distance. Half the species have a median below 2.2 km, and yet in half of them one individual in twenty still disperses farther than 26 km. For 78 species that figure passes 100 km.
+
+```{=html}
+</details>
+```
+:::
+
+::: {.plot}
+![](../images/derived/flyway-map-1020.webp){fig-alt="A dark map of Europe, Africa and the Middle East crossed by thin coloured tracks. Sky-blue tern tracks fan out from the Baltic across the whole width of the Mediterranean and down to West Africa, green harrier tracks spread from western Europe to the Sahel, orange stork tracks narrow at the Strait of Gibraltar and the Levant, and yellow vulture tracks run down the Red Sea and the Rift Valley." .flyway-map width="1020" height="1000" loading="lazy"}
+
+Tracks of four species between Europe and Africa, coloured by flight mode: warm for the two that soar, cool for the two that flap. Four packages of the Movebank Data Repository, all CC0.
+
+```{=html}
+<details>
+<summary>Where this comes from</summary>
+```
+White storks and Egyptian vultures soar on thermals, which do not form over open water, so they funnel into the narrow sea crossings at Gibraltar, the Levant and the Red Sea. Montagu's harriers and Caspian terns flap, and cross the Mediterranean and the Sahara on a broad front. The terns were followed year round and the other three species were not. The harrier was tracked by Argos, whose fixes are sparse, so stretches of fewer than four fixes between gaps are left out rather than drawn as straight lines.
+
+Montagu's harrier from [Trierweiler et al. (2013)](https://doi.org/10.5441/001/1.tb272jc1), white stork from [Berthold et al. (2022)](https://doi.org/10.5441/001/1.k29d81dh), Egyptian vulture from [Buechley and Şekercioğlu (2019)](https://doi.org/10.5441/001/1.385gk270), Caspian tern from [Åkesson, Lötberg and Rueda-Uribe (2022)](https://doi.org/10.5441/001/1.hg1v55ct).
+
+```{=html}
+</details>
+```
+:::
+
+## Selected papers
+
+::: {#theme-papers}
+:::
+
+All the others are on the [Publications](../publications.qmd) page.

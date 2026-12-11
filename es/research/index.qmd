@@ -1,0 +1,76 @@
+---
+title: "Investigación"
+description: "Cuatro líneas de investigación en una página: qué especies sufrirán con el cambio climático y de usos del suelo, cómo leer datos de biodiversidad sesgados, la variación dentro de las especies y hasta dónde se mueven los animales."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/index.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/index.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/index.html">
+---
+
+Trabajo sobre todo con vertebrados, a escalas muy distintas, desde lo que hace un solo animal hasta el área que ocupa una especie entera. Los datos casi nunca son perfectos: quedan lugares sin muestrear, hay animales que están pero no se ven y observadores que buscan donde es más fácil. Por eso buena parte de mi trabajo es metodológico. Uso modelos estadísticos, entre ellos modelos bayesianos jerárquicos, que combinan datos de origen distinto y separan lo que de verdad ocurre de lo que llegamos a observar. Las cuatro líneas que siguen son las preguntas concretas en las que trabajo ahora.
+
+::: {.overview}
+
+::: {.ov-item}
+::: {.ov-img}
+[![](../../images/derived/overview-conservation.webp){fig-alt="Mapa del norte de España con el área de distribución simulada del oso pardo extendiéndose desde los núcleos cantábrico y pirenaico" width="640" height="480" loading="lazy"}](conservation.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [¿Qué especies tendrán problemas, y dónde?](conservation.qmd)
+
+[Conservación de la biodiversidad y cambio global]{.ov-name}
+
+Modelos de distribución de especies y de ocupación, que sirven tanto para decidir qué hacer como para explicar qué ha pasado. En una simulación del oso pardo en la península ibérica, la cantidad de terreno humanizado que el modelo de dispersión deja cruzar a los osos bastaba por sí sola para decidir si las poblaciones cantábrica y pirenaica llegan a encontrarse (Pratzer et al. 2023). [[RANGESTEP]{.code}](../projects/rangestep.qmd) estudia hasta qué punto el movimiento determina las áreas de distribución de las aves esteparias ibéricas.
+:::
+:::
+
+::: {.ov-item}
+::: {.ov-img}
+[![](../../images/derived/overview-monitoring.webp){fig-alt="Un globo oscuro con puntos brillantes donde abundan los registros de GBIF, más brillantes sobre Europa" width="640" height="480" loading="lazy"}](forecasting.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [¿Pueden los datos que tenemos decirnos cómo cambia la biodiversidad?](forecasting.qmd)
+
+[Mejorar el seguimiento y la modelización de la biodiversidad]{.ov-name}
+
+La mayoría de los registros de biodiversidad no se tomaron para responder a la pregunta que se les hace. De todos los registros de GBIF en tierra que tienen año y lugar, el 40 % llegó en los cinco años a partir de 2020 y el 84 % después de 2005, así que un modelo que lea esa avalancha como cambio en el tiempo está midiendo a los observadores (GBIF.org). En [[RIMed-Fauna]{.code}](../projects/remined.qmd) los registros salen de nuestras propias cámaras trampa, y las imágenes se clasifican de forma automática.
+:::
+:::
+
+::: {.ov-item}
+::: {.ov-img}
+[![](../../images/derived/overview-intraspecific.webp){fig-alt="Mapa de Europa y el Mediterráneo con las trayectorias de cigüeñas blancas de Alemania: unas pocas van hacia el suroeste, a España, y la mayoría hacia el sureste, rodeando el Mediterráneo oriental" width="640" height="480" loading="lazy"}](intraspecific.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [¿Qué perdemos al tratar una especie como si fuera uniforme?](intraspecific.qmd)
+
+[Variación intraespecífica y dinámica de poblaciones]{.ov-name}
+
+Las poblaciones y los individuos de una misma especie responden de forma distinta a las mismas condiciones. Siguiendo a lo largo del año a cigüeñas blancas de Alemania, vimos que el seguimiento estacional del nicho climático aparece en el nivel de la población (Fandos et al. 2020). [[INTRADISP]{.code}](../projects/intradisp.qmd) se hace la misma pregunta sobre la dispersión, con recuperaciones de anillas de aves europeas.
+:::
+:::
+
+::: {.ov-item}
+::: {.ov-img}
+[![](../../images/derived/overview-movement.webp){fig-alt="Decenas de curvas de dispersión sobre un eje de distancia logarítmico; la mayoría caen entre unos cientos de metros y diez kilómetros" width="640" height="480" loading="lazy"}](dispersal.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [¿Hasta dónde se mueven los animales y qué consecuencias tiene?](dispersal.qmd)
+
+[Movimiento animal en paisajes dinámicos]{.ov-name}
+
+La dispersión decide a qué terreno adecuado llega de verdad una especie. Con otros colegas estimé kernels de dispersión para 234 especies de aves europeas a partir de recuperaciones de anillas, un parámetro que los modelos de áreas de distribución necesitan y casi nunca tienen: la mitad de las especies tiene una mediana inferior a 2,2 km, pero en la mitad de ellas uno de cada veinte individuos se aleja más de 26 km (Fandos et al. 2023). [[RANGESTEP]{.code}](../projects/rangestep.qmd) incorpora este movimiento a las predicciones de las áreas de distribución.
+:::
+:::
+
+:::
+
+Me encanta colaborar y abordar preguntas nuevas en equipo. Trabajo de forma habitual con investigadores de la Universidad de Potsdam y la Universidad Humboldt de Berlín (Alemania), el British Trust for Ornithology (Reino Unido) y el Instituto Ornitológico Suizo (Suiza).
+
+El código y los datos de mis artículos están en la página de [Código y datos](../../code.qmd){hreflang="en"}, en [GitHub](https://github.com/guifandos) y archivados en [Zenodo](https://zenodo.org/search?q=fandos).
+
+::: {.credit}
+Imágenes recortadas de las figuras de cada línea: área de distribución del oso pardo redibujada a partir de Pratzer et al. (2023), CC BY; registros de GBIF.org; trayectorias de cigüeña blanca de Fandos et al. (2020), Dryad, CC0; kernels de dispersión de Fandos et al. (2023).
+:::

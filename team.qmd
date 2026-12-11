@@ -1,0 +1,145 @@
+---
+title: "Team"
+description: "The group: principal investigator, PhD students, and current and past MSc and BSc students in quantitative ecology and movement research."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/team.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/team.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/team.html">
+toc: false
+page-layout: full
+aliases:
+  - /people.html
+---
+
+::: {.page-note}
+**Thinking of joining?** I am happy to hear from you about a TFG, a TFM, a PhD or a research stay, or about collaborating. [What the work involves and what to send](join.qmd).
+:::
+
+## The group
+
+::: {.people}
+
+::: {.person}
+::: {.photo-slot}
+![](images/avatar.jpg){fig-alt="Guillermo Fandos" width="400" height="368"}
+:::
+### Guillermo Fandos
+[Principal investigator. Assistant Professor, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd), [INTRADISP](projects/intradisp.qmd)]{.role}
+
+I work on dispersal, species distribution models, and biodiversity monitoring and modelling, and on the data problems that stand between them. Since 2008 I have done fieldwork on birds and small mammals in Costa Rica, Honduras, French Guiana, Morocco and Spain.
+
+::: {.folded .career-fold}
+```{=html}
+<details>
+<summary>Career · Assistant Professor, UCM, since 2023</summary>
+```
+::: {.career .spine}
+- [2023–]{.year} Assistant Professor (Profesor Ayudante Doctor), Department of Biodiversity, Ecology and Evolution, Universidad Complutense de Madrid
+- [2022–23]{.year} MSCA-COFUND UNA4CAREER fellow, Universidad Complutense de Madrid
+- [2020–22]{.year} Postdoctoral researcher, University of Potsdam
+- [2018–20]{.year} Postdoctoral researcher, Humboldt-Universität zu Berlin
+- [2017–18]{.year} Postdoctoral researcher, Universidad Complutense de Madrid
+- [2013–17]{.year} FPI predoctoral researcher, Universidad Complutense de Madrid; PhD in Biology, 2017
+:::
+
+```{=html}
+</details>
+```
+:::
+:::
+
+::: {.person}
+::: {.photo-slot}
+![](images/people/hugo-diez-santaolalla.jpg){fig-alt="Hugo Díez-Santaolalla" width="400" height="500"}
+:::
+### Hugo Díez-Santaolalla
+[PhD researcher, University of Lisbon (CE3C) · co-supervised by Alejandra Zarzo-Arias, Guillermo Fandos and Luis Miguel Rosalino]{.role}
+
+Hugo Díez-Santaolalla is a PhD researcher at the University of Lisbon's Centre for Ecology, Evolution and Environmental Changes (CE3C). His research investigates how ecological interactions, particularly predator–prey relationships, and human pressures shape species distributions. Focusing on the European stoat (*Mustela erminea*) in the Iberian Peninsula, he explores whether incorporating biotic interactions into species distribution models can improve predictions and provide more effective information for biodiversity conservation.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0008-3449-6119) · [GitHub](https://github.com/Hugoinnatura)
+:::
+:::
+
+::: {.person}
+::: {.photo-slot}
+:::
+### Claudia Mediavilla Bailo
+[PhD researcher, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · co-supervised with Rafael Barrientos and María del Mar Sánchez-Montoya]{.role}
+
+:::
+
+::: {.person}
+::: {.photo-slot}
+![](images/people/david-notario-rincon.jpg){fig-alt="David Notario Rincón" width="400" height="500"}
+:::
+### David Notario Rincón
+[PhD researcher, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · with Rafael Barrientos as co-supervisor]{.role}
+
+David Notario is a PhD candidate at Universidad Complutense de Madrid working within the RANGESTEP project. His research combines GPS telemetry, dynamic occupancy models, and individual-based simulations (RangeShiftR) to study declining Iberian steppe birds. He is interested in determining how much detail on animal movement and dispersal is needed to reliably forecast range shifts under rapid land-use change, such as solar energy expansion, and whether incorporating this detail changes conservation priorities.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0004-1721-706X)
+:::
+:::
+
+:::
+
+## Current students
+
+::: {.spine}
+- **Sheila Antolín Fuentes**, MSc in Conservation Biology. [¿Para qué usan los mamíferos los ríos mediterráneos? Comportamiento y funciones ecológicas de cauces que se secan]{.sub lang="es"}
+- **Paula Civantos Lobo**, MSc at the Universidad Autónoma de Madrid. [Dinámica espacial de ocupación en aves europeas: el papel de la variación intraespecífica en la dispersión]{.sub lang="es"}
+- **Elena López-Aguado Tabasco**, MSc in Conservation Biology. Vertebrate fauna in Mediterranean temporary rivers, on RIMed-Fauna.
+- **Viviana Páez Cordovez**, MSc in Conservation Biology. Movement and distribution of the pelagic thresher shark (*Alopias pelagicus*) from satellite telemetry, with Alex Hearn at the Universidad San Francisco de Quito.
+- **Eva Rojas Rubio**, MSc in Tropical Biodiversity and Conservation, Universidad Internacional Menéndez Pelayo. Due to defend in 2028.
+- **Lorena Andrea Roman**, MSc in Conservation Biology, with Biodiversity Node. [Modelización del riesgo de colisión de rapaces con aerogeneradores: una herramienta predictiva para la planificación eólica]{.sub lang="es"}
+:::
+
+## Former students
+
+At the Universidad Complutense de Madrid unless another institution is named. Thesis titles are given in Spanish, as defended.
+
+::: {.folded}
+```{=html}
+<details open>
+<summary>MSc theses (10)</summary>
+```
+::: {.spine}
+- [2025–26]{.year} **Guillermo Sánchez-Herrero Gallego**, MSc in Conservation Biology. [Impacto de los cambios de uso del suelo en las comunidades de aves: un estudio en el Sistema Central]{.sub lang="es"}
+- [2025–26]{.year} **Claudia Mediavilla Bailo**, MSc in Tropical Biodiversity and Conservation, Universidad Internacional Menéndez Pelayo. [Uso del espacio y el tiempo por el gremio de carnívoros en ecosistemas fluviales mediterráneos del parque nacional de Monfragüe]{.sub lang="es"}
+- [2024–25]{.year} **Luis Sánchez Valverde**, MSc in Zoology. [Densidad de arbolado y estacionalidad como determinantes de la actividad de aves insectívoras: un enfoque bioacústico]{.sub lang="es"}
+- [2024–25]{.year} **Alejandro Redondo Tomás**, MSc in Zoology. [Estudio sobre la actividad circadiana de la comunidad de mesocarnívoros de Quintos de Mora]{.sub lang="es"}
+- [2024–25]{.year} **Juan Javier Román Crespo**, MSc in Zoology. [Variación en el ensamblaje de comunidades de quirópteros a lo largo de gradientes altitudinales en regiones tropicales y templadas]{.sub lang="es"}
+- [2024–25]{.year} **Elena Herrero Esteban**, MSc in Zoology. [Factores determinantes de la migración del avión zapador (*Riparia riparia*): una aproximación innovadora basada en datos de ciencia ciudadana]{.sub lang="es"}
+- [2023–24]{.year} **Raúl Contreras Martín**, MSc in Zoology. [Distribución y conservación de las aves esteparias en España]{.sub lang="es"}
+- [2022–23]{.year} **Raquel Iglesias García**, MSc in Zoology. [Nicho ecológico y dinámicas del rango de distribución de dos especies de aves invasoras en Europa]{.sub lang="es"}
+- [2014–15]{.year} **Alejandra Zarzo Arias**, MSc in Conservation Biology. [El cambio climático en aves de alta montaña de la Península Ibérica y el posible impacto de las estaciones de esquí sobre su distribución]{.sub lang="es"}
+- [2013–14]{.year} **Jacira João Capamba**, MSc in Conservation Biology. [Estudio de la distribución potencial del Antílope Sable (*Hippotragus niger*) y del Ruano (*Hippotragus equinus*) en África]{.sub lang="es"}
+:::
+
+```{=html}
+</details>
+```
+:::
+
+::: {.folded}
+```{=html}
+<details open>
+<summary>BSc theses, Biology degree (4)</summary>
+```
+::: {.spine}
+- [2024–25]{.year} **Jaime González Alburquerque**. [Evaluación del rendimiento de herramientas automatizadas en el monitoreo acústico de aves: una comparación entre BirdNET, validación manual y censos tradicionales]{.sub lang="es"}
+- [2024–25]{.year} **Marcos de la Peña Blas**. [Evaluación de refugios artificiales para la conservación y monitoreo de quirópteros en el centro de la Península Ibérica]{.sub lang="es"}
+- [2023–24]{.year} **Ángela Laín Losas**. [Evolución de las colonias de avión común en la ciudad de Madrid]{.sub lang="es"}
+- [2022–23]{.year} **Claudia Mediavilla Bailo**.
+:::
+
+```{=html}
+</details>
+```
+:::
+
+[I was also the academic tutor, not the supervisor, of the PhD thesis of Diego Alejandro Batallas Revelo, [*Anurans of the high andean ecosystems in the province of Carchi-Ecuador: a bioacoustic perspective on complex cryptic diversity*](https://produccioncientifica.ucm.es/documentos/6ab850a484b92e0ec808cad0) (2025).]{.tutor-note}

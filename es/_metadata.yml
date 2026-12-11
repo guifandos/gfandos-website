@@ -1,0 +1,14 @@
+# Pages in Spanish. Quarto cannot give a folder its own navbar (the menu is
+# project-wide); _includes/lang-switch.html puts the menu and footer labels
+# into Spanish in the browser. Links to pages that exist only in English carry
+# {hreflang="en"} and styles/lattice.scss adds "(en inglés)" after them.
+lang: es
+toc-title: "En esta página"
+# Quarto's own Spanish strings read "Navegación de palanca" for the menu
+# button, a machine translation of "toggle navigation". The key is Quarto's
+# (share/language/_language-es.yml); the wording is ours.
+language:
+  toggle-navigation: "Mostrar u ocultar el menú"
+  # Quarto leaves the search box's placeholder empty; in Spanish it says what
+  # the box is for.
+  search-text-placeholder: "Buscar"

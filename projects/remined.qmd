@@ -2,35 +2,77 @@
 title: "RIMed-Fauna"
 subtitle: "Wildlife in Mediterranean river ecosystems"
 description: "RIMed-Fauna project: investigating how terrestrial wildlife adapts to Mediterranean river dynamics using camera trapping and species distribution modelling in Spanish National Parks."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/remined.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/remined.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/remined.html">
 toc: false
 page-layout: article
+include-after-body:
+  text: |
+    <script src="../js/autoplay.js"></script>
 ---
 
-## The Context
+## The context
 
-Mediterranean rivers are defined by extremes. Winter floods reshape channels; summer droughts leave only disconnected pools, or nothing at all. This hydrological variability creates unique challenges for wildlife, and climate change is making these extremes more intense.
+::: {.project-logo}
+[![](../images/logos/rimed-fauna.webp){fig-alt="RIMed-Fauna logo: a deer in profile over the course of a river" width="325" height="360"}](https://www.um.es/web/rimed-fauna/)
+:::
 
-## The Project
+Mediterranean rivers are defined by extremes. Winter floods reshape the channel; summer droughts leave disconnected pools, or nothing at all. This hydrological variability sets particular challenges for wildlife, and climate change is making the extremes more intense.
 
-[RIMed-Fauna](https://www.um.es/web/rimed-fauna/) investigates how terrestrial vertebrates (mammals, birds, reptiles, amphibians) adapt to the temporal dynamics of Mediterranean river systems. We're working in Spanish National Parks to understand:
+## The project
+
+[RIMed-Fauna](https://www.um.es/web/rimed-fauna/) investigates how terrestrial vertebrates (mammals, birds, reptiles, amphibians) adapt to the temporal dynamics of Mediterranean river systems. We work in Spanish National Parks to answer three questions:
 
 - Which species depend on river corridors and how?
 - Where are critical refugia during drought?
 - How will predicted changes in river flow affect wildlife communities?
 
-## My Role
+## My role
 
-I carry out the camera-trap and movement analyses, working with Claudia Mediavilla Bailo, a PhD student in the project. We're building models that integrate hydrological variability with wildlife occurrence data, a methodological challenge because most SDM approaches assume static environments.
+I carry out the camera-trap and movement analyses, working with Claudia Mediavilla Bailo, a PhD student on the project. We are building models that combine hydrological variability with wildlife occurrence data, which is a methodological challenge because most SDM approaches assume a static environment. We are also deploying camera traps to follow how wildlife uses riparian habitat across seasons, and we classify the images automatically with MegaDetector and SpeciesNet.
 
-We're also deploying camera traps to monitor wildlife use of riparian habitats across seasons.
+::: {.clips}
+
+::: {.clip}
+```{=html}
+<video aria-label="Camera-trap clip: a red fox on a dry streambed" controls playsinline preload="none" data-autoplay="once" poster="../images/derived/camera-trap-fox-poster.webp" width="800" height="450">
+  <source src="../media/camera-trap-fox.mp4" type="video/mp4">
+  A red fox walking up a dry streambed, recorded by a camera trap.
+</video>
+```
+
+A red fox (*Vulpes vulpes*) on the dry bed of a Mediterranean stream, 19 March 2026. RIMed-Fauna camera traps.
+:::
+
+::: {.clip}
+```{=html}
+<video aria-label="Camera-trap clip: a common genet crossing a dry streambed at night" controls playsinline preload="none" data-autoplay="once" poster="../images/derived/camera-trap-genet-poster.webp" width="800" height="450">
+  <source src="../media/camera-trap-genet.mp4" type="video/mp4">
+  A common genet crossing the same dry streambed at night, recorded by a camera trap.
+</video>
+```
+
+A common genet (*Genetta genetta*) crossing the same bed at night, 26 October 2025. RIMed-Fauna camera traps.
+:::
+
+:::
 
 ## Team
 
 - **PI**: María del Mar Sánchez-Montoya (Universidad Complutense de Madrid)
-- **Claudia Mediavilla Bailo** (PhD student)
-- **Rafael Barrientos** (co-supervisor)
+- **Claudia Mediavilla Bailo** (research technician on the project; now a PhD student)
+- **Rafael Barrientos** (co-supervisor of Claudia Mediavilla Bailo's PhD)
 - Multi-institutional team across Spanish universities
 
 ## Funding
 
-Red de Parques Nacionales, 2024-2027.
+Organismo Autónomo Parques Nacionales, research programme of the national parks network, 2024 call, three years.
+
+::: {.funders}
+::: {.marks}
+![](../images/logos/oapn.webp){fig-alt="Gobierno de España, Ministerio para la Transición Ecológica y el Reto Demográfico, Organismo Autónomo Parques Nacionales" width="1200" height="172" loading="lazy"}
+:::
+:::

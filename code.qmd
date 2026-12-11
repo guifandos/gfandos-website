@@ -1,15 +1,8 @@
 ---
 title: "Code & data"
 description: "Code, datasets, teaching materials and reports by Guillermo Fandos, archived on Zenodo and Dryad, with GitHub repositories."
-toc: true
+toc: false
 ---
-
-<!--
-  From the author's Zenodo and Dryad records (design/sources/public-records.md).
-  Each item is a ::: {.pub} block: the year, then a ::: {.ref} block with the
-  title linked to its DOI and the authors as given in the record, plus the
-  GitHub repository where there is one. Copy a block to add an item.
--->
 
 Code and data for my papers are archived on Zenodo and Dryad. Most of the code lives on GitHub: [github.com/guifandos](https://github.com/guifandos).
 

@@ -1,16 +1,15 @@
 ---
 title: "Transfer & outreach"
 description: "Recorded talks, knowledge transfer to conservation agencies, science communication, field technology, editorial work and open science."
-toc: true
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/outreach.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/outreach.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/outreach.html">
 ---
 
 ## Recorded talks
-
-<!--
-  One ::: {.video} block per talk: an iframe from youtube-nocookie.com (the
-  video id is the part after watch?v=), then a caption line. Videos load only
-  when scrolled into view (loading="lazy").
--->
 
 ::: {.videos}
 
@@ -47,43 +46,29 @@ toc: true
 
 ## Field technology
 
-Camera trap networks in Mediterranean ecosystems, as part of the [RIMed-Fauna](projects/remined.qmd) project.
+Camera-trap networks in Mediterranean ecosystems, as part of the [RIMed-Fauna](projects/remined.qmd) project.
 
 AudioMoth deployments for acoustic wildlife monitoring, with [Raúl Bonal](https://scholar.google.es/citations?user=xKxS6YIAAAAJ).
 
-
 ## Science communication
 
+::: {.spine}
 - [2024]{.year} [Comprender y predecir la biodiversidad en un mundo cambiante](https://2024.emallorcaexperience.ultimahora.es/eforum.html), invited talk at the eForum, eMallorca Experience, Palma.
 - [2024]{.year} Interview in OpenMind (BBVA), with *El País* Materia: [Guillermo Fandos, el estadista de la conservación](https://web.archive.org/web/20240812101349/https://www.bbvaopenmind.com/ciencia/matematicas/guillermo-fandos-solucion-conservacion-pasa-por-los-datos/) (archived copy).
-- [2020]{.year} Our white stork tracking study in the University of Potsdam supplement of *Der Tagesspiegel* and *PNN*: [Wanderungsbewegungen der Störche](https://www.uni-potsdam.de/fileadmin/projects/presse/docs/beilagen_tagesspiegel_pnn/Uni-BeilageNov2020.pdf) (PDF, November 2020).
+- [2020]{.year} Our white stork tracking study ([Fandos et al. 2020, *Proceedings B*](https://doi.org/10.1098/rspb.2020.1799)) in the University of Potsdam supplement of *Der Tagesspiegel* and *PNN*: [Wanderungsbewegungen der Störche](https://www.uni-potsdam.de/fileadmin/projects/presse/docs/beilagen_tagesspiegel_pnn/Uni-BeilageNov2020.pdf) (PDF, November 2020).
 - [2013–2017]{.year} European Researchers' Night (La Noche de los Investigadores): camera-trap and bat workshops.
-
-::: {.banner}
-<!-- images/derived/outreach-field-1400.webp is a downscaled copy of
-     images/outreach-field.jpg made by design/tools/derive-images.sh;
-     the original is untouched. -->
-![Birdwatching session during a field course.](images/derived/outreach-field-1400.webp){fig-alt="Science outreach in the field"}
 :::
 
-I'm also an active contributor and reviewer for [eBird](https://ebird.org/home), helping maintain data quality for one of the largest citizen science projects in the world.
+::: {.banner}
+![Birdwatching session during a field course.](images/derived/outreach-field-1400.webp){fig-alt="A line of students on a dirt track watching a wooded hillside, one at a spotting scope on a tripod, others with binoculars" width="1400" height="1050" loading="lazy"}
+:::
 
+I also contribute records to [eBird](https://ebird.org/home) and review data for it.
 
 ## Editorial work
 
 I serve as **Editor for Ardeola**, the scientific journal of the Spanish Ornithological Society (SEO/BirdLife), and since 2026 as **Subject Editor for *Ecography***. I also regularly review manuscripts for journals across ecology and conservation.
 
-
-## Field experience
-
-Beyond current projects, I've participated in expeditions in:
-
-- French Guiana: Rainforest bird communities (CEBA projects)
-- Honduras: Small mammal research with Operation Wallacea
-- Costa Rica: Mammal ecology at La Selva Biological Station
-- Spain & Morocco: Various bird monitoring projects
-
-
 ## Open science
 
-I'm committed to making research reproducible. Code and data for my papers are available on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
+I am committed to making research reproducible. Code and data for my papers are available on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).

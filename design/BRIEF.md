@@ -410,6 +410,77 @@ the author's own material. Sources: `design/sources/author-texts.md`
 facts), `data/publications.yml`, `data/news.yml`. Use nothing else; invent
 nothing. No CV anywhere (the author declined).
 
+**Amendment, 8 December 2026.** The author asked for the English of the
+whole site to be improved so that it reads naturally and professionally.
+This overrides the "fix typos only" and "lightly trimmed, typos fixed"
+limits below (§12.2 point 3, §12.3): his prose may now be rewritten for
+grammar, register and flow. What may not change: the scientific claims,
+the citations, the names, the dates and the figures. Where a sentence was
+ambiguous it was left close to the original and flagged rather than
+guessed at.
+
+**Second amendment, 8 December 2026.** The author asked for the whole
+visual review to be applied, and for a visualisation that is original and
+professional without looking machine-made. What was applied is listed in
+`design/PENDIENTE.md` §3bis.8. The structural device chosen is the year
+column: every dated list on the site (publications, news, code, projects,
+theses, courses, outreach) now reads with the same geometry, the year in
+mono beside the entry. It is a signature taken from the site's own
+content, not added decoration. The ban on schematic figures in §12.1 was
+not lifted; the author has raised the question again and it is open in
+`design/PENDIENTE.md`.
+
+**Third amendment, 8 December 2026.** The author reopened the ban and asked
+for an SDM figure with visual impact. The rule that replaces the flat ban in
+§12.1 is narrower and sharper: **a figure may be a diagram, but it may not
+imitate the appearance of results.** The deleted `sdm.webp` failed that test
+twice over, because it looked exactly like a real suitability map and because
+its occurrence points were drawn by sampling the suitability surface the model
+is meant to infer (`design/_figures.js:122` at 351453a). Rather than restore
+it, figures were built from the author's own published model output: the
+dispersal kernels on `research/dispersal.qmd` and the brown-bear range
+expansion on `research/conservation.qmd`. Both carry their provenance in
+`design/data/README.md` and a citation in the caption. No figure may be built
+from invented data.
+
+**Fourth amendment, 8 December 2026.** The author asked for a workflow figure
+for RIMed-Fauna, from the card in the field to the analysis, and for the
+RANGESTEP scheme. Neither needs the ban lifted: the third amendment already
+allows a diagram, and a process diagram shows no measurement at all. What the
+third amendment's test does rule out is lifting the proposal's own RANGESTEP
+figure, three of whose panels draw kernels, density surfaces and a forecast
+trajectory by hand; that figure also carries two third-party marks. Both
+diagrams were therefore redrawn here, one as base-R graphics
+(`design/tools/make-rangestep-diagram.R`) and one as markup styled by
+`.pipeline` in `styles/lattice.scss`. Two further rules follow from the
+RIMed-Fauna one and hold for any process figure on this site: **a step may
+only name a tool the project actually runs**, and **where a model's output is
+checked by a person, the figure must show that step rather than hiding it
+behind an arrow.** A diagram that goes straight from a classifier to a result
+would be a claim about the work that is not true.
+
+
+**Fifth amendment, 8 December 2026.** The author asked for an animation in the
+style of a map reel he had seen: a dark basemap, animals drawn as warm glowing
+particles, a season label and a circular calendar dial, a species card and full
+credits in small type. Only the visual idea was taken; no asset, no code and no
+sound from the reel, and the result is not a copy of its layout. Two rules come
+out of building it (`design/tools/make-stork-night-animation.R`).
+
+**A figure may be dark only where the darkness carries a quantity.** Here each
+bird is a bloom and blooms add where birds overlap, so the two corridors
+brighten on their own as the season funnels the birds into them. That addition
+is invisible on a pale ground, which is the whole reason the background is
+dark. A dark panel adopted for mood alone would be decoration, and the site has
+none.
+
+**Borrowed furniture must not borrow the claim with it.** The reel's legend
+separates observed sightings from modelled routes. These tracks are all
+observed, so the legend says "Lines: where it has flown" and adds "Nothing here
+is modelled" rather than keeping the reel's wording for a fitted route that
+does not exist here. The species card is set in type, with no photograph,
+because no stork photograph is owned or licensed for the site.
+
 ### 12.1 Remove the Claude look
 - **Mono only for data**: DM Mono stays for years, dates, DOIs and the
   project code line. Remove every mono uppercase letter-spaced kicker and

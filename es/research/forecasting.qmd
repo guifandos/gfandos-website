@@ -1,0 +1,59 @@
+---
+title: "Mejorar el seguimiento y la modelización de la biodiversidad"
+subtitle: "¿Pueden los datos que tenemos decirnos cómo cambia la biodiversidad?"
+description: "Cómo leer registros de biodiversidad que no se tomaron para la pregunta que se les hace: esfuerzo de muestreo y sesgos en los datos de GBIF, cámaras trampa, grabadoras acústicas y flujos de modelización reproducibles."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/forecasting.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/forecasting.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/forecasting.html">
+listing:
+  - id: theme-papers
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs.md
+    template-params:
+      es: true
+    sort: "date desc"
+    include:
+      themes: "*monitoring*"
+include-after-body:
+  text: |
+    <script src="../../js/autoplay.js"></script>
+---
+
+::: {.photo .photo-right}
+![Colocando una grabadora acústica AudioMoth en un almendro.](../../images/derived/audiomoth-fig-600.webp){fig-alt="Guillermo Fandos sujeta una grabadora acústica AudioMoth al tronco de un almendro" width="600" height="450"}
+:::
+
+La gestión y las políticas públicas necesitan saber qué está cambiando y qué cambiará después, y mantener durante muchos años y en grandes superficies programas de seguimiento capaces de responder a eso es caro. La ciencia ciudadana genera registros mucho más deprisa, pero sin una estructura constante ni un protocolo fijo, así que esos registros están sesgados en el espacio y en el tiempo y hay que tratarlos con cuidado en un modelo. Desarrollo y aplico herramientas que hacen explícito ese tratamiento, como modelos de ocupación que tienen en cuenta que los observadores eligen dónde buscar ([Fandos et al. 2021](https://doi.org/10.1002/ecs2.3469)).
+
+::: {.plot}
+```{=html}
+<video aria-label="Globo animado: registros de GBIF en tierra acumulándose de 1900 a 2025" controls loop playsinline preload="none" data-autoplay="loop" poster="../../images/derived/gbif-effort-globe-poster.webp" width="1000" height="1384">
+  <source src="../../media/gbif-effort-globe.mp4" type="video/mp4">
+  Un globo que gira despacio, con los continentes en relieve sombreado sobre un mar oscuro, en el que se acumulan los registros de GBIF en tierra desde 1900 hasta 2025. Cada punto es un trozo de terreno de unos 390 kilómetros de lado que crece y se ilumina con los registros que contiene. El noroeste de Europa y el noreste de Estados Unidos son lo más brillante; el Sáhara, Asia central y la Amazonia siguen apagados todo el tiempo, y el océano abierto queda vacío porque se han dejado fuera los registros en el mar. Debajo del globo, una fila de barras muestra los registros añadidos en cada tramo de cinco años: casi planas hasta 1990 y luego casi verticales.
+</video>
+```
+
+Todos los registros de GBIF en tierra que tienen año y lugar, acumulándose desde 1900: el brillo indica dónde se ha buscado, no dónde están las especies. Cada punto es un trozo de terreno de unos 390 km de lado que crece y se ilumina, en escala logarítmica, con los registros que contiene; las barras son los registros añadidos en cada tramo de cinco años. [GBIF.org](https://www.gbif.org), consultado el 9 de diciembre de 2026. Rótulos de la figura en inglés.
+
+```{=html}
+<details>
+<summary>Lo que añaden las barras</summary>
+```
+Solo los cinco años a partir de 2020 reúnen el 40 % de estos registros, y el 84 % llegó después de 2005. Un modelo de distribución entrenado con estos datos sin tenerlo en cuenta aprende la forma del esfuerzo de muestreo y la presenta como la forma de un área de distribución, y un modelo que lea la avalancha reciente como cambio en el tiempo confunde a los observadores con los organismos.
+
+```{=html}
+</details>
+```
+:::
+
+El sesgo es la mitad del problema y la reproducibilidad, la otra mitad. El seguimiento pasivo funciona como un ciclo, desde las cámaras y grabadoras en el campo hasta un mapa que decide dónde se colocan la temporada siguiente, y cada vuelta la escribo como un flujo de [{targets}](https://docs.ropensci.org/targets/), de modo que la cadena que va de los archivos brutos a las figuras de un artículo queda escrita en vez de confiada a la memoria.
+
+## Artículos destacados
+
+::: {#theme-papers}
+:::
+
+Los demás están en la página de [Publicaciones](../../publications.qmd){hreflang="en"}.

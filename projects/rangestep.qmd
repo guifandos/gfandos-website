@@ -1,0 +1,55 @@
+---
+title: "RANGESTEP"
+subtitle: "From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds"
+description: "RANGESTEP project: linking centimetre-scale habitat detail, individual movement and regional occupancy in one mechanistic model to forecast how the ranges of Iberian steppe birds change."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/rangestep.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/rangestep.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/rangestep.html">
+toc: false
+page-layout: article
+---
+
+## The question
+
+Mediterranean agro-steppes are changing faster than the models we use to anticipate them. Agricultural intensification, land abandonment and the rapid expansion of photovoltaic infrastructure are reshaping these landscapes at every scale from the centimetre to the region, and the birds that depend on them are among the most threatened in Europe.
+
+Forecasting what happens to those birds means joining scales that are usually studied apart. Habitat-selection studies measure which structures a bird chooses on the ground, in centimetre detail. Occupancy studies describe where populations appear and disappear across the whole peninsula. Neither explains the other. What connects them is movement: whether an individual can reach a place with suitable habitat, stay there and breed. RANGESTEP tests whether a model that follows individual movement from one scale to the next forecasts range change better than one that treats each scale on its own.
+
+Two species carry the work: the little bustard (*Tetrax tetrax*) and the pin-tailed sandgrouse (*Pterocles alchata*).
+
+## The approach
+
+The project has four work packages. Three each measure one thing at its own scale: local demography (WP1), regional dynamics (WP2) and individual movement (WP3). The fourth (WP4) joins them into one simulated population whose range can be projected forward.
+
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../images/derived/rangestep-figure-780.webp" width="780" height="4222">
+  <img src="../images/derived/rangestep-figure-1848.webp" width="1848" height="1600" loading="lazy" alt="The RANGESTEP concept in three rows. Top: three work packages. WP3, individual movement: dispersal kernels and a GPS track with a pin-tailed sandgrouse. WP1, local demography: a little bustard and a drone over a grid of plots, read as carrying capacity. WP2, regional dynamics: a map of Iberia with survey points, fed by eBird records and structured surveys. Middle: WP4, one individual-based model in RangeShiftR joining movement, habitat quality and regional seasonal dynamics, in a loop with calibration and validation against structured surveys, shown as a map of simulated presences. Bottom: outcomes, as range dynamics over the years, a schematic forecast with three scenarios, and policy tools for farmland and solar development.">
+</picture>
+```
+
+Redrawn from the RANGESTEP proposal (2025); silhouettes from PhyloPic by D. González del Portillo and A. Wilson (CC0), geography from Natural Earth, presences and forecast simulated. WP stands for work package.
+:::
+
+## Institutions
+
+Run at the Universidad Complutense de Madrid with CIBIO-InBIO in Portugal, the Centre de Ciència i Tecnologia Forestal de Catalunya, the Universidad Europea de Madrid, the University of Potsdam, the University of Aberdeen and Biodiversity Node. The empirical base is not new: the censuses, tracking and demographic data the project draws on are already covered by data-sharing agreements with those groups, with IREC and Steppe Forward, and with regional monitoring programmes.
+
+## Funding
+
+Agencia Estatal de Investigación (PID2025-170606NA-I00), 2026–2030.
+
+::: {.funders}
+::: {.marks}
+![](../images/logos/miciu-aei.webp){fig-alt="Ministerio de Ciencia, Innovación y Universidades and Agencia Estatal de Investigación" width="1200" height="295" loading="lazy"}
+:::
+
+Project PID2025-170606NA-I00 funded by MICIU/AEI/10.13039/501100011033.
+:::
+
+## Related work
+
+The movement component builds on the standardised dispersal kernels estimated for European birds in our [2023 paper in Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.13838), and on the occupancy work described under [Improving biodiversity monitoring and modelling](../research/forecasting.qmd).

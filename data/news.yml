@@ -2,18 +2,24 @@
 # To add an item, copy one entry: `date` sorts, `when` is what is shown,
 # `text` is Markdown. Items from April 2026 on were added from the public
 # ORCID and Zenodo records (December 2026); reword them in your own voice.
+- date: '2026-12-01'
+  when: Dec 2026
+  text: '**David Notario Rincón** and **Claudia Mediavilla Bailo** have started their PhD theses: David on [RANGESTEP](/projects/rangestep.qmd) and Claudia on [RIMed-Fauna](/projects/remined.qmd).'
 - date: '2026-11-01'
   when: Nov 2026
   text: 'New paper in *The Journal of Wildlife Management* led by A. Iglesias-Donoso: [Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population](https://doi.org/10.1002/jwmg.70272).'
 - date: '2026-10-13'
   when: Oct 2026
-  text: 'SEO/BirdLife published the [Atlas de migración de las aves en España](https://atlasmigracion.seo.org/es/) (doi:[10.31170/0112](https://doi.org/10.31170/0112)). I wrote the chapter on ringing as a source of information, coordinated species content and sat on the scientific committee.'
+  text: 'SEO/BirdLife published the [*Atlas de migración: comportamiento espacial y dinámica temporal de las aves de España*](https://atlasmigracion.seo.org/es/) (doi:[10.31170/0112](https://doi.org/10.31170/0112)). I wrote the chapter on ringing as a source of information, coordinated species content and sat on the scientific committee.'
 - date: '2026-10-01'
   when: Oct 2026
   text: 'New paper in *Ibis* led by I. de la Hera: [Revisiting avian wingtip shape indices: a comparison of methods with empirical data](https://doi.org/10.1111/ibi.70142).'
 - date: '2026-09-23'
   when: Sep 2026
   text: 'AEET Ecoinformatics seminar and workshop materials on Zenodo: [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) and [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912).'
+- date: '2026-09-01'
+  when: Sep 2026
+  text: 'New project as principal investigator: [From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds](/projects/rangestep.qmd) (RANGESTEP, PID2025-170606NA-I00, Agencia Estatal de Investigación, 2026–2030).'
 - date: '2026-08-02'
   when: Aug 2026
   text: 'New paper in *Oikos* led by J. Wolff: [Habitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes](https://doi.org/10.1002/oik.12209).'
@@ -29,6 +35,6 @@
 - date: '2026-02-01'
   when: Feb 2026
   text: In Vienna for the [EUFLYNET](https://www.cost.eu/actions/CA22117/) COST Action meeting on bird migration research.
-- date: '2025-01-01'
-  when: '2025'
-  text: Welcome to **David Notario** and **Claudia Mediavilla**, joining as researchers on [INTRADISP](projects/intradisp.qmd) and [RIMed-Fauna](projects/remined.qmd).
+- date: '2026-04-01'
+  when: '2026'
+  text: Welcome to **David Notario** and **Claudia Mediavilla**, joining as research technicians on [INTRADISP](/projects/intradisp.qmd) and [RIMed-Fauna](/projects/remined.qmd).
