@@ -1,0 +1,233 @@
+---
+title: "Guillermo Fandos"
+description: "Guillermo Fandos, ecólogo cuantitativo y biólogo de la conservación, Profesor Ayudante Doctor en la Universidad Complutense de Madrid. Investiga la dispersión animal, los modelos de distribución de especies y la predicción de la biodiversidad."
+image: ../images/avatar.jpg
+image-alt: "Guillermo Fandos, ecólogo cuantitativo y biólogo de la conservación"
+toc: false
+page-layout: custom
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/index.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/index.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/index.html">
+listing:
+  - id: selected-publications
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs.md
+    template-params:
+      es: true
+    include:
+      selected: true
+    sort: "date desc"
+  - id: latest-news
+    contents: ../data/news.yml
+    template: ../_templates/news.ejs.md
+    sort: "date desc"
+    max-items: 4
+---
+
+```{=html}
+<main id="main-content">
+```
+
+::: {.hero}
+::: {.wrap .hero-grid}
+
+::: {.hero-text}
+# Guillermo Fandos
+
+::: {.role}
+Ecólogo cuantitativo y biólogo de la conservación · [Universidad Complutense de Madrid]{.nw}
+:::
+
+::: {.lede}
+¿Por qué los animales viven donde viven? ¿Y qué será de ellos cuando cambien el clima y el paisaje? Son las preguntas que guían mi trabajo. Tengo un pie en el campo y otro delante del ordenador, y disfruto con el reto de convertir datos en predicciones fiables. Mi objetivo es que esas predicciones ayuden a conservarlos.
+
+Profesor Ayudante Doctor en el [Departamento de Biodiversidad, Ecología y Evolución](https://www.ucm.es/bee) de la [Universidad Complutense de Madrid](https://www.ucm.es/) y miembro del grupo de investigación [Biología Evolutiva y de la Conservación](https://www.ucm.es/bcv).
+:::
+
+::: {.idlinks}
+[Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)
+[ORCID](https://orcid.org/0000-0003-1579-9444)
+:::
+
+::: {.joinline}
+¿Te interesa colaborar o trabajar en el grupo? [Escríbeme](mailto:gfandos@ucm.es) o mira [cómo unirte](join.qmd).
+:::
+:::
+
+::: {.portrait}
+![](../images/derived/avatar-400.webp){fig-alt="Retrato de Guillermo Fandos" width="400" height="368"}
+:::
+
+:::
+:::
+
+::: {.place}
+![](../images/derived/cabaneros-band-1800.webp){fig-alt="Sierras de Cabañeros, Parque Nacional de Cabañeros: lomas superpuestas en la bruma del atardecer" width="1800" height="855"}
+:::
+
+::: {.band}
+::: {.wrap}
+
+## Investigación
+
+::: {.themes}
+
+::: {.theme}
+### [¿Qué especies tendrán problemas, y dónde?](research/conservation.qmd)
+
+Modelos de distribución y de ocupación de especies, construidos para decir a qué especies perjudicarán el cambio climático y los cambios de uso del suelo, dónde y por qué.
+:::
+
+::: {.theme}
+### [¿Pueden los datos que tenemos decirnos cómo cambia la biodiversidad?](research/forecasting.qmd)
+
+La mayoría de los registros de biodiversidad no se recogieron para la pregunta que se les hace, y un modelo que lo ignora acaba midiendo a los observadores.
+:::
+
+::: {.theme}
+### [¿Qué perdemos al tratar una especie como si fuera uniforme?](research/intraspecific.qmd)
+
+Las poblaciones y los individuos de una misma especie afrontan las mismas condiciones de forma distinta, y esa diferencia condiciona su demografía y hasta dónde llega la especie.
+:::
+
+::: {.theme}
+### [¿Hasta dónde se mueven los animales y qué consecuencias tiene?](research/dispersal.qmd)
+
+La dispersión decide a qué terrenos adecuados llega de verdad una especie, así que una predicción que deja fuera el movimiento es un mapa de hábitat favorable, no un pronóstico.
+:::
+
+:::
+
+::: {.plot .home-figure}
+```{=html}
+<a href="research/dispersal.html"><picture>
+  <source media="(max-width: 640px)" srcset="../images/derived/dispersal-kernels-780.webp" width="780" height="650">
+  <img src="../images/derived/dispersal-kernels-1400.webp" alt="Doscientas treinta y cuatro curvas, una por especie de ave, con la proporción de individuos que se dispersan más allá de cada distancia en un eje logarítmico. La mayoría de las curvas caen entre unos cientos de metros y diez kilómetros, y un largo abanico de ellas sigue más allá de cien kilómetros." width="1400" height="611" loading="lazy">
+</picture></a>
+```
+
+Hasta dónde se dispersan 234 especies de aves europeas. La mitad tiene una mediana inferior a 2,2 km y, aun así, en la mitad de ellas uno de cada veinte individuos va más allá de 26 km. [Fandos et al. (2023), *Journal of Animal Ecology*](https://doi.org/10.1111/1365-2656.13838).
+:::
+
+::: {.more}
+[Toda la investigación](research/index.qmd)
+:::
+
+:::
+:::
+
+::: {.band}
+::: {.wrap}
+
+## Proyectos
+
+::: {.project-list}
+
+::: {.project}
+[RANGESTEP · 2026–2030]{.code}
+
+### [De los movimientos individuales a la dinámica de las áreas de distribución en las aves esteparias ibéricas](projects/rangestep.qmd)
+
+Predicciones mecanicistas de la dinámica de las áreas de distribución de las aves esteparias ibéricas, construidas a partir de datos de movimiento individual.
+
+[Investigador principal. Financiado por la Agencia Estatal de Investigación.]{.facts}
+:::
+
+::: {.project}
+[INTRADISP · 2025–2027]{.code}
+
+### [Variación intraespecífica de la dispersión en aves europeas](projects/intradisp.qmd)
+
+¿Por qué individuos de una misma especie se dispersan de formas tan distintas? Este proyecto sintetiza la evidencia sobre la variación intraespecífica de la dispersión a partir de datos de anillamiento de aves europeas, para mejorar las predicciones de cómo responde la biodiversidad al cambio global.
+
+[Investigador principal. Financiado por la Universidad Complutense de Madrid (Doctores Emergentes).]{.facts}
+:::
+
+::: {.project}
+[RIMed-Fauna · 2024–2027]{.code}
+
+### [Fauna en los ecosistemas fluviales mediterráneos](projects/remined.qmd)
+
+Los ríos mediterráneos son ambientes extremos: crecidas en invierno y cauces secos en verano. ¿Cómo afronta la fauna terrestre esta variabilidad y cómo afectará el cambio climático a esa dinámica?
+
+[Miembro del equipo. Dirigido por M. M. Sánchez-Montoya y financiado por la Red de Parques Nacionales.]{.facts}
+:::
+
+::: {.project}
+[SHAREPOINT · 2025–2027]{.code}
+
+### [Organización social y parásitos compartidos en aves del sotobosque de la selva tropical](projects/index.qmd#sharepoint)
+
+Trabajo de campo en la Guayana Francesa que combina el análisis de redes con la ecología de enfermedades.
+
+[Miembro del equipo. Dirigido por J. Pérez-Tris y financiado por el CEBA.]{.facts}
+:::
+
+:::
+
+::: {.more}
+[Todos los proyectos](projects/index.qmd)
+:::
+
+:::
+:::
+
+::: {.band #publications}
+::: {.wrap}
+
+## Publicaciones destacadas
+
+[Artículos desde 2021 en los que soy primer o último autor.]{.criterion}
+
+::: {#selected-publications}
+:::
+
+::: {.more}
+[Todas las publicaciones](../publications.qmd){hreflang="en"}
+:::
+
+:::
+:::
+
+::: {.band}
+::: {.wrap}
+
+## Noticias
+
+[Las noticias se publican solo en inglés.]{.facts}
+
+::: {#latest-news}
+:::
+
+:::
+:::
+
+::: {.band}
+::: {.wrap}
+
+## Edición, evaluación y acreditaciones
+
+::: {.service}
+**Acreditación**: certificado R3 de investigador establecido (AEI, 2026); un sexenio de investigación (2013–2020) y un quinquenio docente.
+
+**Editor temático** ([*Subject Editor*]{lang="en"}) de *Ecography* (desde 2026), **editor** de *Ardeola* y coordinador de contenidos y miembro del comité científico del [Atlas de migración de las aves en España](https://atlasmigracion.seo.org/es/) (SEO/BirdLife, 2026).
+
+**Revisor** para más de 20 revistas, entre ellas Biological Conservation, Global Ecology and Conservation, Nature Climate Change, Nature Communications, Ambio, Science of the Total Environment, Movement Ecology y Journal of Ornithology.
+
+**Evaluador de proyectos** para la Agencia Estatal de Investigación (España), la Agence Nationale de la Recherche (Francia), el National Science Centre (Polonia) y el FONCyT (Argentina).
+
+:::
+
+:::
+:::
+
+```{=html}
+</main>
+```
+
+::: {.credit .wrap}
+Paisaje: Sierras de Cabañeros, foto de [FrDr](https://commons.wikimedia.org/wiki/File:Parque_nacional_de_Caba%C3%B1eros_40.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (Wikimedia Commons). Las demás fotos son de Guillermo Fandos.
+:::
+

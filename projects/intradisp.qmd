@@ -2,37 +2,59 @@
 title: "INTRADISP"
 subtitle: "Intraspecific dispersal variation in European birds"
 description: "INTRADISP project: quantifying intraspecific dispersal variation in European birds using EURING ring-recovery data and Bayesian models to improve biodiversity predictions."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/intradisp.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/intradisp.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/intradisp.html">
 toc: false
 page-layout: article
 ---
 
-## The Question
+## The question
 
-When we talk about "how far species X disperses," we're glossing over enormous variation. Within any species, some individuals stay close to home while others travel hundreds of kilometres. This isn't random noise; it reflects individual condition, local density, habitat quality, and other factors we're only beginning to understand.
+When we talk about how far a species disperses, we gloss over enormous variation. Within any species, some individuals stay close to home while others travel hundreds of kilometres. This is not random noise: it reflects individual condition, local density, habitat quality and other factors we are only beginning to understand.
 
-This variation matters. If we want to predict how species will respond to climate change, we can't just use average dispersal distances. A population might expand rapidly or barely move at all, depending on which individuals are dispersing and under what conditions.
+The variation matters. If we want to predict how species will respond to climate change, we cannot rely on average dispersal distances. A population may expand rapidly or barely move at all, depending on which individuals disperse and under what conditions.
 
-## What We're Doing
+## The approach
 
-INTRADISP uses the EURING ring-recovery database to quantify intraspecific dispersal variation across European bird species. We're asking:
+INTRADISP uses the EURING ring-recovery database to quantify intraspecific dispersal variation across European bird species. We ask three questions:
 
-- How much does dispersal vary within species compared to between species?
+- How much does dispersal vary within species, compared with the variation between them?
 - What environmental and individual factors predict this variation?
 - Can we build dispersal models that account for context-dependence?
 
-So far we have estimated dispersal kernels for 828 populations of 153 species. Populations of the same species differ consistently, and the differences are spatially structured (manuscript in preparation).
+Preliminary results, not yet peer reviewed: so far we have estimated dispersal kernels for 828 populations of 153 species, and populations of the same species appear to differ consistently, with differences that are spatially structured (manuscript in preparation).
+
+::: {.plot}
+![](../images/derived/kernel-fit-944.webp){fig-alt="A grey histogram of white stork dispersal distances from 0 to about 55 km with four fitted curves, Weibull, Gamma, exponential and half-Cauchy, most of them falling steeply within the first ten kilometres and leaving a long, low tail." .kernel-fit width="944" height="602" loading="lazy"}
+
+Four candidate distributions fitted to the dispersal distances of the white stork, the last step in estimating a kernel. Panel 4 of Figure 1 in [Fandos et al. (2023), *Journal of Animal Ecology* 92:158–170](https://doi.org/10.1111/1365-2656.13838), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); the full figure also shows the ring recoveries, the bias analysis and the reporting thresholds.
+:::
 
 ## Team
 
 - **Guillermo Fandos** (PI)
-- **David Notario Rincón** (PhD student)
-- **Rafael Barrientos** (co-supervisor)
-- Collaborators: Damaris Zurell (Potsdam), Rob Robinson (BTO)
+- **María del Mar Delgado** (Biodiversity Research Institute, IMIB, CSIC)
+- **Carlos A. Martín** (Universidad Complutense de Madrid)
+- **Javier Pérez-Tris** (Universidad Complutense de Madrid)
+- **Rob Robinson** (British Trust for Ornithology, UK)
+- **Damaris Zurell** (University of Potsdam)
+- **David Notario Rincón** (research technician on the project from April to October 2026; now a PhD student on [RANGESTEP](rangestep.qmd))
 
 ## Funding
 
-Universidad Complutense de Madrid, Doctores Emergentes (PR17/24), 2025–2026.
+Universidad Complutense de Madrid, Doctores Emergentes (PR17/24), 2025–2027.
 
-## Related Work
+::: {.funders}
+::: {.marks}
+::: {.seal}
+![](../images/logos/ucm-208.webp){fig-alt="Universidad Complutense de Madrid" width="184" height="208" loading="lazy"}
+:::
+:::
+:::
 
-This project builds directly on our [2023 paper in Journal of Animal Ecology](../research/dispersal.qmd) that established standardised dispersal kernels for 234 European bird species.
+## Related work
+
+This project builds directly on our [2023 paper in Journal of Animal Ecology](https://doi.org/10.1111/1365-2656.13838) that estimated standardised dispersal kernels for European birds.

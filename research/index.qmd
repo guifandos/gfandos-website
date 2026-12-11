@@ -1,46 +1,76 @@
 ---
 title: "Research"
-description: "Research overview: biodiversity conservation and global change, biodiversity monitoring and modelling, intraspecific variation and population dynamics, and animal movement."
-toc: true
+description: "Four research themes in one page: which species climate and land-use change will hurt, how to read biased biodiversity data, variation within species, and how far animals move."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/index.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/index.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/index.html">
+toc: false
 ---
 
-<!--
-  The four themes in the author's words (design/sources/author-texts.md),
-  in his order. Each h2 links to the theme's own page.
--->
+I work mostly on vertebrates, across very different scales, from what a single animal does to the area a whole species occupies. The data are rarely perfect: places go unsampled, animals are present but unseen, and observers look where looking is easiest. So much of my work is methodological. I use statistical models, including hierarchical Bayesian ones, that combine data from different sources and separate what actually happens from what we manage to observe. The four themes below are the specific questions I am working on now.
 
-My main research line focuses on better understanding the ecological processes that drive the distribution and abundance of animal populations in space and time, by coupling field observations with computational approaches based on big datasets (both researcher-collected and citizen science), complex statistical models, and reproducible workflows. My experiences are multifaceted, yet they come together under my overarching career goal: advance into a more reliable predictive ecology and, as a consequence, provide critical knowledge to support better biodiversity conservation. I like to apply a hierarchical approach ranging from years to decades, from field plots to entire continents, and from individuals to populations, species and communities. I do this by developing and/or applying biologically realistic statistical models to data collected on individuals, populations and communities. My main lines of research are encompassed by the four overlapping themes below.
+::: {.overview}
 
-## [Biodiversity conservation and global change](conservation.qmd)
+::: {.ov-item}
+::: {.ov-img}
+[![](../images/derived/overview-conservation.webp){fig-alt="Map of northern Spain with the simulated range of the brown bear spreading from the Cantabrian and Pyrenean nuclei" width="640" height="480" loading="lazy"}](conservation.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [Which species will be in trouble, and where?](conservation.qmd)
 
-Habitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.
+[Biodiversity conservation and global change]{.ov-name}
 
-Therefore, an important tool for my research is the use of species distribution models ('SDM'), and their use as a decision-support tool in conservation. I develop these SDMs by combining species distributions, environmental data, Geographic Information Systems (GIS) as well as different modelling approaches and across different spatial scales. Much of my research aims to identify the climate and anthropogenic factors that are responsible for observed variations in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling methods to understand better the seasonal drivers of migratory bird distribution (Fandos and Tellería et al. 2017; Fandos and Tellería 2020), and the effect of climate change on the distribution of different bird species (Tellería et al. 2016, Tellería et al. 2020b). Besides, integrating genetic data with these distribution models allowed me to investigate the evolutionary and ecological processes that shape birds' ecological niches across multiple species (Friis et al. 2018). In general, together with other colleagues, I am trying to promote the right use of existing modelling tools by proposing a standard protocol for reporting SDMs (Zurell et al. 2020).
-
-Urbanisation is spreading rapidly at a global scale, and assessing patterns of biodiversity change due to anthropogenic threats is therefore crucial for conserving biodiversity. In that sense, my research attempts to fill this gap. I investigated the incursions of domestic carnivores from urban areas to the surrounding habitats (Fandos et al. 2012), and I have been involved in investigating the role of urban parks in the bat community (Tena et al. 2020). Moreover, in previous work (Tellería et al. 2020a), we showed how transboundary differences in relation to hunting pressure and agricultural intensification can explain species population decline in Spain.
-
-More recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021).
-
-## [Improving biodiversity monitoring and modelling](forecasting.qmd)
-
-::: {.photo .photo-right}
-![Deploying an AudioMoth acoustic recorder on an almond tree.](../images/derived/audiomoth-fig-1200.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree"}
+Species distribution and occupancy models, used as much to decide what to do as to explain what happened. In a simulation of the brown bear in Iberia, how much human-dominated land the dispersal model lets bears cross decided on its own whether the Cantabrian and Pyrenean populations meet (Pratzer et al. 2023). [[RANGESTEP]{.code}](../projects/rangestep.qmd) asks how far movement shapes the ranges of Iberian steppe birds.
+:::
 :::
 
-Global biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
+::: {.ov-item}
+::: {.ov-img}
+[![](../images/derived/overview-monitoring.webp){fig-alt="A dark globe with bright dots where GBIF records are dense, brightest over Europe" width="640" height="480" loading="lazy"}](forecasting.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [Can the data we have tell us how biodiversity is changing?](forecasting.qmd)
 
-## [Intraspecific variation and population dynamics](intraspecific.qmd)
+[Improving biodiversity monitoring and modelling]{.ov-name}
 
-Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al. 2020).
+Most biodiversity records were not collected for the question being asked of them. Of every GBIF record on land with a year and a place, 40 per cent arrived in the five years from 2020 and 84 per cent after 2005, so a model that reads that flood as change over time measures the observers (GBIF.org). In [[RIMed-Fauna]{.code}](../projects/remined.qmd) the records come from our own camera traps, and the images are classified automatically.
+:::
+:::
 
-I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al. 2021).
+::: {.ov-item}
+::: {.ov-img}
+[![](../images/derived/overview-intraspecific.webp){fig-alt="Map of Europe and the Mediterranean with the tracks of white storks from Germany, a few heading south-west into Spain and most south-east round the eastern Mediterranean" width="640" height="480" loading="lazy"}](intraspecific.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [What do we miss by treating a species as uniform?](intraspecific.qmd)
 
-## [Animal movement in dynamic landscapes](dispersal.qmd)
+[Intraspecific variation and population dynamics]{.ov-name}
 
-Using individual marking, and an array of state-of-the-art methodologies such as camera traps, GPS trackers, stable isotopes or molecular sequencing, we can monitor species behaviour, movements and abundance. This is essential to fill knowledge gaps on how species distribute in space and the importance of life-history traits, therefore gathering fundamental information to increase our understanding of species response to global environmental change.
+Populations and individuals of one species meet the same conditions differently. Following white storks from Germany through the year, we found that seasonal tracking of the climatic niche emerges at the population level (Fandos et al. 2020). [[INTRADISP]{.code}](../projects/intradisp.qmd) asks the same question of dispersal, using ring recoveries of European birds.
+:::
+:::
 
-## Collaborators
+::: {.ov-item}
+::: {.ov-img}
+[![](../images/derived/overview-movement.webp){fig-alt="Dozens of dispersal curves on a logarithmic distance axis, most falling away between a few hundred metres and ten kilometres" width="640" height="480" loading="lazy"}](dispersal.qmd){tabindex="-1" aria-hidden="true"}
+:::
+::: {.ov-text}
+## [How far do animals move, and what does that decide?](dispersal.qmd)
 
-I work regularly with researchers at Potsdam University (Germany), the British Trust for Ornithology (UK) and the Swiss Ornithological Institute. See the [People](../people.qmd) page.
+[Animal movement in dynamic landscapes]{.ov-name}
 
-Code and data for my papers are listed on the [Code & data](../code.qmd) page, kept on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
+Dispersal decides which suitable ground a species actually reaches. With colleagues I estimated dispersal kernels for 234 European bird species from ring recoveries, a parameter range models need and rarely have: half the species have a median below 2.2 km, yet in half of them one individual in twenty goes farther than 26 km (Fandos et al. 2023). [[RANGESTEP]{.code}](../projects/rangestep.qmd) builds this movement into range forecasts.
+:::
+:::
+
+:::
+
+I love collaborating and taking on new questions as a team. I work regularly with researchers at the University of Potsdam and Humboldt-Universität zu Berlin (Germany), the British Trust for Ornithology (UK) and the Swiss Ornithological Institute (Switzerland).
+
+Code and data for my papers are on the [Code & data](../code.qmd) page, kept on [GitHub](https://github.com/guifandos) and archived on [Zenodo](https://zenodo.org/search?q=fandos).
+
+::: {.credit}
+Images, cropped from the figures on each theme page: brown bear range redrawn from Pratzer et al. (2023), CC BY; GBIF records from GBIF.org; white stork tracks from Fandos et al. (2020), Dryad, CC0; dispersal kernels from Fandos et al. (2023).
+:::

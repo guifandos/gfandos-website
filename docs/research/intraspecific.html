@@ -39,17 +39,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../images/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-3e9488d45120704331c9444941e45ff4.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-02e0407879c52a93d0221a099ea1f69e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a5d072f4cc510054cf3ade6a04a3af96.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +78,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-theme-papers .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-year','listing-date','listing-journal','listing-volume','listing-pages','listing-doi','listing-themes','listing-type',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-date","listing-journal","listing-volume","listing-pages","listing-doi","listing-themes","listing-type"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-theme-papers'] = new List('listing-theme-papers', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+<link rel="preload" href="../fonts/literata-normal-400-500-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="../fonts/familjen-grotesk-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/intraspecific.html">
+<link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/intraspecific.html">
+<link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/intraspecific.html">
 
 
 <link rel="stylesheet" href="../fonts/fonts.css">
@@ -117,7 +146,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
         <li>
     <a class="dropdown-item" href="../research/index.html">
- <span class="dropdown-text">Overview</span></a>
+ <span class="dropdown-text">All research</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -143,8 +172,8 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../people.html"> 
-<span class="menu-text">People</span></a>
+    <a class="nav-link" href="../team.html"> 
+<span class="menu-text">Team</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../publications.html"> 
@@ -162,37 +191,9 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../outreach.html"> 
 <span class="menu-text">Transfer</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/guifandos"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/g_fandos"> <i class="bi bi-twitter" role="img" aria-label="Twitter / X">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://scholar.google.es/citations?user=8zRbuNgAAAAJ"> <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://orcid.org/0000-0003-1579-9444"> <i class="bi bi-person-badge" role="img" aria-label="ORCID">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.researchgate.net/profile/Guillermo-Fandos"> <i class="bi bi-journal-text" role="img" aria-label="ResearchGate">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:gfandos@ucm.es"> <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../join.html"> 
+<span class="menu-text">Join</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -213,6 +214,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Intraspecific variation and population dynamics</h1>
+<p class="subtitle lead">What do we miss by treating a species as uniform?</p>
 </div>
 
 <div>
@@ -234,108 +236,204 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al.&nbsp;2020).</p>
-<p>I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al.&nbsp;2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al.&nbsp;2021).</p>
-<section id="publications" class="level2">
-<h2 class="anchored" data-anchor-id="publications">Publications</h2>
-<p>Papers on this theme are listed with all the others on the <a href="../publications.html">Publications</a> page.</p>
+<p>Most global change and conservation studies take the species as their unit, yet individuals and populations of one species can respond differently to the same conditions, and variation among individuals can affect demography directly as well as through feedbacks between population dynamics and life history.</p>
+<p>I have analysed seasonal niche dynamics within species, comparing migratory and sedentary populations (<a href="https://doi.org/10.1111/ibi.12721">Fandos and Tellería 2020</a>) and individuals (<a href="https://doi.org/10.1098/rspb.2020.1799">Fandos et al.&nbsp;2020</a>). In particular, I asked whether individuals and populations track their climatic niches as they move between breeding and wintering areas, since birds with different migratory behaviour experience very different climatic conditions through the year. I have also contributed to a four-year field experiment with sainfoin (<em>Onobrychis viciifolia</em>), in which less predictable rainfall made reproductive traits more variable within individual plants and within populations, and that within-plant variability was under stabilising selection (<a href="https://doi.org/10.1093/aob/mcaa096">March-Salas et al.&nbsp;2021</a>).</p>
+<div class="clip">
+<video aria-label="Animated map: thirty-five GPS-tracked white storks through one year" controls="" loop="" playsinline="" preload="none" data-autoplay="loop" poster="../images/derived/stork-year-poster.webp" width="1200" height="1200">
+  <source src="../media/stork-year.mp4" type="video/mp4">
+  An animated map of thirty-five GPS-tracked white storks through one year, from their wintering grounds to the breeding colonies in Germany and back, beside a plot of their latitude against the date.
+</video>
+<p>Thirty-five adult white storks (<em>Ciconia ciconia</em>) tagged in Saxony-Anhalt, Germany, through one calendar year each: six took the western route and wintered in Spain or southern France (blue), and twenty-nine took the eastern route round the eastern Mediterranean, all but one of them on into Africa (vermilion). Right, the latitude of each bird through the year. Data from <a href="https://doi.org/10.1098/rspb.2020.1799">Fandos et al.&nbsp;(2020)</a>, deposited on <a href="https://doi.org/10.5061/dryad.x0k6djhgx">Dryad</a>, CC0.</p>
+<details>
+<summary>Where this comes from</summary>
+<p>The birds are not contemporaries: each contributes the calendar year, between 2012 and 2017, in which it was tracked on most days, drawn at its mean position for each day.</p>
+</details>
+</div>
+<section id="selected-papers" class="level2">
+<h2 data-anchor-id="selected-papers">Selected papers</h2>
+<div id="listing-theme-papers" class="quarto-listing quarto-listing-container-custom">
+<div class="pubs">
+<div class="pub" data-year="2026">
+<p><span class="year">2026</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1002/oik.12209" class="title">Habitat fragmentation and amount drive within-species variation in dispersal kernels and limit transferability across landscapes</a></p>
+<p>Wolff J, <strong>Fandos&nbsp;G</strong>, Albert CH, Bocedi G, Travis JMJ, Zurell D. <em>Oikos</em> 2026: e12209</p>
+</div>
+</div>
+<div class="pub" data-year="2021">
+<p><span class="year">2021</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1093/aob/mcaa096" class="title">Effects of intrinsic environmental predictability on intra-individual and intra-population variability of plant reproductive traits and eco-evolutionary consequences</a></p>
+<p>March-Salas M, <strong>Fandos&nbsp;G</strong>, Fitze PS. <em>Annals of Botany</em> 127: 413–423</p>
+</div>
+</div>
+<div class="pub" data-year="2020">
+<p><span class="year">2020</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1098/rspb.2020.1799" class="title">Seasonal niche tracking of climate emerges at the population level in a migratory bird</a></p>
+<p><strong>Fandos&nbsp;G</strong>, Rotics S, Sapir N, Fiedler W, Kaatz M, Wikelski M, Nathan R, Zurell D. <em>Proceedings of the Royal Society B: Biological Sciences</em> 287: 20201799 <span class="authorship">first author</span></p>
+</div>
+</div>
+<div class="pub" data-year="2020">
+<p><span class="year">2020</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1111/ibi.12721" class="title">Seasonal niche-tracking behaviour of two partially migratory passerines</a></p>
+<p><strong>Fandos&nbsp;G</strong>, Tellería JL. <em>Ibis</em> 162: 307–317 <span class="authorship">first author</span></p>
+</div>
+</div>
+<div class="pub" data-year="2018">
+<p><span class="year">2018</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1111/mec.14946" class="title">Genome-wide signals of drift and local adaptation during rapid lineage divergence in a songbird</a></p>
+<p>Friis G, <strong>Fandos&nbsp;G</strong>, Zellmer AJ, McCormack JE, Faircloth BC, Milá B. <em>Molecular Ecology</em> 27: 5137–5153</p>
+</div>
+</div>
+<div class="pub" data-year="2018">
+<p><span class="year">2018</span></p>
+<div class="ref" lang="en">
+<p><a href="https://doi.org/10.1111/ibi.12549" class="title">Habitat segregation by breeding origin in the declining populations of European Robins wintering in southern Iberia</a></p>
+<p>de la Hera I, <strong>Fandos&nbsp;G</strong>, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL. <em>Ibis</em> 160: 355–364</p>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p>All the others are on the <a href="../publications.html">Publications</a> page.</p>
+
 
 
 </section>
 
 </main> <!-- /main -->
+<script>
+// EN · ES switch. A page that exists in both languages names its pair in
+// <link rel="alternate" hreflang> tags in its own front matter; this script
+// only draws the switch from those tags, so a page without a pair shows none.
+(function () {
+  var here = (document.documentElement.lang || "en").slice(0, 2);
+  var alts = {};
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) {
+    if (l.hreflang === "en" || l.hreflang === "es") alts[l.hreflang] = new URL(l.href).pathname;
+  });
+  if (!alts.en || !alts.es) return;
+  var box = document.createElement("div");
+  box.className = "lang-switch";
+  box.setAttribute("role", "navigation");
+  box.setAttribute("aria-label", here === "es" ? "Idioma" : "Language");
+  ["en", "es"].forEach(function (code, i) {
+    if (i) box.appendChild(document.createTextNode(" · "));
+    var el;
+    if (code === here) {
+      el = document.createElement("span");
+      el.setAttribute("aria-current", "page");
+    } else {
+      el = document.createElement("a");
+      el.href = alts[code];
+      el.hreflang = code;
+      el.title = code === "es" ? "Versión en castellano" : "English version";
+    }
+    el.lang = code;
+    el.textContent = code.toUpperCase();
+    box.appendChild(el);
+  });
+  var bar = document.querySelector(".navbar .navbar-container");
+  if (bar) bar.appendChild(box);   // styles/lattice.scss puts it last in the bar
+
+  // The navbar and the footer are one for the whole site (Quarto cannot give
+  // a folder its own), so on a Spanish page they are put into Spanish here:
+  // labels from the table below, and links to pages that have a Spanish pair
+  // pointed at it. Publications and Code & data exist only in English; their
+  // labels are translated and their links left alone.
+  if (here !== "es") return;
+  var brand = document.querySelector(".navbar .navbar-brand");
+  if (!brand) return;
+  var root = new URL(brand.href).pathname.replace(/index\.html$/, "");
+  var paired = ["index.html", "teaching.html", "join.html", "outreach.html", "team.html",
+                "research/index.html", "research/conservation.html", "research/forecasting.html",
+                "research/intraspecific.html", "research/dispersal.html",
+                "projects/index.html", "projects/rangestep.html", "projects/remined.html",
+                "projects/intradisp.html"];
+  // Menu labels by the page they lead to. The four themes take the titles of
+  // the Spanish research pages.
+  var label = {
+    "index.html": "Inicio",
+    "projects/index.html": "Proyectos",
+    "team.html": "Equipo",
+    "publications.html": "Publicaciones",
+    "code.html": "Código y datos",
+    "teaching.html": "Docencia",
+    "outreach.html": "Transferencia",
+    "join.html": "Únete",
+    "research/index.html": "Toda la investigación",
+    "research/conservation.html": "Conservación de la biodiversidad y cambio global",
+    "research/forecasting.html": "Mejorar el seguimiento y la modelización de la biodiversidad",
+    "research/intraspecific.html": "Variación intraespecífica y dinámica de poblaciones",
+    "research/dispersal.html": "Movimiento animal en paisajes dinámicos"
+  };
+  var research = document.querySelector("#nav-menu-research .menu-text");
+  if (research) research.textContent = "Investigación";
+  document.querySelectorAll(".navbar a.navbar-brand, .navbar a.nav-link, .navbar a.dropdown-item").forEach(function (a) {
+    if (a.getAttribute("href") === "#") return;   // the Research menu button
+    var u = new URL(a.href);
+    if (u.origin !== location.origin) return;
+    var name = u.pathname === root ? "index.html" : u.pathname.slice(root.length);
+    var t = a.querySelector(".menu-text, .dropdown-text");
+    if (t && label[name]) t.textContent = label[name];
+    if (paired.indexOf(name) < 0) return;
+    a.href = root + "es/" + name;
+    if (!a.classList.contains("navbar-brand") && a.pathname === location.pathname) {
+      a.classList.add("active");
+      a.setAttribute("aria-current", "page");
+    }
+  });
+
+  // Footer: the few English words in it, matched exactly so that nothing else
+  // in the footer is touched. Quarto writes the footer after this script, so
+  // this waits for the page to be parsed.
+  function footer() {
+    var foot = document.querySelector("footer.footer");
+    if (!foot) return;
+    var words = [
+      ["Research group ", "Grupo de investigación "],
+      ["28040 Madrid, Spain", "28040 Madrid, España"],
+      ["Made with ", "Hecho con "]
+    ];
+    var walk = document.createTreeWalker(foot, NodeFilter.SHOW_TEXT);
+    for (var n = walk.nextNode(); n; n = walk.nextNode()) {
+      words.forEach(function (w) {
+        if (n.nodeValue.indexOf(w[0]) >= 0) n.nodeValue = n.nodeValue.replace(w[0], w[1]);
+      });
+    }
+    foot.querySelectorAll("strong, a").forEach(function (el) {
+      if (el.textContent === "Links") el.textContent = "Enlaces";
+      if (el.textContent === "UCM research portal") el.textContent = "Portal de producción científica UCM";
+    });
+  }
+  // The search box is drawn later by Quarto's search script, with "Search" as
+  // the accessible name of its button and field whatever the page language
+  // (es/_metadata.yml sets the placeholder). Relabel it whenever it is drawn.
+  function search() {
+    var box = document.getElementById("quarto-search");
+    if (!box) return;
+    var fix = function () {
+      box.querySelectorAll('[aria-label="Search"], [title="Search"]').forEach(function (el) {
+        if (el.getAttribute("aria-label") === "Search") el.setAttribute("aria-label", "Buscar");
+        if (el.getAttribute("title") === "Search") el.setAttribute("title", "Buscar");
+      });
+    };
+    fix();
+    new MutationObserver(fix).observe(box, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { footer(); search(); });
+  } else { footer(); search(); }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
-        }
-      }
-      return false;
-    }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
-    }
-    const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
-    });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
-    }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/www\.gfandos\.com");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -350,12 +448,6 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-            // target, if specified
-            link.setAttribute("target", "_blank");
-            if (link.getAttribute("rel") === null) {
-              link.setAttribute("rel", "noopener");
-            }
-            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
@@ -760,6 +852,7 @@ C/ José Antonio Novais 12, 28040 Madrid, Spain<br>
 <a href="https://scholar.google.es/citations?user=8zRbuNgAAAAJ">Google Scholar</a><br>
 <a href="https://orcid.org/0000-0003-1579-9444">ORCID 0000-0003-1579-9444</a><br>
 <a href="https://github.com/guifandos">GitHub</a> · <a href="https://zenodo.org/search?q=fandos">Zenodo</a><br>
+<a href="https://www.researchgate.net/profile/Guillermo-Fandos">ResearchGate</a> · <a href="https://twitter.com/g_fandos">X</a><br>
 <a href="https://produccioncientifica.ucm.es/investigadores/446092/detalle">UCM research portal</a></p>
 </div>
     <div class="nav-footer-right">
@@ -767,6 +860,7 @@ C/ José Antonio Novais 12, 28040 Madrid, Spain<br>
 </div>
   </div>
 </footer>
+<script src="../js/autoplay.js"></script>
 
 
 

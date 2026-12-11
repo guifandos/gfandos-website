@@ -1,0 +1,131 @@
+---
+title: "Equipo"
+description: "El grupo: investigador principal, doctorandos y estudiantes de máster y de grado, actuales y anteriores, en ecología cuantitativa y estudio del movimiento."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/team.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/team.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/team.html">
+toc: false
+page-layout: full
+---
+
+::: {.page-note}
+**¿Piensas unirte?** Escríbeme si te interesa hacer un TFG, un TFM, una tesis doctoral o una estancia de investigación, o colaborar. [En qué consiste el trabajo y qué enviar](join.qmd).
+:::
+
+## El grupo
+
+::: {.people}
+
+::: {.person}
+::: {.photo-slot}
+![](../images/avatar.jpg){fig-alt="Guillermo Fandos" width="400" height="368"}
+:::
+### Guillermo Fandos
+[Investigador principal. Profesor Ayudante Doctor, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd), [INTRADISP](projects/intradisp.qmd)]{.role}
+
+Trabajo en dispersión, modelos de distribución de especies y seguimiento y modelización de la biodiversidad, y en los problemas de datos que se interponen entre ellos. Desde 2008 he hecho trabajo de campo con aves y micromamíferos en Costa Rica, Honduras, la Guayana Francesa, Marruecos y España.
+
+::: {.folded .career-fold}
+```{=html}
+<details>
+<summary>Trayectoria · Profesor Ayudante Doctor, UCM, desde 2023</summary>
+```
+::: {.career .spine}
+- [2023–]{.year} Profesor Ayudante Doctor, Departamento de Biodiversidad, Ecología y Evolución, Universidad Complutense de Madrid
+- [2022–23]{.year} Investigador MSCA-COFUND UNA4CAREER, Universidad Complutense de Madrid
+- [2020–22]{.year} Investigador posdoctoral, Universidad de Potsdam
+- [2018–20]{.year} Investigador posdoctoral, Universidad Humboldt de Berlín
+- [2017–18]{.year} Investigador posdoctoral, Universidad Complutense de Madrid
+- [2013–17]{.year} Investigador predoctoral FPI, Universidad Complutense de Madrid; doctor en Biología, 2017
+:::
+
+```{=html}
+</details>
+```
+:::
+:::
+
+::: {.person}
+::: {.photo-slot}
+:::
+### David Notario Rincón
+[Doctorando, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · con Rafael Barrientos como codirector]{.role}
+
+:::
+
+::: {.person}
+::: {.photo-slot}
+:::
+### Claudia Mediavilla Bailo
+[Doctoranda, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · tesis codirigida con Rafael Barrientos y María del Mar Sánchez-Montoya]{.role}
+
+:::
+
+::: {.person}
+::: {.photo-slot}
+:::
+### Hugo Díez-Santaolalla
+[Doctorando, Universidad de Lisboa (CE3C) · tesis codirigida con Alejandra Zarzo-Arias y Luis Miguel Rosalino]{.role}
+
+:::
+
+:::
+
+## Estudiantes actuales
+
+::: {.spine}
+- **Sheila Antolín Fuentes**, Máster en Biología de la Conservación. [¿Para qué usan los mamíferos los ríos mediterráneos? Comportamiento y funciones ecológicas de cauces que se secan]{.sub}
+- **Paula Civantos Lobo**, máster en la Universidad Autónoma de Madrid. [Dinámica espacial de ocupación en aves europeas: el papel de la variación intraespecífica en la dispersión]{.sub}
+- **Elena López-Aguado Tabasco**, Máster en Biología de la Conservación. La fauna de vertebrados de los ríos temporales mediterráneos, dentro de RIMed-Fauna.
+- **Viviana Páez Cordovez**, Máster en Biología de la Conservación. Movimiento y distribución del tiburón zorro pelágico (*Alopias pelagicus*) a partir de telemetría por satélite, con Alex Hearn en la Universidad San Francisco de Quito.
+- **Eva Rojas Rubio**, Máster en Biodiversidad en Áreas Tropicales y su Conservación, Universidad Internacional Menéndez Pelayo. Defensa prevista en 2028.
+- **Lorena Andrea Roman**, Máster en Biología de la Conservación, con Biodiversity Node. [Modelización del riesgo de colisión de rapaces con aerogeneradores: una herramienta predictiva para la planificación eólica]{.sub}
+:::
+
+## Estudiantes anteriores
+
+En la Universidad Complutense de Madrid salvo que se indique otra institución.
+
+::: {.folded}
+```{=html}
+<details open>
+<summary>Trabajos de fin de máster (10)</summary>
+```
+::: {.spine}
+- [2025–26]{.year} **Guillermo Sánchez-Herrero Gallego**, Máster en Biología de la Conservación. [Impacto de los cambios de uso del suelo en las comunidades de aves: un estudio en el Sistema Central]{.sub}
+- [2025–26]{.year} **Claudia Mediavilla Bailo**, Máster en Biodiversidad en Áreas Tropicales y su Conservación, Universidad Internacional Menéndez Pelayo. [Uso del espacio y el tiempo por el gremio de carnívoros en ecosistemas fluviales mediterráneos del parque nacional de Monfragüe]{.sub}
+- [2024–25]{.year} **Luis Sánchez Valverde**, Máster en Zoología. [Densidad de arbolado y estacionalidad como determinantes de la actividad de aves insectívoras: un enfoque bioacústico]{.sub}
+- [2024–25]{.year} **Alejandro Redondo Tomás**, Máster en Zoología. [Estudio sobre la actividad circadiana de la comunidad de mesocarnívoros de Quintos de Mora]{.sub}
+- [2024–25]{.year} **Juan Javier Román Crespo**, Máster en Zoología. [Variación en el ensamblaje de comunidades de quirópteros a lo largo de gradientes altitudinales en regiones tropicales y templadas]{.sub}
+- [2024–25]{.year} **Elena Herrero Esteban**, Máster en Zoología. [Factores determinantes de la migración del avión zapador (*Riparia riparia*): una aproximación innovadora basada en datos de ciencia ciudadana]{.sub}
+- [2023–24]{.year} **Raúl Contreras Martín**, Máster en Zoología. [Distribución y conservación de las aves esteparias en España]{.sub}
+- [2022–23]{.year} **Raquel Iglesias García**, Máster en Zoología. [Nicho ecológico y dinámicas del rango de distribución de dos especies de aves invasoras en Europa]{.sub}
+- [2014–15]{.year} **Alejandra Zarzo Arias**, Máster en Biología de la Conservación. [El cambio climático en aves de alta montaña de la Península Ibérica y el posible impacto de las estaciones de esquí sobre su distribución]{.sub}
+- [2013–14]{.year} **Jacira João Capamba**, Máster en Biología de la Conservación. [Estudio de la distribución potencial del Antílope Sable (*Hippotragus niger*) y del Ruano (*Hippotragus equinus*) en África]{.sub}
+:::
+
+```{=html}
+</details>
+```
+:::
+
+::: {.folded}
+```{=html}
+<details open>
+<summary>Trabajos de fin de grado, Grado en Biología (4)</summary>
+```
+::: {.spine}
+- [2024–25]{.year} **Jaime González Alburquerque**. [Evaluación del rendimiento de herramientas automatizadas en el monitoreo acústico de aves: una comparación entre BirdNET, validación manual y censos tradicionales]{.sub}
+- [2024–25]{.year} **Marcos de la Peña Blas**. [Evaluación de refugios artificiales para la conservación y monitoreo de quirópteros en el centro de la Península Ibérica]{.sub}
+- [2023–24]{.year} **Ángela Laín Losas**. [Evolución de las colonias de avión común en la ciudad de Madrid]{.sub}
+- [2022–23]{.year} **Claudia Mediavilla Bailo**.
+:::
+
+```{=html}
+</details>
+```
+:::
+
+[Fui además tutor académico, no director, de la tesis doctoral de Diego Alejandro Batallas Revelo, [*Anurans of the high andean ecosystems in the province of Carchi-Ecuador: a bioacoustic perspective on complex cryptic diversity*](https://produccioncientifica.ucm.es/documentos/6ab850a484b92e0ec808cad0){lang="en"} (2025).]{.tutor-note}

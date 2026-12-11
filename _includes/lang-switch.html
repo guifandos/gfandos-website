@@ -1,0 +1,124 @@
+<script>
+// EN · ES switch. A page that exists in both languages names its pair in
+// <link rel="alternate" hreflang> tags in its own front matter; this script
+// only draws the switch from those tags, so a page without a pair shows none.
+(function () {
+  var here = (document.documentElement.lang || "en").slice(0, 2);
+  var alts = {};
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) {
+    if (l.hreflang === "en" || l.hreflang === "es") alts[l.hreflang] = new URL(l.href).pathname;
+  });
+  if (!alts.en || !alts.es) return;
+  var box = document.createElement("div");
+  box.className = "lang-switch";
+  box.setAttribute("role", "navigation");
+  box.setAttribute("aria-label", here === "es" ? "Idioma" : "Language");
+  ["en", "es"].forEach(function (code, i) {
+    if (i) box.appendChild(document.createTextNode(" · "));
+    var el;
+    if (code === here) {
+      el = document.createElement("span");
+      el.setAttribute("aria-current", "page");
+    } else {
+      el = document.createElement("a");
+      el.href = alts[code];
+      el.hreflang = code;
+      el.title = code === "es" ? "Versión en castellano" : "English version";
+    }
+    el.lang = code;
+    el.textContent = code.toUpperCase();
+    box.appendChild(el);
+  });
+  var bar = document.querySelector(".navbar .navbar-container");
+  if (bar) bar.appendChild(box);   // styles/lattice.scss puts it last in the bar
+
+  // The navbar and the footer are one for the whole site (Quarto cannot give
+  // a folder its own), so on a Spanish page they are put into Spanish here:
+  // labels from the table below, and links to pages that have a Spanish pair
+  // pointed at it. Publications and Code & data exist only in English; their
+  // labels are translated and their links left alone.
+  if (here !== "es") return;
+  var brand = document.querySelector(".navbar .navbar-brand");
+  if (!brand) return;
+  var root = new URL(brand.href).pathname.replace(/index\.html$/, "");
+  var paired = ["index.html", "teaching.html", "join.html", "outreach.html", "team.html",
+                "research/index.html", "research/conservation.html", "research/forecasting.html",
+                "research/intraspecific.html", "research/dispersal.html",
+                "projects/index.html", "projects/rangestep.html", "projects/remined.html",
+                "projects/intradisp.html"];
+  // Menu labels by the page they lead to. The four themes take the titles of
+  // the Spanish research pages.
+  var label = {
+    "index.html": "Inicio",
+    "projects/index.html": "Proyectos",
+    "team.html": "Equipo",
+    "publications.html": "Publicaciones",
+    "code.html": "Código y datos",
+    "teaching.html": "Docencia",
+    "outreach.html": "Transferencia",
+    "join.html": "Únete",
+    "research/index.html": "Toda la investigación",
+    "research/conservation.html": "Conservación de la biodiversidad y cambio global",
+    "research/forecasting.html": "Mejorar el seguimiento y la modelización de la biodiversidad",
+    "research/intraspecific.html": "Variación intraespecífica y dinámica de poblaciones",
+    "research/dispersal.html": "Movimiento animal en paisajes dinámicos"
+  };
+  var research = document.querySelector("#nav-menu-research .menu-text");
+  if (research) research.textContent = "Investigación";
+  document.querySelectorAll(".navbar a.navbar-brand, .navbar a.nav-link, .navbar a.dropdown-item").forEach(function (a) {
+    if (a.getAttribute("href") === "#") return;   // the Research menu button
+    var u = new URL(a.href);
+    if (u.origin !== location.origin) return;
+    var name = u.pathname === root ? "index.html" : u.pathname.slice(root.length);
+    var t = a.querySelector(".menu-text, .dropdown-text");
+    if (t && label[name]) t.textContent = label[name];
+    if (paired.indexOf(name) < 0) return;
+    a.href = root + "es/" + name;
+    if (!a.classList.contains("navbar-brand") && a.pathname === location.pathname) {
+      a.classList.add("active");
+      a.setAttribute("aria-current", "page");
+    }
+  });
+
+  // Footer: the few English words in it, matched exactly so that nothing else
+  // in the footer is touched. Quarto writes the footer after this script, so
+  // this waits for the page to be parsed.
+  function footer() {
+    var foot = document.querySelector("footer.footer");
+    if (!foot) return;
+    var words = [
+      ["Research group ", "Grupo de investigación "],
+      ["28040 Madrid, Spain", "28040 Madrid, España"],
+      ["Made with ", "Hecho con "]
+    ];
+    var walk = document.createTreeWalker(foot, NodeFilter.SHOW_TEXT);
+    for (var n = walk.nextNode(); n; n = walk.nextNode()) {
+      words.forEach(function (w) {
+        if (n.nodeValue.indexOf(w[0]) >= 0) n.nodeValue = n.nodeValue.replace(w[0], w[1]);
+      });
+    }
+    foot.querySelectorAll("strong, a").forEach(function (el) {
+      if (el.textContent === "Links") el.textContent = "Enlaces";
+      if (el.textContent === "UCM research portal") el.textContent = "Portal de producción científica UCM";
+    });
+  }
+  // The search box is drawn later by Quarto's search script, with "Search" as
+  // the accessible name of its button and field whatever the page language
+  // (es/_metadata.yml sets the placeholder). Relabel it whenever it is drawn.
+  function search() {
+    var box = document.getElementById("quarto-search");
+    if (!box) return;
+    var fix = function () {
+      box.querySelectorAll('[aria-label="Search"], [title="Search"]').forEach(function (el) {
+        if (el.getAttribute("aria-label") === "Search") el.setAttribute("aria-label", "Buscar");
+        if (el.getAttribute("title") === "Search") el.setAttribute("title", "Buscar");
+      });
+    };
+    fix();
+    new MutationObserver(fix).observe(box, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { footer(); search(); });
+  } else { footer(); search(); }
+})();
+</script>

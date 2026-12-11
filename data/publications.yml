@@ -2,15 +2,21 @@
 #
 # Built from the public ORCID record 0000-0003-1579-9444 and Crossref
 # metadata (December 2026). To add a paper, copy one entry and edit it.
-# `selected: true` puts a paper on the home page. `type` is article,
-# chapter or preprint. Preprints that later appeared as articles are left out.
+# `selected: true` puts a paper on the home page: the articles since 2021
+# with Fandos G as first or last author, the rule the home page states.
+# `type` is article, chapter or preprint. `themes` puts a paper in the short
+# list at the foot of a research theme page (conservation, monitoring,
+# intraspecific, movement; several separated by spaces). `lang: es` marks a
+# title written in Spanish; the rest are in English and the template says so.
+# Preprints that later appeared as articles are left out.
 - title: Anillamiento como fuente de información
   authors: Fandos G, Leal A, Gordo Ó, Astudillo C, Del Moral JC
   year: 2026
   date: '2026-10-13'
-  journal: 'In: SEO/BirdLife (Gordo Ó, Morollón S, Del Moral JC, eds.) Atlas de migración: comportamiento espacial y dinámica temporal de las aves en España. SEO/BirdLife, Madrid'
+  journal: 'In: SEO/BirdLife (Gordo Ó, Morollón S, Del Moral JC, eds.) Atlas de migración: comportamiento espacial y dinámica temporal de las aves de España. SEO/BirdLife, Madrid'
   doi: 10.31170/0112
   type: chapter
+  lang: es
 - title: Viability analysis and the importance of fine-scale variables influencing roadkills of a toad population
   authors: Iglesias-Donoso A, Fandos G, Caballero-Díaz C, Megía-Palma R, Barrientos R
   year: 2026
@@ -36,6 +42,7 @@
   volume: '2026'
   pages: e12209
   doi: 10.1002/oik.12209
+  themes: intraspecific
   type: article
 - title: North American bird occupancy dynamics attributed to climate and land use change
   authors: Schifferle K, Briscoe NJ, Fandos G, Heinicke S, Reyer CPO, Sauer IJ, Urban MC, Zurell D
@@ -53,6 +60,7 @@
   pages: '141'
   doi: 10.1007/s10531-026-03335-7
   type: article
+  selected: true
 - title: Simple mechanistic traits outperform complex syndromes in predicting avian dispersal distances
   authors: Fandos G, Robinson RA, Zurell D
   year: 2026
@@ -61,6 +69,7 @@
   volume: '9'
   pages: '376'
   doi: 10.1038/s42003-026-09676-x
+  themes: movement
   type: article
   selected: true
 - title: Could bi-axial orientation explain range expansion in a migratory songbird?
@@ -71,6 +80,7 @@
   volume: '2025'
   pages: e03196
   doi: 10.1111/jav.03196
+  themes: movement
   type: article
 - title: Consistent covariation of dispersal, life history and thermal niche across terrestrial arthropods
   authors: Logghe G, Batsleer F, Fandos G, Maes D, Bonte D
@@ -87,6 +97,7 @@
   volume: '34'
   pages: e2966
   doi: 10.1002/eap.2966
+  themes: monitoring
   type: article
 - title: Nearby night lighting, rather than sky glow, is associated with habitat selection by a top predator in human-dominated landscapes
   authors: Barrientos R, Vickers W, Longcore T, Abelson ES, Dellinger J, Waetjen DP, Fandos G, Shilling FM
@@ -105,6 +116,7 @@
   volume: '29'
   pages: 75–88
   doi: 10.1111/ddi.13645
+  themes: conservation
   type: article
   selected: true
 - title: Standardised empirical dispersal kernels emphasise the pervasiveness of long-distance dispersal in European birds
@@ -115,6 +127,7 @@
   volume: '92'
   pages: 158–170
   doi: 10.1111/1365-2656.13838
+  themes: movement
   type: article
   selected: true
 - title: Understanding spatial patterns of poaching pressure using ranger logbook data to optimize future patrolling strategies
@@ -134,7 +147,9 @@
   volume: '2022'
   pages: ecog.05787
   doi: 10.1111/ecog.05787
+  themes: conservation
   type: article
+  selected: true
 - title: Can dynamic occupancy models improve predictions of species' range dynamics? A test using Swiss birds
   authors: Briscoe NJ, Zurell D, Elith J, …, Fandos G, … Guillera-Arroita G
   year: 2021
@@ -143,15 +158,28 @@
   volume: '27'
   pages: 4269–4282
   doi: 10.1111/gcb.15723
+  themes: monitoring
   type: article
 - title: Dynamic multistate occupancy modeling to evaluate population dynamics under a scenario of preferential sampling
-  authors: Fandos G, Kéry M, Cano-Alonso LS, Carbonell I, Luis Tellería J
+  authors: Fandos G, Kéry M, Cano-Alonso LS, Carbonell I, Tellería JL
   year: 2021
   date: '2021-04-01'
   journal: Ecosphere
   volume: '12'
   pages: e03469
   doi: 10.1002/ecs2.3469
+  themes: monitoring
+  type: article
+  selected: true
+- title: Effects of intrinsic environmental predictability on intra-individual and intra-population variability of plant reproductive traits and eco-evolutionary consequences
+  authors: March-Salas M, Fandos G, Fitze PS
+  year: 2021
+  date: '2021-03-24'
+  journal: Annals of Botany
+  volume: '127'
+  pages: 413–423
+  doi: 10.1093/aob/mcaa096
+  themes: intraspecific
   type: article
 - title: Habitat destruction and overexploitation drive widespread declines in all facets of mammalian diversity in the Gran Chaco
   authors: Romero-Muñoz A, Fandos G, Benítez-López A, Kuemmerle T
@@ -161,8 +189,8 @@
   volume: '27'
   pages: 755–767
   doi: 10.1111/gcb.15418
+  themes: conservation
   type: article
-  selected: true
 - title: 'Mind the gap: Effects of canopy clearings on temperate forest bat assemblages'
   authors: Tena E, de Paz Ó, de la Peña R, Fandos G, Redondo M, Tellería JL
   year: 2020
@@ -189,8 +217,8 @@
   volume: '43'
   pages: 1261–1277
   doi: 10.1111/ecog.04960
+  themes: monitoring
   type: article
-  selected: true
 - title: Seasonal niche tracking of climate emerges at the population level in a migratory bird
   authors: Fandos G, Rotics S, Sapir N, Fiedler W, Kaatz M, Wikelski M, Nathan R, Zurell D
   year: 2020
@@ -199,8 +227,8 @@
   volume: '287'
   pages: '20201799'
   doi: 10.1098/rspb.2020.1799
+  themes: intraspecific
   type: article
-  selected: true
 - title: 'Winter Bird Richness Distribution in the South-Western Palearctic: Current Patterns and Potential Changes'
   authors: Tellería JL, Fandos G, Fernández-López J
   year: 2020
@@ -227,6 +255,7 @@
   volume: '162'
   pages: 307–317
   doi: 10.1111/ibi.12721
+  themes: intraspecific
   type: article
 - title: BioExtreme hackathon en el Museum für Naturkunde de Berlín, Alemania
   authors: Varela S, Sbrocco E, Tarroso P, …, Fandos G, … Tietje M
@@ -237,6 +266,7 @@
   pages: '129'
   doi: 10.7818/ecos.1707
   type: article
+  lang: es
 - title: 'Constraints on raptor distribution at the southwestern boundary of the Palaearctic: implications for conservation'
   authors: Tellería JL, Fandos G, Tena E, Carbonell R, Onrubia A, Qninba A, Ramírez Á
   year: 2019
@@ -254,6 +284,7 @@
   volume: '27'
   pages: 5137–5153
   doi: 10.1111/mec.14946
+  themes: intraspecific
   type: article
 - title: Linking seasonal home range size with habitat selection and movement in a mountain ungulate
   authors: Viana DS, Granados JE, Fandos P, …, Fandos G, … Soriguer RC
@@ -263,6 +294,7 @@
   volume: '6'
   pages: '1'
   doi: 10.1186/s40462-017-0119-8
+  themes: movement
   type: article
 - title: 'Range compression of migratory passerines in wintering grounds of the Western Mediterranean: conservation prospects'
   authors: Fandos G, Tellería JL
@@ -272,18 +304,20 @@
   volume: '28'
   pages: 462–474
   doi: 10.1017/s0959270917000120
+  themes: conservation
   type: article
 - title: Habitat segregation by breeding origin in the declining populations of European Robins wintering in southern Iberia
-  authors: De La Hera I, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
+  authors: de la Hera I, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
   year: 2018
   date: '2018-04-01'
   journal: Ibis
   volume: '160'
   pages: 355–364
   doi: 10.1111/ibi.12549
+  themes: intraspecific
   type: article
 - title: Stable Isotope Analysis Reveals Biases in the Performance of a Morphological Method to Distinguish the Migratory Behaviour of European Robins Erithacus Rubecula
-  authors: Hera IDL, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
+  authors: de la Hera I, Fandos G, Fernández-López J, Onrubia A, Pérez-Rodríguez A, Pérez-Tris J, Tellería JL
   year: 2017
   date: '2017-07-01'
   journal: Ardeola
@@ -299,9 +333,10 @@
   volume: '11'
   pages: e0146958
   doi: 10.1371/journal.pone.0146958
+  themes: conservation
   type: article
 - title: 'Winter Distribution of Passerine Richness in the Maghreb (North Africa): A Conservation Assessment'
-  authors: Tellería JL, Fandos G, López JF, Onrubia A, Refoyo P
+  authors: Tellería JL, Fandos G, Fernández-López J, Onrubia A, Refoyo P
   year: 2014
   date: '2014-12-01'
   journal: Ardeola
@@ -322,14 +357,15 @@
   authors: Fernández-López J, Fandos G, Cano-Alonso LS, García FJ, Tellería JL
   year: 2014
   date: '2014-01-01'
-  journal: Hystrix-Italian Journal of Mammalogy
+  journal: Hystrix, the Italian Journal of Mammalogy
+  volume: '25'
   doi: 10.4404/hystrix-25.1-9437
   type: article
 - title: 'Incursion of domestic carnivores around urban areas: a test in central Spain'
   authors: Fandos G, Fernández-López J, Tellería JL
   year: 2012
   date: '2012-01-01'
-  journal: mammalia
+  journal: Mammalia
   volume: '76'
   doi: 10.1515/mammalia-2011-0050
   type: article

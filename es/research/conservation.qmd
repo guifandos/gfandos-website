@@ -1,0 +1,56 @@
+---
+title: "Conservación de la biodiversidad y cambio global"
+subtitle: "¿Qué especies tendrán problemas, y dónde?"
+description: "Modelos de distribución de especies y de ocupación para juzgar a qué especies dañarán el cambio climático y los cambios de usos del suelo, dónde y por qué, desde las aves migratorias hasta el oso pardo en la península ibérica."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/conservation.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/conservation.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/conservation.html">
+listing:
+  - id: theme-papers
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs.md
+    template-params:
+      es: true
+    sort: "date desc"
+    include:
+      themes: "*conservation*"
+---
+
+No basta con medir cómo se desplazan o se reducen las áreas de distribución: la pregunta útil es qué especies tendrán problemas y cuáles no, y por qué, cuándo y dónde. En esta línea combino ecología funcional, ecología evolutiva y biogeografía para entender cómo actúan a la vez sobre la biodiversidad el clima, los cambios de usos del suelo y otras presiones humanas, y para predecir dónde es probable que aparezcan las especies.
+
+Por eso los modelos de distribución de especies (SDM, por sus siglas en inglés) son el centro de este trabajo, como herramienta de investigación y como apoyo a la toma de decisiones en conservación. Los construyo combinando distribuciones de especies, datos ambientales y sistemas de información geográfica (SIG), con distintos enfoques de modelización y a varias escalas espaciales. Buena parte de mi investigación busca los factores climáticos y humanos que explican la variación observada en la distribución y la abundancia de las especies. Por ejemplo, he usado recuperaciones de anillas y modelos estadísticos para entender mejor qué determina en cada estación la distribución de las aves migratorias ([Fandos y Tellería 2018](https://doi.org/10.1017/s0959270917000120); [Fandos y Tellería 2020](https://doi.org/10.1111/ibi.12721)), y el efecto del cambio climático en la distribución de varias especies de aves ([Tellería et al. 2016](https://doi.org/10.1371/journal.pone.0146958); [Tellería et al. 2020, *Ardeola*](https://doi.org/10.13157/arla.68.1.2021.ra2)). Añadir datos genéticos a estos modelos me permitió además estudiar los procesos evolutivos y ecológicos que moldean el nicho ecológico de las aves entre especies ([Friis et al. 2018](https://doi.org/10.1111/mec.14946)). Con otros colegas he trabajado para que las herramientas de modelización existentes se usen bien, proponiendo un protocolo estándar para describir los SDM ([Zurell et al. 2020](https://doi.org/10.1111/ecog.04960)).
+
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../../images/derived/bear-range-780.webp" width="780" height="1421">
+  <img src="../../images/derived/bear-range-1400.webp" alt="Dos mapas de la península ibérica con la expansión simulada del oso pardo desde los núcleos cantábrico y pirenaico a lo largo de diez años, con permeabilidad del paisaje baja y alta" width="1400" height="700" loading="lazy">
+</picture>
+```
+
+Expansión simulada del área de distribución del oso pardo (*Ursus arctos*) en la península ibérica a lo largo de diez años, con permeabilidad del paisaje baja y alta. Redibujado de [Pratzer et al. (2023)](https://doi.org/10.1111/ddi.13645), *Diversity and Distributions* 29:75–88, CC BY. Rótulos de la figura en inglés.
+
+```{=html}
+<details>
+<summary>De dónde sale</summary>
+```
+Los dos mapas solo se diferencian en cuánto terreno humanizado considera transitable el modelo de dispersión, y ese supuesto basta por sí solo para decidir si las poblaciones cantábrica y pirenaica se encuentran. Que las manchas se toquen en la simulación no equivale a conectividad demográfica. Las flechas, que van de cada núcleo a las celdas colonizadas entre los años 8 y 10, son lo único que se ha calculado aquí; silueta del oso de Kai Caspar, [PhyloPic](https://www.phylopic.org/), CC0.
+
+```{=html}
+</details>
+```
+:::
+
+Parte del trabajo trata de la presión humana más cercana. Estudié las incursiones de carnívoros domésticos desde las zonas urbanas en los hábitats que las rodean ([Fandos et al. 2012](https://doi.org/10.1515/mammalia-2011-0050)) y participé en un estudio sobre el papel de los parques urbanos para las comunidades de murciélagos ([Tena et al. 2020](https://doi.org/10.1007/s11252-019-00913-2)). En la tórtola europea analizamos cómo las diferencias de presión cinegética y de intensificación agrícola a uno y otro lado de la frontera pueden ayudar a explicar su declive en España ([Tellería et al. 2020, *European Journal of Wildlife Research*](https://doi.org/10.1007/s10344-020-01414-w)).
+
+Más recientemente uso modelos dinámicos de ocupación que tienen en cuenta la detectabilidad. Permiten evaluar mejor la dinámica de las poblaciones y poner a prueba hipótesis mecanicistas más allá de los patrones de distribución ([Briscoe et al. 2021](https://doi.org/10.1111/gcb.15723); [Fandos et al. 2021](https://doi.org/10.1002/ecs2.3469)).
+
+## Artículos destacados
+
+::: {#theme-papers}
+:::
+
+Los demás están en la página de [Publicaciones](../../publications.qmd){hreflang="en"}.

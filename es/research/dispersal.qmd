@@ -1,0 +1,68 @@
+---
+title: "Movimiento animal en paisajes dinámicos"
+subtitle: "¿Hasta dónde se mueven los animales y qué consecuencias tiene?"
+description: "Hasta dónde se mueven los animales y qué consecuencias tiene: kernels de dispersión de 234 especies de aves europeas a partir de recuperaciones de anillas, y las rutas migratorias de aves marcadas entre Europa y África."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/dispersal.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/dispersal.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/dispersal.html">
+listing:
+  - id: theme-papers
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs.md
+    template-params:
+      es: true
+    sort: "date desc"
+    include:
+      themes: "*movement*"
+---
+
+Hasta dónde puede llegar un animal decide a cuáles de los lugares donde podría vivir llega de verdad. El marcaje individual, las cámaras trampa, los emisores GPS, los isótopos estables y la secuenciación molecular muestran cada uno una parte de cómo se mueven los animales, y combinarlos es buena parte del trabajo de esta línea. Abajo están los kernels de dispersión que estimamos para las aves europeas a partir de recuperaciones de anillas; después nos preguntamos qué rasgos predicen hasta dónde se dispersa una especie, y los rasgos mecanicistas sencillos funcionaron mejor que los síndromes complejos ([Fandos et al. 2026](https://doi.org/10.1038/s42003-026-09676-x)).
+
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../../images/derived/dispersal-kernels-780.webp" width="780" height="650">
+  <img src="../../images/derived/dispersal-kernels-1400.webp" alt="Doscientas treinta y cuatro curvas, una por especie de ave, con la proporción de individuos que se dispersan más allá de cada distancia en un eje logarítmico. La mayoría de las curvas caen entre unos cientos de metros y diez kilómetros, y un largo abanico de ellas sigue más allá de cien kilómetros." width="1400" height="611" loading="lazy">
+</picture>
+```
+
+Kernels de dispersión de 234 especies de aves europeas, una línea por especie, estimados a partir de recuperaciones de anillas. De [Fandos et al. (2023), *Journal of Animal Ecology* 92:158–170](https://doi.org/10.1111/1365-2656.13838); [datos y código](https://doi.org/10.5281/zenodo.7191344). Rótulos de la figura en inglés.
+
+```{=html}
+<details>
+<summary>Qué dicen las líneas</summary>
+```
+Cada línea es la proporción de individuos que se dispersan más allá de una distancia dada. La mitad de las especies tiene una mediana inferior a 2,2 km y, aun así, en la mitad de ellas uno de cada veinte individuos se dispersa más allá de 26 km. En 78 especies esa cifra supera los 100 km.
+
+```{=html}
+</details>
+```
+:::
+
+::: {.plot}
+![](../../images/derived/flyway-map-1020.webp){fig-alt="Un mapa oscuro de Europa, África y Oriente Próximo cruzado por finas trayectorias de colores. Las del charrán, en azul celeste, se abren en abanico desde el Báltico por todo el ancho del Mediterráneo y bajan hasta África occidental; las del aguilucho, en verde, se reparten desde Europa occidental hasta el Sahel; las de la cigüeña, en naranja, se estrechan en el estrecho de Gibraltar y en el Levante, y las del alimoche, en amarillo, bajan por el mar Rojo y el valle del Rift." .flyway-map width="1020" height="1000" loading="lazy"}
+
+Trayectorias de cuatro especies entre Europa y África, coloreadas según su modo de vuelo: tonos cálidos para las dos que planean y fríos para las dos que baten las alas. Cuatro paquetes del Movebank Data Repository, todos CC0. Leyenda de la figura en inglés: *White stork* es la cigüeña blanca, *Egyptian vulture* el alimoche, *Montagu's harrier* el aguilucho cenizo y *Caspian tern* el charrán caspio.
+
+```{=html}
+<details>
+<summary>De dónde sale</summary>
+```
+La cigüeña blanca y el alimoche planean en térmicas, que no se forman sobre el agua abierta, así que se concentran en los pasos marítimos estrechos de Gibraltar, el Levante y el mar Rojo. El aguilucho cenizo y el charrán caspio baten las alas y cruzan el Mediterráneo y el Sáhara en un frente amplio. Los charranes se siguieron todo el año y las otras tres especies no. El aguilucho se siguió con Argos, que da pocas posiciones, así que los tramos de menos de cuatro posiciones entre huecos se dejan fuera en lugar de dibujarse como rectas.
+
+Aguilucho cenizo de [Trierweiler et al. (2013)](https://doi.org/10.5441/001/1.tb272jc1), cigüeña blanca de [Berthold et al. (2022)](https://doi.org/10.5441/001/1.k29d81dh), alimoche de [Buechley y Şekercioğlu (2019)](https://doi.org/10.5441/001/1.385gk270), charrán caspio de [Åkesson, Lötberg y Rueda-Uribe (2022)](https://doi.org/10.5441/001/1.hg1v55ct).
+
+```{=html}
+</details>
+```
+:::
+
+## Artículos destacados
+
+::: {#theme-papers}
+:::
+
+Los demás están en la página de [Publicaciones](../../publications.qmd){hreflang="en"}.

@@ -9,9 +9,10 @@
 $ground:     #eceff1;   // pale blue-grey page ground
 $paper:      #f7f8f8;   // tiles, dropdown
 $ink:        #16252d;   // slate, never pure black
-$ink-soft:   #4a616c;   // body on ground (7.1:1)
+$ink-soft:   #4a616c;   // body on ground (5.7:1)
 $ink-faint:  #546d79;   // small print (4.7:1 on ground)
-$rule:       #ccd6da;   // hairlines
+$rule:       #ccd6da;   // hairlines between text rows (decorative, exempt from 1.4.11)
+$edge:       #748b96;   // edges of components you can click (3.1:1 on ground)
 $accent:     #0f5f58;   // deep teal
 $accent-soft:#d5e5e2;
 
@@ -24,7 +25,7 @@ $headings-font-family:   $font-family-sans-serif;
 $headings-font-weight:   600;
 $headings-line-height:   1.15;
 $headings-color:         $ink;
-$font-size-root:         17px;
+$font-size-root:         106.25%;   // 17px when the browser default is 16px, and scales when the reader has changed it
 $line-height-base:       1.62;
 
 // Bootstrap
@@ -69,10 +70,19 @@ $grid-margin-width:  250px;
   --ink-soft: #{$ink-soft};
   --ink-faint: #{$ink-faint};
   --rule: #{$rule};
+  --edge: #{$edge};
   --accent: #{$accent};
   --accent-soft: #{$accent-soft};
   --mono: #{$font-family-monospace};
   --grotesk: #{$font-family-sans-serif};
+  // One type scale. Six steps, nothing between them.
+  --t-data: .78rem;    // mono data, captions, fine print
+  --t-small: .88rem;   // secondary prose, navigation, buttons
+  --t-body: 1rem;
+  --t-lede: 1.12rem;   // section openers
+  --t-h3: 1.25rem;
+  --t-h2: 1.85rem;
+  --measure: 62ch;     // one line length for running prose
   --wrap: 1140px;
   --gutter: clamp(18px, 4vw, 44px);
 }
@@ -80,15 +90,19 @@ $grid-margin-width:  250px;
 // Base
 html { -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-section[id], [id].band, [id].tile { scroll-margin-top: 4.5rem; }   // anchors land below the fixed navbar
+section[id], [id].band, [id].project { scroll-margin-top: 4.5rem; }   // anchors land below the fixed navbar
 body { background: var(--ground); color: var(--ink); }
 
-h1 { font-weight: 700; }
-h2 { font-size: 1.5rem; margin-top: 0; border-bottom: 0; padding-bottom: 0; }
-h3 { font-size: 1.2rem; }
-p, li { max-width: 68ch; }
-a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
+h1 { font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: var(--t-h2); letter-spacing: -0.01em; margin-top: 0; border-bottom: 0; padding-bottom: 0; }
+h3 { font-size: var(--t-h3); }
+p, li { max-width: var(--measure); }
+// Links stay underlined, but the line is quieter than the text until hovered.
+a {
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+a:hover { text-decoration-thickness: 2px; text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 img { max-width: 100%; }
 strong, b { font-weight: 600; }
@@ -98,13 +112,20 @@ strong, b { font-weight: 600; }
 %title-link {
   color: var(--ink);
   text-decoration: none;
-  &:hover, &:focus-visible { color: var(--accent); text-decoration: underline; }
+  &:hover, &:focus-visible { color: var(--accent); text-decoration-line: underline; }
+}
+// Question headings that open a research theme: accent colour and underlined,
+// so they read as links wherever the four themes appear (home, research, join).
+%theme-link {
+  color: var(--accent); text-decoration-line: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+  &:hover, &:focus-visible { text-decoration-thickness: 2px; }
 }
 
 // Data in mono: years, dates, DOIs, project code lines. Nothing else.
 .year, .when, .doi, .code {
   font-family: var(--mono);
-  font-size: .78rem;
+  font-size: var(--t-data);
   font-variant-numeric: tabular-nums;
   color: var(--ink-soft);
 }
@@ -116,7 +137,11 @@ strong, b { font-weight: 600; }
 // ---------------------------------------------------------------------------
 #quarto-content.page-columns { padding-inline: 0; }
 main.content { padding-block: clamp(28px, 4vw, 48px) clamp(48px, 7vw, 86px); }
-.page-layout-full main.content {   // projects, people: one centred measure like .wrap
+// Every subpage uses the .wrap column, so its title starts on the same left
+// edge as the home page and the navbar. Prose keeps its measure (p, li);
+// figures may run wider. Only the home page (page-layout: custom) has no
+// main.content and is not touched.
+#quarto-content main.content {
   grid-column: 1 / -1;
   width: 100%;
   max-width: var(--wrap);
@@ -124,14 +149,43 @@ main.content { padding-block: clamp(28px, 4vw, 48px) clamp(48px, 7vw, 86px); }
   padding-inline: var(--gutter);
   box-sizing: border-box;
 }
-.quarto-title .title { font-size: clamp(1.75rem, 5vw, 2.2rem); margin-bottom: .3rem; }
-.quarto-title .subtitle.lead { font-size: 1rem; color: var(--ink-soft); margin: .5rem 0 0; }   // project subpages only
+.quarto-title .title { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.01em; margin-bottom: .3rem; }
+.quarto-title .subtitle.lead { font-size: var(--t-body); color: var(--ink-soft); margin: .5rem 0 0; }   // project subpages only
 #title-block-header { margin-bottom: clamp(24px, 3vw, 40px); }
 .quarto-title-meta, #title-block-header .description { display: none; }   // not used on this site
 
 main.content section.level2 > h2 { margin-top: 2.6rem; }
-main.content section.level2:first-of-type > h2 { margin-top: 0; }
-main.content section.level2 > h2 a { @extend %title-link; }   // research overview: theme titles link to their pages
+main.content > section.level2:first-of-type > h2 { margin-top: 0; }   // subpages only: on the home page each band holds its own section
+main.content section.level2 > h2 { clear: both; }   // a floated photograph never pushes the next heading sideways
+main.content section.level2 > h2 a { @extend %title-link; }
+
+// Research overview (research/index.qmd): an editorial list rather than a grid
+// of cards. Each theme is a small crop of a figure from its own page beside
+// the text, the themes divided by hairlines; no boxes, shadows or buttons. On
+// a phone the crop sits above the text. The question is the link, and looks
+// like one; the theme's name under it matches the title of the page it opens.
+// (main.content in front so these win over the generic h2 rules above.)
+main.content .overview {
+  margin: 1.8rem 0 2rem; border-top: 1px solid var(--rule);
+  .ov-item {
+    display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 26px;
+    align-items: start; padding-block: 24px; border-bottom: 1px solid var(--rule);
+  }
+  .ov-img {
+    p { margin: 0; }
+    a { display: block; }
+    img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--rule); }
+  }
+  .ov-text p { margin: 0; }
+  section.level2 > h2 { margin: 0 0 3px; font-size: var(--t-h3); line-height: 1.3; }
+  section.level2 > h2 a { @extend %theme-link; }
+  .ov-name { display: block; margin-bottom: 10px; font-family: var(--grotesk); font-size: var(--t-small); color: var(--ink-soft); }
+  .code a, a .code { color: inherit; }
+  @media (max-width: 640px) {
+    .ov-item { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .ov-img img { aspect-ratio: 2 / 1; }   // a strip, so four themes do not fill four screens
+  }
+}
 .page-layout-article main.content section.level3 > h3 { margin-top: 1.8rem; }
 
 // ---------------------------------------------------------------------------
@@ -142,11 +196,44 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--rule);
   > .container-fluid { max-width: var(--wrap); padding-inline: var(--gutter); margin-inline: auto; }
-  .navbar-brand { font-family: var(--grotesk); font-weight: 700; color: var(--ink); font-size: 1rem; }
-  .navbar-brand-container { margin-inline: 0 auto !important; }
-  .nav-link { font-family: var(--grotesk); font-size: .92rem; }
+  .navbar-brand {
+    font-family: var(--grotesk); font-weight: 700; color: var(--ink); font-size: 1rem;
+    // Bootstrap gives the brand overflow:hidden and text-overflow:ellipsis, and the box
+    // it computes lands a fraction under the width of the name, so it reads
+    // "Guillermo Fand..." even with free space left in the bar. Never shrink below the text.
+    min-width: max-content;
+  }
+  // The container must not shrink below the brand, or the first menu item
+  // slides under the name when the EN · ES switch takes its share of the bar.
+  .navbar-brand-container { flex-shrink: 0; margin-inline: 0 auto !important; padding-right: 1.5rem; }
+  .nav-link { font-family: var(--grotesk); font-size: var(--t-small); }
   .nav-link:hover, .nav-link.active { color: var(--accent) !important; }
-  .dropdown-menu { font-family: var(--grotesk); font-size: .92rem; }
+  .dropdown-menu { font-family: var(--grotesk); font-size: var(--t-small); }
+}
+
+// EN · ES switch, drawn by _includes/lang-switch.html only on the pages that
+// exist in both languages. It sits outside the collapsing menu, so it stays in
+// view on a phone.
+.lang-switch {
+  font-family: var(--grotesk); font-size: var(--t-small); color: var(--ink-faint);
+  white-space: nowrap; margin-inline: .6rem 0; order: 1000;   // after the search button
+  // A 44 px tall target, pulled back by margins so the bar does not grow.
+  a, [aria-current] { display: inline-block; padding: 12px 6px; margin: -12px -4px; }
+  a { color: var(--ink-soft); text-decoration: none; }
+  a:hover { color: var(--accent); text-decoration-line: underline; }
+  [aria-current] { color: var(--ink); font-weight: 600; }
+}
+
+// On the Spanish pages (es/), a link to a page that exists only in English, or
+// to a document in German, says so after the link text. inline-block keeps the
+// note out of the link's underline.
+html[lang="es"] #quarto-content {   // not main: the home page (page-layout: custom) has none
+  a[hreflang="en"]::after, a[hreflang="de"]::after {
+    display: inline-block; margin-left: .3em;
+    font-size: .85em; font-weight: 400; color: var(--ink-soft);
+  }
+  a[hreflang="en"]::after { content: "(en inglés)"; }
+  a[hreflang="de"]::after { content: "(en alemán)"; }
 }
 
 // ---------------------------------------------------------------------------
@@ -167,18 +254,25 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
     font-family: var(--grotesk); font-weight: 500; font-size: clamp(1rem, 1.6vw, 1.2rem);
     color: var(--ink-soft); margin: 12px 0 0;
     p { margin: 0; }
+    .nw { white-space: nowrap; }   // the university's name moves to the next line whole
   }
-  .lede { margin: 22px 0 0; p { margin: 0 0 .7rem; max-width: 62ch; } }
+  .lede { margin: 22px 0 0; p { margin: 0 0 .7rem; } }
   .idlinks {
     margin: 22px 0 0;
     p { margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  }
+  // One line for prospective students, under a hairline so it does not read
+  // as another identity link.
+  .joinline {
+    margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--rule);
+    p { margin: 0; color: var(--ink); }
   }
 }
 .portrait {
   margin-top: .35rem;                             // optical alignment with the h1 cap height
   p { margin: 0; }
   img {
-    width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 28%;
+    width: 100%; height: auto; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 28%;
     border: 1px solid var(--rule); display: block;
   }
 }
@@ -191,8 +285,8 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
 }
 
 .band {
-  > .wrap { padding-block: clamp(20px, 3vw, 28px); }
-  h2 { margin-bottom: 1.2rem; }
+  > .wrap { padding-block: clamp(28px, 4.5vw, 52px); }
+  h2 { margin-bottom: .9rem; }   // the heading belongs to what follows, not to what came before
 }
 .place + .band > .wrap { padding-top: clamp(40px, 5vw, 56px); }
 .more {
@@ -201,51 +295,28 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
 }
 
 // Research themes: title, one paragraph, and a photo only where one exists.
-.intro p { font-size: 1.12rem; max-width: 60ch; margin: 0 0 clamp(24px, 3vw, 36px); }
+.intro p { font-size: var(--t-lede); margin: 0 0 clamp(24px, 3vw, 36px); }
 .theme {
   padding-block: 18px;
-  h3 { margin: 0 0 8px; font-size: 1.25rem; font-weight: 600; }
-  h3 a { @extend %title-link; }
-  p { margin: 0; }
+  h3 { margin: 0 0 8px; font-size: var(--t-h3); font-weight: 600; }
+  h3 a { @extend %theme-link; }
+  // One sentence under a question of about the same length needs to be told
+  // apart from it by something other than length, or the four themes read as
+  // eight lines of the same thing: hence the lighter ink and the hairline.
+  p { margin: 0; color: var(--ink-soft); }
+  & + .theme { border-top: 1px solid var(--rule); }
   &.with-photo { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px 48px; align-items: start; }
 }
 .photo {
   margin: 0;
   figure { margin: 0; }
   p { margin: 0; }
-  img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border: 1px solid var(--rule); }
-  figcaption { font-size: .8rem; line-height: 1.45; color: var(--ink-soft); margin-top: 7px; text-align: left; }
+  img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; border: 1px solid var(--rule); }
+  figcaption { font-size: var(--t-data); line-height: 1.45; color: var(--ink-soft); margin-top: 7px; text-align: left; }
 }
 .photo-right { float: right; width: 300px; margin: .3rem 0 1rem 2rem; }
 
-// Project tiles. The whole tile is clickable: the h3 link's ::after covers it.
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px; }
-.tile {
-  position: relative; display: flex; flex-direction: column;
-  background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; overflow: hidden;
-  &:has(h3 > a:not(.anchorjs-link)):hover { border-color: var(--ink-faint); }
-  &:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
-  .anchorjs-link { display: none; }
-  .img {
-    position: relative; aspect-ratio: 3 / 2; background: var(--ground);
-    p { margin: 0; }
-    img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    &.blank { border-bottom: 1px solid var(--rule); }   // empty until a photograph exists
-  }
-  .body, .body > section { display: flex; flex-direction: column; gap: 10px; flex: 1; }   // Quarto wraps the h3 and what follows in a <section>
-  .body { padding: 20px 22px 22px; }
-  .body p { margin: 0; max-width: none; font-size: .92rem; line-height: 1.55; }
-  .body h3 + p { flex: 1; }
-  .code { font-size: .72rem; color: var(--accent); }
-  h3 { font-size: 1.15rem; margin: 0; line-height: 1.25; }
-  h3 > a:not(.anchorjs-link) {
-    color: var(--ink); text-decoration: none;
-    &:hover { text-decoration: underline; }
-    &::after { content: ""; position: absolute; inset: 0; }
-    &:focus-visible { outline: 0; }   // the tile carries the focus ring
-  }
-}
-.facts { display: block; font-size: .88rem; color: var(--ink); }
+.facts { display: block; font-size: var(--t-small); color: var(--ink-soft); }
 
 // Publications and news rows (listings from data/*.yml, and the code page):
 // year or date on the left, the rest to its right.
@@ -257,32 +328,68 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
   .year, .when { padding-top: .2rem; }
 }
 .item { grid-template-columns: 88px minmax(0, 1fr); }
-.ref p, .item .text p { margin: 0 0 3px; max-width: 70ch; }
-.ref .title { @extend %title-link; font-size: 1.02rem; line-height: 1.4; }
-.ref p:nth-child(n+2) { font-size: .88rem; color: var(--ink-soft); max-width: 80ch; }
+.ref p, .item .text p { margin: 0 0 3px; }
+.ref .title { @extend %title-link; font-size: var(--t-body); line-height: 1.4; }
+.ref p:nth-child(n+2) { font-size: var(--t-small); color: var(--ink-soft); max-width: 74ch; }   // author strings are scanned, not read
 .ref strong { color: var(--ink); font-weight: 600; }
-.doi { font-size: .74rem; }
 .ref .doi { color: var(--accent); }
+.ref .authorship { margin-left: .5em; font-family: var(--grotesk); font-size: var(--t-data); color: var(--ink-faint); white-space: nowrap; }
+.criterion { font-size: var(--t-small); color: var(--ink-soft); margin: -.4rem 0 1rem; }
+.tutor-note { display: block; font-size: var(--t-small); color: var(--ink-soft); margin-top: 1.2rem; }
 
-.service p { max-width: 80ch; margin: 0 0 .9rem; }
+.service p { margin: 0 0 .9rem; }
+
+// The year spine. Every dated list on the site reads with the same geometry as
+// the publication rows: the year in mono in its own column, the entry beside
+// it. Wrap a Markdown list in ::: {.spine} and start each item with
+// [2024]{.year} to use it.
+.spine {
+  margin: 0 0 1.4rem;
+  ul { list-style: none; padding-left: 0; margin: 0; }
+  li {
+    // A hanging indent, not a grid. These entries carry a bold name, a link or
+    // a Spanish-language span, and in a grid container every one of those
+    // becomes a grid item of its own: the text between them would drop back
+    // into the year column. Taking the year out of flow holds the two columns
+    // whatever the entry contains.
+    position: relative;
+    max-width: none;   // the global measure on li would otherwise clamp the whole row
+    padding: 12px 0 12px 96px;
+    border-top: 1px solid var(--rule);
+  }
+  li:last-child { border-bottom: 1px solid var(--rule); }
+  .year { position: absolute; left: 0; top: 12px; padding-top: .2rem; }
+  li:not(:has(.year)) { padding-left: 0; }   // an undated list has no year column to keep
+  // The second line of an entry: a thesis title under the name, the way the
+  // authors sit under a publication title.
+  .sub { display: block; }
+}
+
+// Filter result count, announced politely when a filter is pressed (js/filter.js).
+.filter-status {
+  flex-basis: 100%; margin: 6px 0 0;
+  font-family: var(--grotesk); font-size: var(--t-small); color: var(--ink-soft);
+}
 
 // Photo credit: one plain small line at the end of the home page.
 .credit {
   padding-block: 32px 28px;
-  p { margin: 0; max-width: none; font-size: .8rem; color: var(--ink-faint); }
+  p { margin: 0; max-width: none; font-size: var(--t-data); color: var(--ink-faint); }
   a { color: var(--ink-faint); white-space: nowrap; }
 }
 
 // ---------------------------------------------------------------------------
-// Projects page rows, people, teaching and outreach
+// Project rows (home and projects page), people, teaching and outreach
 // ---------------------------------------------------------------------------
 .project {
   padding-block: 24px; border-top: 1px solid var(--rule);
   .code { margin: 0 0 6px; }
-  h3 { margin: 0 0 8px; font-size: 1.15rem; }
-  p { margin: 0 0 10px; font-size: .93rem; }
+  h3 { margin: 0 0 8px; font-size: var(--t-h3); }
+  // A linked title reads as a title, in ink, like the unlinked ones beside it;
+  // the accent and the underline come on hover.
+  h3 a { @extend %title-link; }
+  p { margin: 0 0 10px; font-size: var(--t-small); }
   p:last-child { margin: 0; }
-  .facts { color: var(--ink-soft); }
 }
 
 .people {
@@ -291,24 +398,47 @@ main.content section.level2 > h2 a { @extend %title-link; }   // research overvi
 }
 .person {
   h3 { margin: 14px 0 4px; }
-  .role { font-family: var(--grotesk); font-size: .9rem; color: var(--ink-soft); }
-  p { font-size: .93rem; margin: 0 0 .6rem; }
+  .role { font-family: var(--grotesk); font-size: var(--t-small); color: var(--ink-soft); }
+  p { font-size: var(--t-small); margin: 0 0 .6rem; }
 }
-.photo-slot {   // a 4:5 box with a hairline until a photograph exists
-  width: 128px; aspect-ratio: 4 / 5; border: 1px solid var(--rule); background: var(--paper);
+.photo-slot {   // a 4:5 frame around the photograph
+  width: 128px; aspect-ratio: 4 / 5; border: 1px solid var(--edge); background: var(--paper);
+  // Pandoc wraps the image in a paragraph of its own. Without a height on that
+  // paragraph the image has nothing to resolve its own against, so it keeps its
+  // natural shape and leaves the bottom of the frame empty.
+  p { margin: 0; height: 100%; }
   img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  p { margin: 0; }
+  &:not(:has(img)) { display: none; }   // no photograph yet: show nothing, not an empty box
+}
+.person:not(:has(.photo-slot img)) h3 { margin-top: 0; }   // without the frame the name starts the block
+// A person with a photograph takes a row of their own, the photograph beside
+// the text, so one portrait does not set the height of a row of names.
+.person:has(.photo-slot img) {
+  grid-column: 1 / -1; display: grid; grid-template-columns: 128px minmax(0, 1fr);
+  column-gap: 24px; align-items: start;
+  .photo-slot { grid-row: 1 / span 3; }
+  h3 { margin-top: 0; }
+  p { max-width: var(--measure, 68ch); }
+  // The career list is folded under a one-line summary (team pages).
+  .career-fold { grid-column: 2; margin: .6rem 0 0; }
+  .career { margin: .4rem 0 0; }
+  .career li { font-size: var(--t-small); padding-block: 7px; padding-left: 72px; }
+  .career .year { top: 7px; }
+  @media (max-width: 640px) {   // on a phone the photograph goes above the text
+    display: block;
+    h3 { margin-top: 14px; }
+  }
 }
 
 .banner {
   margin: 1.6rem 0 2rem;
   figure { margin: 0; }
-  img { width: 100%; max-height: 420px; object-fit: cover; border: 1px solid var(--rule); display: block; }
-  figcaption { font-size: .82rem; color: var(--ink-soft); margin-top: 8px; text-align: left; }
+  img { width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; border: 1px solid var(--rule); display: block; }   // the box is reserved before the photograph loads
+  figcaption { font-size: var(--t-data); color: var(--ink-soft); margin-top: 8px; text-align: left; }
 }
 .courses ul { padding-left: 1.1rem; }
 
-#TOC #toc-title { font-family: var(--grotesk); font-size: .85rem; color: var(--ink-faint); }
+#TOC #toc-title { font-family: var(--grotesk); font-size: var(--t-data); color: var(--ink-faint); }
 #TOC a { font-family: var(--grotesk); }
 
 // ---------------------------------------------------------------------------
@@ -319,12 +449,12 @@ footer.footer .nav-footer {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 30px 44px;
   max-width: var(--wrap); margin-inline: auto;
   padding-block: clamp(40px, 6vw, 66px); padding-inline: var(--gutter);
-  border-top: 0; color: var(--ink); font-size: .92rem; line-height: 1.65;
+  border-top: 0; color: var(--ink); font-size: var(--t-small); line-height: 1.65;
   > div { text-align: left; margin: 0; padding: 0; }
   p { margin: 0 0 6px; max-width: none; }
   strong { color: var(--ink); font-family: var(--grotesk); font-size: 1rem; display: block; margin-bottom: 6px; }
   a { color: var(--accent); }
-  .nav-footer-right { font-size: .84rem; color: var(--ink-soft); }
+  .nav-footer-right { font-size: var(--t-data); color: var(--ink-soft); }
 }
 
 // ---------------------------------------------------------------------------
@@ -335,11 +465,14 @@ footer.footer .nav-footer {
 }
 @media (max-width: 820px) {
   .hero .hero-grid { grid-template-columns: 1fr; align-items: start; }
-  .hero .portrait { order: -1; max-width: 220px; }
+  .hero .portrait { order: -1; max-width: 132px; }   // small, so the name and lede are on the first screen
   .theme.with-photo { grid-template-columns: 1fr; }
   .photo { max-width: 380px; }
   .photo-right { float: none; width: auto; margin: 0 0 1.2rem; }
   .pub, .item { grid-template-columns: 1fr; }
+  .project-logo { float: none; width: 104px; margin: 0 0 14px; }
+  .spine li { padding-left: 0; }                 // the year moves above the entry
+  .spine .year { position: static; display: block; padding-top: 0; margin-bottom: 2px; }
   footer.footer .nav-footer { grid-template-columns: 1fr; }
   footer.footer .nav-footer-center { order: 0; margin-top: 0; }   // keep address, links, fine print in order
 }
@@ -352,10 +485,11 @@ footer.footer .nav-footer {
 .filters { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 0 0 28px; }
 .filter-group {
   display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline;
-  .filter-name { font-family: $font-family-sans-serif; font-size: .9rem; font-weight: 600; color: var(--ink); }
+  .filter-name { font-family: $font-family-sans-serif; font-size: var(--t-small); font-weight: 600; color: var(--ink); }
   button {
-    background: none; border: 0; padding: 2px 0; cursor: pointer;
-    font-family: $font-family-sans-serif; font-size: .9rem; color: var(--ink-soft);
+    // 44 px tall to the touch, the extra height taken back by negative margins.
+    background: none; border: 0; padding: 12px 6px; margin: -10px -6px; cursor: pointer;
+    font-family: $font-family-sans-serif; font-size: var(--t-small); color: var(--ink-soft);
     &:hover { color: var(--ink); }
     &[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
     &:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -366,7 +500,115 @@ footer.footer .nav-footer {
 .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px; margin: 8px 0 32px; }
 .video {
   iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 1px solid var(--rule); background: var(--paper); }
-  p { margin: 10px 0 0; font-size: .92rem; }
+  p { margin: 10px 0 0; font-size: var(--t-small); }
+}
+
+// A data figure. Unlike .photo it is shown whole: cropping a plot to a 4:3
+// frame would cut its axes off.
+.plot {
+  margin: 8px 0 28px;
+  // Pandoc wraps the image in its own paragraph, and the global measure on p
+  // would clamp the figure to the width of a line of prose. The caption keeps
+  // the measure; the figure does not.
+  > p:first-child { max-width: none; }
+  img { width: 100%; height: auto; display: block; }
+  // The flyway map is portrait: at full column width it is taller than a laptop screen.
+  img.flyway-map { max-width: 700px; }
+  img.kernel-fit { max-width: 560px; }
+  // The dispersal kernels on the home page, between the four research
+  // questions and the link to all research; the whole figure links to its page.
+  &.home-figure { margin: 2.2rem 0 1.6rem; > a { display: block; } }   // the figure's link, not the caption's   // a single panel cut from a journal figure: small is its natural size
+  // An animated figure. A portrait one at full column width is taller than a
+  // laptop screen, so the globe and its bars could never be read together;
+  // scale it to the height available instead. The floor keeps it legible on a
+  // short window, where a little scrolling is the lesser evil. It stays flush
+  // left so that a figure narrower than the column still lines up with the
+  // prose above it and with its own caption below.
+  video {
+    display: block; margin: 0;
+    width: auto; max-width: 100%;
+    height: auto; max-height: max(620px, calc(100vh - 7rem));
+    border: 1px solid var(--rule); background: var(--paper);
+  }
+  figcaption, p { font-size: var(--t-data); line-height: 1.45; color: var(--ink-soft); margin-top: 7px; }
+}
+
+// A partner project's own logo, beside the text that names it. Small: it
+// identifies the project, it does not brand the page.
+.project-logo {
+  float: right; width: 128px; margin: 0 0 14px 28px;
+  img { width: 100%; height: auto; display: block; }
+}
+
+// A self-hosted clip: camera-trap footage, served from this site rather than
+// from a third party, so no embed and no cookies. preload="none" in the markup
+// keeps the file off the wire until the reader presses play.
+// Where a figure comes from, and what it does not say, belong with the figure
+// but not in front of every reader. The caption carries the finding in a line
+// or two; this holds the sources, the counts and the caveats, one click away.
+.plot details, .clip details, .folded details {
+  margin-top: 9px;
+  border-top: 1px solid var(--rule);
+  padding-top: 7px;
+
+  summary {
+    display: block; padding-block: 12px; margin-block: -12px;   // a 44 px target, same layout
+    font-family: var(--grotesk); font-size: var(--t-small);
+    color: var(--ink-faint); cursor: pointer; list-style: none;
+    &::-webkit-details-marker { display: none; }
+    &::before { content: "+\00a0"; }
+    &:hover { color: var(--ink-soft); }
+  }
+  &[open] > summary::before { content: "\2013\00a0"; }
+  &[open] > summary { margin-bottom: -8px; }   // 4px below the text, as before
+
+  p { font-size: var(--t-data); line-height: 1.5; color: var(--ink-soft); margin-top: 6px; }
+}
+
+// Two clips side by side where there is room, one above the other on a phone.
+.clips {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 8px 24px; margin: 8px 0 28px;
+  .clip { margin: 0; }
+}
+.clip {
+  margin: 8px 0 28px;
+  video { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: var(--paper); }
+  figcaption, p { font-size: var(--t-data); line-height: 1.45; color: var(--ink-soft); margin-top: 7px; }
+}
+
+// Funder acknowledgement. Some agencies require their mark and a fixed
+// sentence on any page that publicises a grant, and that sentence is theirs
+// rather than ours, so it is quoted and not paraphrased. The marks share a
+// height so that a tall seal and a wide institutional band sit on one line
+// without either dominating; they are reproduced whole and never recoloured.
+.funders {
+  margin: 12px 0 4px;
+
+  .marks {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px;
+    margin-bottom: 10px;
+    p { margin: 0; }
+    img { height: 68px; width: auto; display: block; }
+    // A heraldic seal carries far more detail than an institutional band and
+    // turns to mush at a band's height, so it is given its own.
+    .seal img { height: 104px; }
+  }
+
+  > p {
+    margin: 0; max-width: var(--measure);
+    font-size: var(--t-data); line-height: 1.5; color: var(--ink-soft);
+  }
+}
+
+// One line of standing information at the head of a page. It is neither a
+// finding nor navigation, so it is set apart by a rule and not by a box.
+.page-note {
+  margin: 0 0 1.8rem; padding-left: 15px;
+  border-left: 2px solid var(--accent);
+  font-family: var(--grotesk); font-size: var(--t-small);
+  color: var(--ink-soft); max-width: var(--measure);
+  strong { color: var(--ink); }
 }
 
 // Keep each navbar label on one line ("Code & data").
