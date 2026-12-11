@@ -411,6 +411,14 @@ html[lang="es"] #quarto-content {   // not main: the home page (page-layout: cus
   &:not(:has(img)) { display: none; }   // no photograph yet: show nothing, not an empty box
 }
 .person:not(:has(.photo-slot img)) h3 { margin-top: 0; }   // without the frame the name starts the block
+// Someone without a photograph yet also takes a whole row, with the text in
+// the same column as their neighbours' text, so a single name between two
+// portraits is not squeezed into one narrow grid cell.
+.people:has(.photo-slot img) .person:not(:has(.photo-slot img)) {
+  grid-column: 1 / -1; padding-left: calc(128px + 24px);
+  p { max-width: var(--measure, 68ch); }
+  @media (max-width: 640px) { padding-left: 0; }
+}
 // A person with a photograph takes a row of their own, the photograph beside
 // the text, so one portrait does not set the height of a row of names.
 .person:has(.photo-slot img) {
@@ -421,6 +429,7 @@ html[lang="es"] #quarto-content {   // not main: the home page (page-layout: cus
   p { max-width: var(--measure, 68ch); }
   // The career list is folded under a one-line summary (team pages).
   .career-fold { grid-column: 2; margin: .6rem 0 0; }
+  .person-links { grid-column: 2; }   // the links line stays beside the photograph, under the bio
   .career { margin: .4rem 0 0; }
   .career li { font-size: var(--t-small); padding-block: 7px; padding-left: 72px; }
   .career .year { top: 7px; }

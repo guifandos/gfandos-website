@@ -51,26 +51,38 @@ I work on dispersal, species distribution models, and biodiversity monitoring an
 
 ::: {.person}
 ::: {.photo-slot}
+![](images/people/hugo-diez-santaolalla.jpg){fig-alt="Hugo Díez-Santaolalla" width="400" height="500"}
 :::
-### David Notario Rincón
-[PhD student, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · with Rafael Barrientos as co-supervisor]{.role}
+### Hugo Díez-Santaolalla
+[PhD researcher, University of Lisbon (CE3C) · co-supervised by Alejandra Zarzo-Arias, Guillermo Fandos and Luis Miguel Rosalino]{.role}
 
+Hugo Díez-Santaolalla is a PhD researcher at the University of Lisbon's Centre for Ecology, Evolution and Environmental Changes (CE3C). His research investigates how ecological interactions, particularly predator–prey relationships, and human pressures shape species distributions. Focusing on the European stoat (*Mustela erminea*) in the Iberian Peninsula, he explores whether incorporating biotic interactions into species distribution models can improve predictions and provide more effective information for biodiversity conservation.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0008-3449-6119) · [GitHub](https://github.com/Hugoinnatura)
+:::
 :::
 
 ::: {.person}
 ::: {.photo-slot}
 :::
 ### Claudia Mediavilla Bailo
-[PhD student, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · co-supervised with Rafael Barrientos and María del Mar Sánchez-Montoya]{.role}
+[PhD researcher, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · co-supervised with Rafael Barrientos and María del Mar Sánchez-Montoya]{.role}
 
 :::
 
 ::: {.person}
 ::: {.photo-slot}
+![](images/people/david-notario-rincon.jpg){fig-alt="David Notario Rincón" width="400" height="500"}
 :::
-### Hugo Díez-Santaolalla
-[PhD student, University of Lisbon (CE3C) · co-supervised with Alejandra Zarzo-Arias and Luis Miguel Rosalino]{.role}
+### David Notario Rincón
+[PhD researcher, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · with Rafael Barrientos as co-supervisor]{.role}
 
+David Notario is a PhD candidate at Universidad Complutense de Madrid working within the RANGESTEP project. His research combines GPS telemetry, dynamic occupancy models, and individual-based simulations (RangeShiftR) to study declining Iberian steppe birds. He is interested in determining how much detail on animal movement and dispersal is needed to reliably forecast range shifts under rapid land-use change, such as solar energy expansion, and whether incorporating this detail changes conservation priorities.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0004-1721-706X)
+:::
 :::
 
 :::

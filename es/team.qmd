@@ -49,26 +49,38 @@ Trabajo en dispersión, modelos de distribución de especies y seguimiento y mod
 
 ::: {.person}
 ::: {.photo-slot}
+![](../images/people/hugo-diez-santaolalla.jpg){fig-alt="Hugo Díez-Santaolalla" width="400" height="500"}
 :::
-### David Notario Rincón
-[Doctorando, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · con Rafael Barrientos como codirector]{.role}
+### Hugo Díez-Santaolalla
+[Investigador predoctoral, Universidad de Lisboa (CE3C) · codirigido por Alejandra Zarzo-Arias, Guillermo Fandos y Luis Miguel Rosalino]{.role}
 
+Hugo Díez-Santaolalla es investigador predoctoral en el Centro de Ecología, Evolución y Cambios Ambientales (CE3C) de la Universidad de Lisboa. Estudia cómo las interacciones ecológicas, sobre todo entre depredadores y presas, y las presiones humanas determinan la distribución de las especies. Centrado en el armiño (*Mustela erminea*) en la península ibérica, investiga si incluir las interacciones bióticas en los modelos de distribución de especies mejora las predicciones y aporta información más útil para conservar la biodiversidad.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0008-3449-6119) · [GitHub](https://github.com/Hugoinnatura)
+:::
 :::
 
 ::: {.person}
 ::: {.photo-slot}
 :::
 ### Claudia Mediavilla Bailo
-[Doctoranda, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · tesis codirigida con Rafael Barrientos y María del Mar Sánchez-Montoya]{.role}
+[Investigadora predoctoral, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · tesis codirigida con Rafael Barrientos y María del Mar Sánchez-Montoya]{.role}
 
 :::
 
 ::: {.person}
 ::: {.photo-slot}
+![](../images/people/david-notario-rincon.jpg){fig-alt="David Notario Rincón" width="400" height="500"}
 :::
-### Hugo Díez-Santaolalla
-[Doctorando, Universidad de Lisboa (CE3C) · tesis codirigida con Alejandra Zarzo-Arias y Luis Miguel Rosalino]{.role}
+### David Notario Rincón
+[Investigador predoctoral, Universidad Complutense de Madrid · [RANGESTEP](projects/rangestep.qmd) · con Rafael Barrientos como codirector]{.role}
 
+David Notario es doctorando en la Universidad Complutense de Madrid dentro del proyecto RANGESTEP. Su investigación combina telemetría GPS, modelos de ocupación dinámicos y simulaciones basadas en individuos (RangeShiftR) para estudiar aves esteparias ibéricas en declive. Le interesa saber cuánto detalle sobre el movimiento y la dispersión de los animales hace falta para predecir con fiabilidad los cambios en sus áreas de distribución ante cambios rápidos de uso del suelo, como la expansión de la energía solar, y si incorporarlo cambia las prioridades de conservación.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0004-1721-706X)
+:::
 :::
 
 :::
