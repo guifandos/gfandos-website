@@ -1,1 +1,47 @@
 /people.html /team.html 301
+
+# Addresses of the previous site (Hugo/Wowchemy, until December 2026),
+# sent to the closest page of this one. Netlify applies the first match.
+
+# Publications and publication-type lists
+/publication            /publications  301
+/publication/*          /publications  301
+/publication-type/*     /publications  301
+/publication_types      /publications  301
+/publication_types/*    /publications  301
+
+# Old project pages (the current ones live under /projects/ too, so list them)
+/projects/biopic/*      /projects/  301
+/projects/demo_black/*  /projects/  301
+/projects/id_link/*     /projects/  301
+/projects/incise/*      /projects/  301
+/projects/mig_con/*     /projects/  301
+/projects/niche_con/*   /projects/  301
+/projects/phd/*         /projects/  301
+/projects/rangedyna/*   /projects/  301
+
+# Research themes that changed name
+/research/citizen_science/*  /research/forecasting    301
+/research/intraespecific/*   /research/intraspecific  301
+/research/movement/*         /research/dispersal      301
+
+# Fieldwork pages: the fieldwork is now described on the team page
+/expeditions            /team  301
+/expeditions/*          /team  301
+
+# Tag, category and template pages with no counterpart
+/tag/*                  /  301
+/tags                   /  301
+/tags/*                 /  301
+/category/*             /  301
+/categories             /  301
+/categories/*           /  301
+/post                   /  301
+/post/*                 /  301
+/talk/*                 /  301
+/slides                 /  301
+/slides/*               /  301
+/event                  /  301
+/event/*                /  301
+/admin                  /  301
+/admin/*                /  301
