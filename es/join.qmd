@@ -1,0 +1,76 @@
+---
+title: "Únete al grupo"
+description: "Cómo ponerse en contacto para hacer un TFG, un TFM, una tesis doctoral o una estancia posdoctoral en ecología cuantitativa, movimiento animal y modelos de distribución de especies en la Universidad Complutense de Madrid."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/join.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/join.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/join.html">
+---
+
+El grupo trabaja en dispersión, modelos de distribución de especies y los datos en que se apoyan, en el Departamento de Biodiversidad, Ecología y Evolución de la Universidad Complutense de Madrid. Si buscas un TFG o un TFM, una tesis doctoral o un lugar donde hacer una estancia de investigación, esta página explica en qué consiste el trabajo y qué tienes que enviar. Y si te interesa colaborar en alguna de las líneas o de los proyectos, también puedes escribirme. Quién está ahora en el grupo y qué trabajos se han dirigido antes aparece en la página del [Equipo](team.qmd).
+
+## En qué trabajarías
+
+Cuatro líneas recorren todo lo que se hace aquí, y la mayoría de los proyectos tocan más de una.
+
+::: {.themes}
+
+::: {.theme}
+### [¿Qué especies tendrán problemas, y dónde?](research/conservation.qmd)
+
+Conservación de la biodiversidad y cambio global.
+:::
+
+::: {.theme}
+### [¿Pueden los datos que tenemos decirnos cómo cambia la biodiversidad?](research/forecasting.qmd)
+
+Mejorar el seguimiento y la modelización de la biodiversidad.
+:::
+
+::: {.theme}
+### [¿Qué perdemos al tratar una especie como si fuera uniforme?](research/intraspecific.qmd)
+
+Variación intraespecífica y dinámica de poblaciones.
+:::
+
+::: {.theme}
+### [¿Hasta dónde se mueven los animales y qué consecuencias tiene?](research/dispersal.qmd)
+
+Movimiento animal en paisajes dinámicos.
+:::
+
+:::
+
+Los proyectos en marcha son [RANGESTEP](projects/rangestep.qmd), sobre la predicción mecanicista de las aves esteparias ibéricas, [INTRADISP](projects/intradisp.qmd), sobre la variación intraespecífica de la dispersión en aves europeas, y [RIMed-Fauna](projects/remined.qmd), sobre la fauna de los ríos mediterráneos que se secan. Un TFG, un TFM o una tesis suelen vincularse a uno de ellos, pero merece la pena proponer una idea propia si encaja en las líneas anteriores.
+
+## Cómo es el trabajo
+
+Casi todo es cuantitativo. Los datos proceden de recuperaciones de anillas, seguimiento por GPS, cámaras trampa, grabadoras acústicas y archivos de ciencia ciudadana, y el análisis es modelización estadística: modelos de distribución y de ocupación, kernels de dispersión y modelos demográficos. El trabajo de campo forma parte de algunos proyectos y de otros no.
+
+Eso significa que necesitas manejarte con la estadística y con R, o tener ganas de aprender rápido. Aquí los análisis se escriben como flujos de trabajo reproducibles y no como código que se ejecuta a mano paso a paso, y se espera que trabajes así; la página de [Código y datos](../code.qmd){hreflang="en"} muestra cómo es en la práctica. La experiencia previa ayuda, pero no es un requisito para un TFG o un TFM.
+
+En el día a día el grupo trabaja en castellano, pero puede trabajar igual de bien en inglés.
+
+## TFG y TFM
+
+Cada año se dirigen TFG y TFM. Los trabajos anteriores proceden del Grado en Biología de la UCM y de los másteres en Biología de la Conservación, en Zoología y en Biodiversidad en Áreas Tropicales y su Conservación, entre otros; la lista completa está en la página del [Equipo](team.qmd).
+
+Un TFM no tiene por qué ser de la Complutense. Aquí se dirigen estudiantes de máster de otras universidades, y varios de los trabajos de esa lista lo son, así que escribe aunque tu máster sea de otra universidad.
+
+Si puedes, escribe antes de que empiece el curso, porque los temas se acuerdan pronto. Indica qué estudias, cuándo necesitas empezar y terminar, y qué has hecho hasta ahora con estadística o con R, aunque sea poco o nada.
+
+## Doctorado y posdoctorado
+
+Una tesis doctoral aquí necesita financiación y, casi siempre, eso significa una convocatoria competitiva y no un puesto que ya esté abierto. Lo sensato es escribir primero con una idea y ver juntos, mucho antes de cualquier plazo, si encaja y a qué convocatoria se ajusta.
+
+Si escribes por un doctorado o una estancia posdoctoral, envía una página sobre lo que quieres investigar y por qué tiene sentido hacerlo aquí, un currículum y el calendario con el que cuentas. Si ya tienes en mente una convocatoria concreta, dilo.
+
+Para el doctorado hay tres vías que conviene conocer: los [contratos FPU](https://www.ciencia.gob.es/Universidades/FPU.html) del Ministerio de Ciencia, Innovación y Universidades, los [contratos predoctorales de la Comunidad de Madrid](https://www.ucm.es/contratos-predoctorales-cm) y los [contratos predoctorales de la propia UCM](https://www.ucm.es/contratos-predoctorales-ucm). Los dos últimos se gestionan aquí, y esas dos páginas son las que hay que seguir. Después del doctorado, los [contratos Juan de la Cierva](https://www.aei.gob.es/convocatorias/descripcion-convocatorias-aei/jdc-juan-cierva) de la Agencia Estatal de Investigación y las [becas posdoctorales Marie Skłodowska-Curie](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships){hreflang="en"} de la Unión Europea son las dos opciones que aparecen con más frecuencia.
+
+Todas son convocatorias competitivas anuales, cada una con sus propios requisitos y plazos. Esos detalles están en las páginas enlazadas y cambian de un año a otro, así que conviene consultarlos allí y no aquí. Que una convocatoria figure en esta lista no significa que pueda respaldar cualquier candidatura, así que escríbeme antes y vemos si la tuya encaja.
+
+## Contacto
+
+Escribe a [gfandos@ucm.es](mailto:gfandos@ucm.es) si te interesa alguna de las líneas o de los proyectos, o si quieres proponer una colaboración. Cuéntame qué te interesa y adjunta lo que de todo lo anterior se aplique a tu caso. Un mensaje breve y concreto es más fácil de contestar que uno largo y general.

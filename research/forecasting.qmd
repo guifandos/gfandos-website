@@ -1,15 +1,57 @@
 ---
 title: "Improving biodiversity monitoring and modelling"
-description: "Improving biodiversity monitoring and modelling"
+subtitle: "Can the data we have tell us how biodiversity is changing?"
+description: "How to read biodiversity records that were not collected for the question: recording effort and bias in GBIF data, camera traps, acoustic recorders and reproducible modelling pipelines."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/forecasting.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/forecasting.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/forecasting.html">
 toc: false
+listing:
+  - id: theme-papers
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs.md
+    sort: "date desc"
+    include:
+      themes: "*monitoring*"
+include-after-body:
+  text: |
+    <script src="../js/autoplay.js"></script>
 ---
 
 ::: {.photo .photo-right}
-![Deploying an AudioMoth acoustic recorder on an almond tree.](../images/derived/audiomoth-fig-1200.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree"}
+![Deploying an AudioMoth acoustic recorder on an almond tree.](../images/derived/audiomoth-fig-600.webp){fig-alt="Guillermo Fandos fastening an AudioMoth acoustic recorder to an almond tree" width="600" height="450"}
 :::
 
-Global biodiversity is declining rapidly, largely as a result of human activities. Effective policy and adaptive management strategies in the face of global change require well-designed biodiversity monitoring as well as the anticipation of future changes. However, efficient and robust monitoring schemes are costly to maintain over large areas and many years. In contrast, citizen science data is being generated at an unprecedented rate. However, opportunistic citizen science data comes with huge challenges and caveats. These data are characterised by having neither a consistent structure nor a fixed sampling protocol leading to significant spatial and temporal biases and, therefore, require careful consideration in ecological modelling and conservation research. My general interest is the development and application of quantitative tools to answer ecological questions and address conservation problems.
+Policy and management need to know what is changing and what will change next, and monitoring schemes that can answer that are expensive to sustain over large areas and many years. Citizen science produces records far faster, but without a consistent structure or a fixed protocol, so the records are biased in space and time and need careful handling in a model. I develop and apply tools that make that handling explicit, such as occupancy models that allow for observers choosing where to look ([Fandos et al. 2021](https://doi.org/10.1002/ecs2.3469)).
 
-## Publications
+::: {.plot}
+```{=html}
+<video aria-label="Animated globe: GBIF records on land accumulating from 1900 to 2025" controls loop playsinline preload="none" data-autoplay="loop" poster="../images/derived/gbif-effort-globe-poster.webp" width="1000" height="1384">
+  <source src="../media/gbif-effort-globe.mp4" type="video/mp4">
+  A slowly turning globe, its continents in shaded relief on a dark sea, on which GBIF records on land accumulate from 1900 to 2025. Each dot is one patch of ground about 390 kilometres across, growing and brightening with the records it holds. Northwest Europe and the northeastern United States are brightest; the Sahara, central Asia and the Amazon stay dim throughout, and the open ocean stays empty because records at sea are left out. A row of bars beneath the globe shows the records added in each five-year step, almost flat until 1990 and then nearly vertical.
+</video>
+```
 
-Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.
+Every GBIF record on land with a year and a place, piling up from 1900: brightness shows where people have looked, not where species are. Each dot is a patch of ground about 390 km across that grows and brightens, on a logarithmic scale, with the records in it; the bars are the records added in each five-year step. [GBIF.org](https://www.gbif.org), accessed 9 December 2026.
+
+```{=html}
+<details>
+<summary>What the bars add</summary>
+```
+The five years from 2020 alone hold 40 per cent of these records, and 84 per cent arrived after 2005. A distribution model trained on this without accounting for it learns the shape of the recording effort and reports it as the shape of a range, and a model that reads the recent flood as change over time mistakes observers for organisms.
+
+```{=html}
+</details>
+```
+:::
+
+Bias is one half of the problem and reproducibility is the other. Passive monitoring runs as a cycle, from the cameras and recorders in the field to a map that decides where they go next season, and I write each turn of it as a [{targets}](https://docs.ropensci.org/targets/) pipeline, so that the chain from the raw files to the figures in a paper is written down rather than remembered.
+
+## Selected papers
+
+::: {#theme-papers}
+:::
+
+All the others are on the [Publications](../publications.qmd) page.

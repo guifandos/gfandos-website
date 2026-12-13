@@ -1,0 +1,78 @@
+---
+title: "RIMed-Fauna"
+subtitle: "Fauna en los ecosistemas fluviales mediterráneos"
+description: "Proyecto RIMed-Fauna: cómo se adapta la fauna terrestre a la dinámica de los ríos mediterráneos, estudiado con fototrampeo y modelos de distribución de especies en parques nacionales españoles."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/remined.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/remined.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/remined.html">
+toc: false
+page-layout: article
+include-after-body:
+  text: |
+    <script src="../../js/autoplay.js"></script>
+---
+
+## El contexto
+
+::: {.project-logo}
+[![](../../images/logos/rimed-fauna.webp){fig-alt="Logotipo de RIMed-Fauna: un ciervo de perfil sobre el cauce de un río" width="325" height="360"}](https://www.um.es/web/rimed-fauna/)
+:::
+
+Los ríos mediterráneos se definen por sus extremos. Las crecidas de invierno remodelan el cauce y las sequías de verano dejan pozas aisladas, o nada. Esa variabilidad hidrológica plantea retos particulares a la fauna, y el cambio climático está acentuando los extremos.
+
+## El proyecto
+
+[RIMed-Fauna](https://www.um.es/web/rimed-fauna/) estudia cómo se adaptan los vertebrados terrestres (mamíferos, aves, reptiles y anfibios) a la dinámica temporal de los sistemas fluviales mediterráneos. Trabajamos en parques nacionales españoles para responder a tres preguntas:
+
+- ¿Qué especies dependen de los corredores fluviales, y de qué manera?
+- ¿Dónde están los refugios críticos durante la sequía?
+- ¿Cómo afectarán a las comunidades de fauna los cambios previstos en el caudal de los ríos?
+
+## Mi papel
+
+Me encargo de los análisis de fototrampeo y de movimiento, junto con Claudia Mediavilla Bailo, doctoranda del proyecto. Estamos construyendo modelos que combinan la variabilidad hidrológica con datos de presencia de fauna, lo que supone un reto metodológico porque la mayoría de los SDM suponen un ambiente estático. También estamos colocando cámaras trampa para seguir cómo usa la fauna el hábitat de ribera a lo largo de las estaciones, y clasificamos las imágenes de forma automática con MegaDetector y SpeciesNet.
+
+::: {.clips}
+
+::: {.clip}
+```{=html}
+<video aria-label="Vídeo de cámara trampa: un zorro en el lecho seco de un arroyo" controls playsinline preload="none" data-autoplay="once" poster="../../images/derived/camera-trap-fox-poster.webp" width="800" height="450">
+  <source src="../../media/camera-trap-fox.mp4" type="video/mp4">
+  Un zorro remonta el lecho seco de un arroyo, grabado por una cámara trampa.
+</video>
+```
+
+Un zorro (*Vulpes vulpes*) en el lecho seco de un arroyo mediterráneo, 19 de marzo de 2026. Cámaras trampa de RIMed-Fauna.
+:::
+
+::: {.clip}
+```{=html}
+<video aria-label="Vídeo de cámara trampa: una gineta cruza de noche el lecho seco de un arroyo" controls playsinline preload="none" data-autoplay="once" poster="../../images/derived/camera-trap-genet-poster.webp" width="800" height="450">
+  <source src="../../media/camera-trap-genet.mp4" type="video/mp4">
+  Una gineta cruza de noche el mismo lecho seco, grabada por una cámara trampa.
+</video>
+```
+
+Una gineta (*Genetta genetta*) cruza de noche el mismo lecho, 26 de octubre de 2025. Cámaras trampa de RIMed-Fauna.
+:::
+
+:::
+
+## Equipo
+
+- **Investigadora principal**: María del Mar Sánchez-Montoya (Universidad Complutense de Madrid)
+- **Claudia Mediavilla Bailo** (técnica de investigación del proyecto; ahora doctoranda)
+- **Rafael Barrientos** (codirector de la tesis de Claudia Mediavilla Bailo)
+- Un equipo de varias universidades españolas
+
+## Financiación
+
+Organismo Autónomo Parques Nacionales, programa de investigación de la Red de Parques Nacionales, convocatoria de 2024, tres años.
+
+::: {.funders}
+::: {.marks}
+![](../../images/logos/oapn.webp){fig-alt="Gobierno de España, Ministerio para la Transición Ecológica y el Reto Demográfico, Organismo Autónomo Parques Nacionales" width="1200" height="172" loading="lazy"}
+:::
+:::

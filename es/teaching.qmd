@@ -1,0 +1,74 @@
+---
+title: "Docencia"
+description: "Docencia en la Universidad Complutense de Madrid: asignaturas de ecología, zoología, bioinformática y biogeografía cuantitativa de la conservación."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/teaching.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/teaching.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/teaching.html">
+---
+
+Creo en aprender haciendo, ya sea en el campo o peleándose con datos reales en R. La teoría importa, pero se asienta mejor después de haber lidiado con el desorden de los datos ecológicos reales.
+
+He impartido más de 1000 horas de docencia en universidades de España y Alemania, y mi docencia obtuvo una valoración muy positiva en la evaluación DOCENTIA-UCM.
+
+::: {.banner}
+![Curso de campo en el estrecho de Gibraltar.](../images/derived/teaching-group-1024.webp){fig-alt="Una treintena de estudiantes posan en un promontorio, con prismáticos y un telescopio terrestre en su trípode, y detrás el mar y la costa africana" width="1024" height="768"}
+:::
+
+## Asignaturas actuales (UCM)
+
+::: {.courses}
+
+### Máster
+
+**Máster Universitario en Biología de la Conservación**
+
+- Caracterización y seguimiento de poblaciones animales amenazadas
+- Evaluación Ambiental Aplicada a la Fauna
+
+**Máster Universitario en Zoología**
+
+- Zoología de Vertebrados
+
+### Grado
+
+**Grado en Biología**
+
+- Zoología
+- Análisis de la Biodiversidad Animal
+
+### Formación permanente
+
+**[Título Propio de Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución](https://ucm.es/formacion-permanente/bioinformaticabee/)**: coordinador académico de este título de experto (150 h, 20 ECTS) en el curso 2024–25, con 30 horas de docencia en el módulo de macroecología y ecología espacial y en los proyectos tutelados. Introduce a biólogos en las herramientas computacionales para el análisis espacial y genómico.
+
+### Escuela de Doctorado
+
+**Introducción a la programación en R** (16 h), Escuela de Doctorado de la UCM.
+
+:::
+
+## Docencia anterior
+
+- Máster en Ecología, Evolución y Conservación (MSc Ecology, Evolution and Conservation), Universidad de Potsdam (2020–2021): biogeografía cuantitativa de la conservación, macroecología y estadística.
+
+## Talleres y cursos de formación
+
+::: {.spine}
+- [2026]{.year} Pipelines reproducibles del campo al resultado con {targets}. II Jornadas de Ecoinformática de la AEET, Sevilla (profesor; [materiales](https://doi.org/10.5281/zenodo.22923912)).
+- [2026]{.year} Análisis de datos de fototrampeo para unos 25 trabajadores del Organismo Autónomo Parques Nacionales (OAPN).
+- [2025]{.year} Simposio sobre predicción de la biodiversidad, III SIBECOL, Pontevedra (coordinador).
+- [2023]{.year} Simposio sobre ecología del movimiento, XVI Congreso de la AEET (coordinador).
+- [2022]{.year} Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminario del grupo de trabajo de Ecoinformática de la AEET, en línea ([vídeo](https://www.youtube.com/watch?v=OKEtldANpHA), [materiales](https://doi.org/10.5281/zenodo.22921708)).
+- [2022]{.year} Energías renovables y movimiento animal, Elche (organizado por Juan Manuel Pérez-García y Eneko Arrondo; colaborador, una semana).
+- [2019]{.year} Primer taller de RangeShiftR, Berlín (coorganizado con [Damaris Zurell](https://damariszurell.github.io/), una semana).
+- [2019]{.year} Hacia modelos de distribución más mecanicistas, con Damaris Zurell. Macroecology 2019, Wurzburgo (una semana).
+- [2016]{.year} Modelos de distribución de aves con datos de recuperaciones de anillas, UCM (30 h).
+:::
+
+## Materiales docentes
+
+- [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/){hreflang="en" lang="en"}: curso de máster desarrollado junto con [Damaris Zurell](https://damariszurell.github.io/) en la Universidad de Potsdam
+- [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) (Zenodo, 2026)
+- [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912) (Zenodo, 2026)

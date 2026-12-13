@@ -1,0 +1,60 @@
+---
+title: "INTRADISP"
+subtitle: "Variación intraespecífica de la dispersión en aves europeas"
+description: "Proyecto INTRADISP: cuantificar la variación intraespecífica de la dispersión en las aves europeas con los datos de recuperaciones de anillas de EURING y modelos bayesianos, para mejorar las predicciones sobre la biodiversidad."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/intradisp.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/intradisp.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/intradisp.html">
+toc: false
+page-layout: article
+---
+
+## La pregunta
+
+Cuando hablamos de hasta dónde se dispersa una especie, pasamos por alto una variación enorme. Dentro de cualquier especie, unos individuos se quedan cerca de casa y otros recorren cientos de kilómetros. No es ruido aleatorio: refleja la condición de cada individuo, la densidad local, la calidad del hábitat y otros factores que apenas empezamos a entender.
+
+Esa variación importa. Si queremos predecir cómo responderán las especies al cambio climático, no podemos fiarnos de distancias de dispersión medias. Una población puede expandirse deprisa o apenas moverse según qué individuos se dispersen y en qué condiciones.
+
+## El enfoque
+
+INTRADISP usa la base de datos de recuperaciones de anillas de EURING para cuantificar la variación intraespecífica de la dispersión en las aves europeas. Nos hacemos tres preguntas:
+
+- ¿Cuánto varía la dispersión dentro de las especies en comparación con lo que varía entre ellas?
+- ¿Qué factores ambientales e individuales predicen esa variación?
+- ¿Podemos construir modelos de dispersión que tengan en cuenta que depende del contexto?
+
+Resultados preliminares, aún sin revisión por pares: hasta ahora hemos estimado kernels de dispersión para 828 poblaciones de 153 especies, y las poblaciones de una misma especie parecen diferir de forma constante, con diferencias estructuradas en el espacio (manuscrito en preparación).
+
+::: {.plot}
+![](../../images/derived/kernel-fit-944.webp){fig-alt="Un histograma gris de las distancias de dispersión de la cigüeña blanca, de 0 a unos 55 km, con cuatro curvas ajustadas, Weibull, Gamma, exponencial y semi-Cauchy; la mayoría cae con fuerza en los primeros diez kilómetros y deja una cola larga y baja." .kernel-fit width="944" height="602" loading="lazy"}
+
+Cuatro distribuciones candidatas ajustadas a las distancias de dispersión de la cigüeña blanca, el último paso para estimar un kernel. Panel 4 de la figura 1 de [Fandos et al. (2023), *Journal of Animal Ecology* 92:158–170](https://doi.org/10.1111/1365-2656.13838), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); la figura completa muestra además las recuperaciones de anillas, el análisis de sesgos y los umbrales de notificación. Rótulos de la figura en inglés.
+:::
+
+## Equipo
+
+- **Guillermo Fandos** (investigador principal)
+- **María del Mar Delgado** (Instituto Mixto de Investigación en Biodiversidad, IMIB, CSIC)
+- **Carlos A. Martín** (Universidad Complutense de Madrid)
+- **Javier Pérez-Tris** (Universidad Complutense de Madrid)
+- **Rob Robinson** (British Trust for Ornithology, Reino Unido)
+- **Damaris Zurell** (Universidad de Potsdam)
+- **David Notario Rincón** (técnico de investigación del proyecto de abril a octubre de 2026; ahora doctorando en [RANGESTEP](rangestep.qmd))
+
+## Financiación
+
+Universidad Complutense de Madrid, Doctores Emergentes (PR17/24), 2025–2027.
+
+::: {.funders}
+::: {.marks}
+::: {.seal}
+![](../../images/logos/ucm-208.webp){fig-alt="Universidad Complutense de Madrid" width="184" height="208" loading="lazy"}
+:::
+:::
+:::
+
+## Trabajo relacionado
+
+Este proyecto parte directamente de nuestro [artículo de 2023 en *Journal of Animal Ecology*](https://doi.org/10.1111/1365-2656.13838), que estimó kernels de dispersión estandarizados para las aves europeas.

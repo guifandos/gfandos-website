@@ -1,13 +1,54 @@
 ---
 title: "Intraspecific variation and population dynamics"
+subtitle: "What do we miss by treating a species as uniform?"
 description: "Research on intraspecific variation and population dynamics: seasonal niche tracking in migratory and sedentary bird populations and individuals."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/intraspecific.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/intraspecific.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/intraspecific.html">
 toc: false
+listing:
+  - id: theme-papers
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs.md
+    sort: "date desc"
+    include:
+      themes: "*intraspecific*"
+include-after-body:
+  text: |
+    <script src="../js/autoplay.js"></script>
 ---
 
-Although many ecologists use the species as the unit of analysis in numerous global change and conservation biology studies, there is ample evidence that species are not uniform entities, and variation among individuals and populations influences species and community dynamics. Individuals from different populations may have distinct phenotypic responses to environmental conditions, and variation among individuals can influence demographic traits directly as well as via feedbacks from population dynamics to individual life history and vice versa (Fandos et al. 2020).
+Most global change and conservation studies take the species as their unit, yet individuals and populations of one species can respond differently to the same conditions, and variation among individuals can affect demography directly as well as through feedbacks between population dynamics and life history.
 
-I analysed intraspecific seasonal niche dynamics comparing migratory and sedentary populations (Fandos and Tellería 2020) and individuals (Fandos et al. 2020). In particular, I analysed if the different individuals and populations track their climatic niches when they move from breeding to wintering areas and vice versa since different migratory behaviours experience vastly different climatic conditions throughout the year. Moreover, I contributed to the analysis of intraindividual variability of numerous traits in plants to find that plastic changes of intra-individual variability are an essential determinant of whether species will be able to cope with climatic change (March-Salas et al. 2021).
+I have analysed seasonal niche dynamics within species, comparing migratory and sedentary populations ([Fandos and Tellería 2020](https://doi.org/10.1111/ibi.12721)) and individuals ([Fandos et al. 2020](https://doi.org/10.1098/rspb.2020.1799)). In particular, I asked whether individuals and populations track their climatic niches as they move between breeding and wintering areas, since birds with different migratory behaviour experience very different climatic conditions through the year. I have also contributed to a four-year field experiment with sainfoin (*Onobrychis viciifolia*), in which less predictable rainfall made reproductive traits more variable within individual plants and within populations, and that within-plant variability was under stabilising selection ([March-Salas et al. 2021](https://doi.org/10.1093/aob/mcaa096)).
 
-## Publications
+::: {.clip}
+```{=html}
+<video aria-label="Animated map: thirty-five GPS-tracked white storks through one year" controls loop playsinline preload="none" data-autoplay="loop" poster="../images/derived/stork-year-poster.webp" width="1200" height="1200">
+  <source src="../media/stork-year.mp4" type="video/mp4">
+  An animated map of thirty-five GPS-tracked white storks through one year, from their wintering grounds to the breeding colonies in Germany and back, beside a plot of their latitude against the date.
+</video>
+```
 
-Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.
+Thirty-five adult white storks (*Ciconia ciconia*) tagged in Saxony-Anhalt, Germany, through one calendar year each: six took the western route and wintered in Spain or southern France (blue), and twenty-nine took the eastern route round the eastern Mediterranean, all but one of them on into Africa (vermilion). Right, the latitude of each bird through the year. Data from [Fandos et al. (2020)](https://doi.org/10.1098/rspb.2020.1799), deposited on [Dryad](https://doi.org/10.5061/dryad.x0k6djhgx), CC0.
+
+```{=html}
+<details>
+<summary>Where this comes from</summary>
+```
+The birds are not contemporaries: each contributes the calendar year, between 2012 and 2017, in which it was tracked on most days, drawn at its mean position for each day.
+
+```{=html}
+</details>
+```
+:::
+
+
+## Selected papers
+
+::: {#theme-papers}
+:::
+
+All the others are on the [Publications](../publications.qmd) page.

@@ -1,71 +1,45 @@
 ---
 title: "Projects"
 description: "Research projects on steppe-bird range dynamics (RANGESTEP), intraspecific dispersal variation (INTRADISP), Mediterranean river wildlife (RIMed-Fauna), and past projects on species distribution modelling and global change."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/index.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/index.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/index.html">
 toc: false
 page-layout: full
 include-after-body:
   text: <script src="../js/filter.js"></script>
 ---
 
-<!--
-  Active projects are ::: {.tile} blocks inside ::: {.tiles} (BRIEF.md
-  sections 11 and 12): an ::: {.img} block (a photograph, or ::: {.img .blank}
-  with nothing inside until one exists), then ::: {.body} with a mono code
-  line (acronym · years), a title, one paragraph and one plain sentence of
-  facts (role, host, PI, funder, team). When the title is a link the whole
-  tile is clickable. Past and applied projects are ::: {.project} rows: code
-  line, title, paragraph and a sentence of facts. Copy a block to add a
-  project.
--->
-
-<!--
-  Filters: every tile and row carries status="current|completed" and
-  involvement="pi|team". js/filter.js builds the buttons from these values,
-  so a new project only needs the two attributes.
--->
-
-::: {.filters items=".tile, .project" keys="status involvement" labels="status:Status,involvement:Role,current:Current,completed:Completed,pi:Principal investigator,team:Team member"}
+::: {.filters items=".project" keys="status involvement" labels="status:Status,involvement:Role,current:Current,completed:Completed,pi:Principal investigator,team:Team member"}
 :::
 
 ## Current projects
 
-::: {.tiles}
+::: {.project-list}
 
-::: {.tile #rangestep status="current" involvement="pi"}
-::: {.img .blank}
-<!-- TODO: photo (steppe birds) -->
-:::
-::: {.body}
-[RANGESTEP · 2027–2030]{.code}
+::: {.project #rangestep status="current" involvement="pi"}
+[RANGESTEP · 2026–2030]{.code}
 
-### From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds
+### [From individual movement to range dynamics: mechanistic forecasting for Iberian steppe birds](rangestep.qmd)
 
 Mechanistic forecasts of range dynamics for Iberian steppe birds, built from individual movement data.
 
-[Principal investigator. Funded by the Agencia Estatal de Investigación and FEDER (PID2025-170606NA-I00). Team: Carlos A. Martín, Rafael Barrientos and David Notario (PhD student), with partners at CIBIO-InBIO, CTFC, Universidad Europea and Biodiversity Node.]{.facts}
-:::
+[Principal investigator. Funded by the Agencia Estatal de Investigación (PID2025-170606NA-I00). Run at the Universidad Complutense de Madrid with CIBIO-InBIO, the Centre de Ciència i Tecnologia Forestal de Catalunya, the Universidad Europea de Madrid, the University of Potsdam, the University of Aberdeen and Biodiversity Node.]{.facts}
 :::
 
-::: {.tile #intradisp status="current" involvement="pi"}
-::: {.img .blank}
-<!-- TODO: photo (a ringing photograph) -->
-:::
-::: {.body}
-[INTRADISP · 2025–2026]{.code}
+::: {.project #intradisp status="current" involvement="pi"}
+[INTRADISP · 2025–2027]{.code}
 
 ### [Intraspecific dispersal variation in European birds](intradisp.qmd)
 
-Why do individuals of the same species disperse so differently? This project synthesises intraspecific dispersal variation using European bird ringing data to improve predictions of biodiversity responses to global change.
+Why do individuals of the same species disperse so differently? This project synthesises evidence on intraspecific dispersal variation from European bird ringing data, to improve predictions of how biodiversity responds to global change.
 
-[Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes, PR17/24), with collaborators at Potsdam University and the BTO.]{.facts}
-:::
+[Principal investigator. Funded by Universidad Complutense de Madrid (Doctores Emergentes, PR17/24), with collaborators at the University of Potsdam and the BTO.]{.facts}
 :::
 
-::: {.tile #rimed-fauna status="current" involvement="team"}
-::: {.img}
-![](../images/derived/monfrague-card-900.webp){fig-alt="Salto del Gitano and the Tajo at dusk, Parque Nacional de Monfragüe"}
-:::
-::: {.body}
+::: {.project #rimed-fauna status="current" involvement="team"}
 [RIMed-Fauna · 2024–2027]{.code}
 
 ### [Wildlife in Mediterranean river ecosystems](remined.qmd)
@@ -74,21 +48,15 @@ Mediterranean rivers are extreme environments: flooding in winter, bone-dry in s
 
 [Team member. Led by María del Mar Sánchez-Montoya and funded by the Red de Parques Nacionales. Team: Claudia Mediavilla (PhD student) and others.]{.facts}
 :::
-:::
 
-::: {.tile #sharepoint status="current" involvement="team"}
-::: {.img .blank}
-<!-- TODO: photo -->
-:::
-::: {.body}
+::: {.project #sharepoint status="current" involvement="team"}
 [SHAREPOINT · 2025–2027]{.code}
 
 ### Social organisation and parasite sharing among rainforest understory birds
 
-Field-based research in French Guiana combining network analysis with disease ecology.
+Fieldwork in French Guiana that combines network analysis with disease ecology.
 
 [Team member; co-leader of the field campaign in French Guiana. Led by Javier Pérez-Tris and funded by CEBA.]{.facts}
-:::
 :::
 
 :::
@@ -98,11 +66,11 @@ Field-based research in French Guiana combining network analysis with disease ec
 ::: {.project-list}
 
 ::: {.project #incise status="completed" involvement="pi"}
-[INCISE · 2022–2025]{.code}
+[INCISE · 2022–2023]{.code}
 
 ### Integration of citizen science and standardised survey data
 
-Integration of citizen science and standardised survey data to study biodiversity dynamics. *Resigned after one year upon obtaining the UCM position.*
+Combining opportunistic citizen-science records with standardised survey data to study biodiversity dynamics. *Resigned in January 2023 on taking up the UCM position.*
 
 [Principal investigator. Funded by H2020-MSCA-COFUND UNA4CAREER.]{.facts}
 :::
@@ -110,9 +78,9 @@ Integration of citizen science and standardised survey data to study biodiversit
 ::: {.project #biopic status="completed" involvement="team"}
 [BIOPIC · 2018–2023]{.code}
 
-### Demography, dispersal and biotic interactions under global change
+### [Demography, dispersal and biotic interactions under global change](https://damariszurell.github.io/project/biopic/)
 
-Disentangling the effects of demography, dispersal and biotic interactions on population and community response to global change. I led the dispersal work package within this large project.
+Disentangling the effects of demography, dispersal and biotic interactions on how populations and communities respond to global change.
 
 [Core team member, leading the dispersal work package. Led by Damaris Zurell and funded by the German Research Foundation (DFG).]{.facts}
 :::
@@ -130,25 +98,25 @@ Disentangling the effects of demography, dispersal and biotic interactions on po
 
 ### From pattern towards process in forecasts of species range dynamics
 
-Moving from pattern towards process for improved forecasts of species range dynamics.
+A bilateral exchange built around a single question: whether range forecasts do better when they follow the processes behind a range than when they fit its present shape.
 
-[Team member. Led by Damaris Zurell and funded by the DAAD.]{.facts}
+[Team member. Led by Damaris Zurell and funded by the DAAD as a project-related personnel exchange with the University of Melbourne.]{.facts}
 :::
 
-::: {.project status="completed" involvement="team"}
-[2017–2018]{.code}
+::: {.project #conave status="completed" involvement="team"}
+[CONAVE · 2016–2017]{.code}
 
 ### Conservadurismo de nicho en poblaciones periféricas de aves {lang="es"}
 
-[Funded by a Proyecto de Investigación Santander-UCM.]{.facts}
+[Team member. Led by José Luis Tellería Jorge and funded by the Universidad Complutense de Madrid through the Santander-UCM research projects call of 2016 (ref. PR26/16-20244).]{.facts}
 :::
 
-::: {.project status="completed" involvement="team"}
-[2013–2017]{.code}
+::: {.project #camim status="completed" involvement="team"}
+[CAMIM · 2012–2015]{.code}
 
 ### Conservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio {lang="es"}
 
-[Funded by the Ministerio de Ciencia e Innovación.]{.facts}
+[Team member. Led by José Luis Tellería Jorge and funded by the Ministerio de Ciencia e Innovación (ref. CGL2011-22953).]{.facts}
 :::
 
 :::

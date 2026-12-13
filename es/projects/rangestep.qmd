@@ -1,0 +1,55 @@
+---
+title: "RANGESTEP"
+subtitle: "Del movimiento individual a la dinámica de las áreas de distribución: predicción mecanicista para las aves esteparias ibéricas"
+description: "Proyecto RANGESTEP: unir el detalle del hábitat a escala de centímetros, el movimiento de los individuos y la ocupación regional en un solo modelo mecanicista para predecir cómo cambian las áreas de distribución de las aves esteparias ibéricas."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/rangestep.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/rangestep.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/rangestep.html">
+toc: false
+page-layout: article
+---
+
+## La pregunta
+
+Las pseudoestepas agrícolas mediterráneas cambian más deprisa que los modelos con los que intentamos anticiparlas. La intensificación agraria, el abandono de tierras y la rápida expansión de las plantas fotovoltaicas transforman estos paisajes a todas las escalas, del centímetro a la región, y las aves que dependen de ellos están entre las más amenazadas de Europa.
+
+Para predecir qué les pasará a esas aves hay que unir escalas que se suelen estudiar por separado. Los estudios de selección de hábitat miden qué estructuras elige un ave en el terreno, con un detalle de centímetros. Los estudios de ocupación describen dónde aparecen y desaparecen las poblaciones en toda la península. Ninguno de los dos explica al otro. Lo que los conecta es el movimiento: si un individuo puede llegar a un lugar con hábitat adecuado, quedarse en él y criar allí. RANGESTEP comprueba si un modelo que sigue el movimiento de los individuos de una escala a otra predice mejor los cambios del área de distribución que uno que trata cada escala por separado.
+
+El trabajo se centra en dos especies: el sisón común (*Tetrax tetrax*) y la ganga ibérica (*Pterocles alchata*).
+
+## El enfoque
+
+El proyecto se organiza en cuatro bloques de trabajo. Tres miden cada uno una cosa a su propia escala: la demografía local (WP1), la dinámica regional (WP2) y el movimiento de los individuos (WP3). El cuarto (WP4) los reúne en una sola población simulada cuya área de distribución puede proyectarse hacia el futuro.
+
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../../images/derived/rangestep-figure-780.webp" width="780" height="4222">
+  <img src="../../images/derived/rangestep-figure-1848.webp" width="1848" height="1600" loading="lazy" alt="El planteamiento de RANGESTEP en tres filas. Arriba, tres bloques de trabajo. WP3, movimiento individual: kernels de dispersión y una trayectoria GPS con una ganga ibérica. WP1, demografía local: un sisón y un dron sobre una cuadrícula de parcelas, interpretada como capacidad de carga. WP2, dinámica regional: un mapa de la península ibérica con puntos de muestreo, alimentado con registros de eBird y muestreos estructurados. En medio, WP4: un único modelo basado en individuos en RangeShiftR que une movimiento, calidad del hábitat y dinámica estacional regional, en un ciclo de calibración y validación con muestreos estructurados, representado como un mapa de presencias simuladas. Abajo, los resultados: dinámica del área de distribución a lo largo de los años, una predicción esquemática con tres escenarios y herramientas para la gestión agraria y la implantación de plantas solares.">
+</picture>
+```
+
+Redibujado de la propuesta de RANGESTEP (2025); siluetas de PhyloPic, de D. González del Portillo y A. Wilson (CC0), geografía de Natural Earth, presencias y predicción simuladas. Rótulos de la figura en inglés; WP (del inglés *work package*) es cada uno de los bloques de trabajo del proyecto.
+:::
+
+## Instituciones
+
+Se desarrolla en la Universidad Complutense de Madrid con CIBIO-InBIO (Portugal), el Centre de Ciència i Tecnologia Forestal de Catalunya, la Universidad Europea de Madrid, la Universidad de Potsdam, la Universidad de Aberdeen y Biodiversity Node. La base empírica no parte de cero: los censos, los datos de seguimiento y los datos demográficos en que se apoya el proyecto ya están cubiertos por acuerdos de intercambio de datos con esos grupos, con el IREC y Steppe Forward, y con programas de seguimiento autonómicos.
+
+## Financiación
+
+Agencia Estatal de Investigación (PID2025-170606NA-I00), 2026–2030.
+
+::: {.funders}
+::: {.marks}
+![](../../images/logos/miciu-aei.webp){fig-alt="Ministerio de Ciencia, Innovación y Universidades y Agencia Estatal de Investigación" width="1200" height="295" loading="lazy"}
+:::
+
+Proyecto PID2025-170606NA-I00 financiado por MICIU/AEI/10.13039/501100011033.
+:::
+
+## Trabajo relacionado
+
+La parte de movimiento parte de los kernels de dispersión estandarizados que estimamos para las aves europeas en nuestro [artículo de 2023 en *Journal of Animal Ecology*](https://doi.org/10.1111/1365-2656.13838), y del trabajo de ocupación descrito en [Mejorar el seguimiento y la modelización de la biodiversidad](../research/forecasting.qmd).

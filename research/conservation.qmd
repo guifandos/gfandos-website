@@ -1,17 +1,54 @@
 ---
 title: "Biodiversity conservation and global change"
-description: "Biodiversity conservation and global change"
+subtitle: "Which species will be in trouble, and where?"
+description: "Species distribution and occupancy models used to judge which species climate and land-use change will harm, where and why, from migratory birds to the brown bear in Iberia."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/conservation.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/conservation.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/conservation.html">
 toc: false
+listing:
+  - id: theme-papers
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs.md
+    sort: "date desc"
+    include:
+      themes: "*conservation*"
 ---
 
-Habitat degradation and climate changes are both known to be altering the distributions and abundances of animals and plants throughout the world. In current global changes, we should not only identify species range shifts or measure the decrease in species numbers and population sizes but also anticipate: which species will be in trouble (or not), why, when and where? My goal in this theme seeks to integrate functional ecology, evolutionary ecology and biogeography to improve our understanding of the synergistic effects of climate, land-use change and different anthropogenic threats on biodiversity and to build reliable future predictions of where species are likely to occur.
+Measuring range shifts and declines is not enough: the useful question is which species will be in trouble and which will not, and why, when and where. In this theme I combine functional ecology, evolutionary ecology and biogeography to understand how climate, land-use change and other human pressures act together on biodiversity, and to predict where species are likely to occur.
 
-Therefore, an important tool for my research is the use of species distribution models ('SDM'), and their use as a decision-support tool in conservation. I develop these SDMs by combining species distributions, environmental data, Geographic Information Systems (GIS) as well as different modelling approaches and across different spatial scales. Much of my research aims to identify the climate and anthropogenic factors that are responsible for observed variations in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling methods to understand better the seasonal drivers of migratory bird distribution (Fandos and Tellería et al. 2017; Fandos and Tellería 2020), and the effect of climate change on the distribution of different bird species (Tellería et al. 2016, Tellería et al. 2020b). Besides, integrating genetic data with these distribution models allowed me to investigate the evolutionary and ecological processes that shape birds' ecological niches across multiple species (Friis et al. 2018). In general, together with other colleagues, I am trying to promote the right use of existing modelling tools by proposing a standard protocol for reporting SDMs (Zurell et al. 2020).
+Species distribution models (SDMs) are therefore central to this work, both as a research tool and as a decision-support tool in conservation. I build them by combining species distributions, environmental data and Geographic Information Systems (GIS), with different modelling approaches and across spatial scales. Much of my research aims to identify the climate and anthropogenic factors behind observed variation in species distributions and abundances. For example, I have used ring-recovery data and statistical modelling to better understand the seasonal drivers of migratory bird distribution ([Fandos and Tellería 2018](https://doi.org/10.1017/s0959270917000120); [Fandos and Tellería 2020](https://doi.org/10.1111/ibi.12721)), and the effect of climate change on the distribution of several bird species ([Tellería et al. 2016](https://doi.org/10.1371/journal.pone.0146958); [Tellería et al. 2020, *Ardeola*](https://doi.org/10.13157/arla.68.1.2021.ra2)). Adding genetic data to these models also let me investigate the evolutionary and ecological processes that shape birds' ecological niches across species ([Friis et al. 2018](https://doi.org/10.1111/mec.14946)). With colleagues, I have worked to promote sound use of existing modelling tools by proposing a standard protocol for reporting SDMs ([Zurell et al. 2020](https://doi.org/10.1111/ecog.04960)).
 
-Urbanisation is spreading rapidly at a global scale, and assessing patterns of biodiversity change due to anthropogenic threats is therefore crucial for conserving biodiversity. In that sense, my research attempts to fill this gap. I investigated the incursions of domestic carnivores from urban areas to the surrounding habitats (Fandos et al. 2012), and I have been involved in investigating the role of urban parks in the bat community (Tena et al. 2020). Moreover, in previous work (Tellería et al. 2020a), we showed how transboundary differences in relation to hunting pressure and agricultural intensification can explain species population decline in Spain.
+::: {.plot}
+```{=html}
+<picture>
+  <source media="(max-width: 640px)" srcset="../images/derived/bear-range-780.webp" width="780" height="1421">
+  <img src="../images/derived/bear-range-1400.webp" alt="Two maps of the Iberian Peninsula showing simulated brown bear range expansion from the Cantabrian and Pyrenean nuclei over ten years, under low and high landscape permeability" width="1400" height="700" loading="lazy">
+</picture>
+```
 
-More recently, I am using dynamic occupancy models that account for detectability and can provide a better assessment of population dynamics, and even investigate mechanistic hypotheses beyond species distribution patterns (Briscoe et al. 2021; Fandos et al. 2021).
+Simulated range expansion of the brown bear (*Ursus arctos*) in Iberia over ten years, under low and high landscape permeability. Redrawn from [Pratzer et al. (2023)](https://doi.org/10.1111/ddi.13645), *Diversity and Distributions* 29:75–88, CC BY.
 
-## Publications
+```{=html}
+<details>
+<summary>Where this comes from</summary>
+```
+The two maps differ only in how much human-dominated land the dispersal model treats as passable, and that assumption alone decides whether the Cantabrian and Pyrenean populations meet. Contiguity in the simulation is not the same thing as demographic connectivity, and the arrows, from each nucleus to the cells colonised in years 8 to 10, are the only part computed here; bear silhouette by Kai Caspar, [PhyloPic](https://www.phylopic.org/), CC0.
 
-Papers on this theme are listed with all the others on the [Publications](../publications.qmd) page.
+```{=html}
+</details>
+```
+:::
+
+Part of the work is about human pressure close to home. I studied incursions of domestic carnivores from urban areas into the surrounding habitats ([Fandos et al. 2012](https://doi.org/10.1515/mammalia-2011-0050)), and took part in work on the role of urban parks for bat communities ([Tena et al. 2020](https://doi.org/10.1007/s11252-019-00913-2)). For the turtle dove, we looked at how transboundary differences in hunting pressure and agricultural intensification may help explain its decline in Spain ([Tellería et al. 2020, *European Journal of Wildlife Research*](https://doi.org/10.1007/s10344-020-01414-w)).
+
+More recently I have been using dynamic occupancy models that account for detectability. They give a better assessment of population dynamics, and allow mechanistic hypotheses to be tested beyond distribution patterns ([Briscoe et al. 2021](https://doi.org/10.1111/gcb.15723); [Fandos et al. 2021](https://doi.org/10.1002/ecs2.3469)).
+
+## Selected papers
+
+::: {#theme-papers}
+:::
+
+All the others are on the [Publications](../publications.qmd) page.

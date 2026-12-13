@@ -1,0 +1,148 @@
+---
+title: "Proyectos"
+description: "Proyectos de investigación sobre la dinámica de las áreas de distribución de las aves esteparias (RANGESTEP), la variación intraespecífica de la dispersión (INTRADISP) y la fauna de los ríos mediterráneos (RIMed-Fauna), y proyectos anteriores sobre modelos de distribución de especies y cambio global."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/projects/index.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/projects/index.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/projects/index.html">
+toc: false
+page-layout: full
+include-after-body:
+  text: <script src="../../js/filter.js"></script>
+---
+
+::: {.filters items=".project" keys="status involvement" labels="status:Estado,involvement:Papel,current:En curso,completed:Finalizado,pi:Investigador principal,team:Miembro del equipo"}
+:::
+
+## Proyectos en curso
+
+::: {.project-list}
+
+::: {.project #rangestep status="current" involvement="pi"}
+[RANGESTEP · 2026–2030]{.code}
+
+### [Del movimiento individual a la dinámica de las áreas de distribución: predicción mecanicista para las aves esteparias ibéricas](rangestep.qmd)
+
+Predicciones mecanicistas de la dinámica de las áreas de distribución de las aves esteparias ibéricas, construidas a partir de datos de movimiento individual.
+
+[Investigador principal. Financiado por la Agencia Estatal de Investigación (PID2025-170606NA-I00). Se desarrolla en la Universidad Complutense de Madrid con CIBIO-InBIO, el Centre de Ciència i Tecnologia Forestal de Catalunya, la Universidad Europea de Madrid, la Universidad de Potsdam, la Universidad de Aberdeen y Biodiversity Node.]{.facts}
+:::
+
+::: {.project #intradisp status="current" involvement="pi"}
+[INTRADISP · 2025–2027]{.code}
+
+### [Variación intraespecífica de la dispersión en aves europeas](intradisp.qmd)
+
+¿Por qué individuos de una misma especie se dispersan de forma tan distinta? Este proyecto reúne la evidencia sobre la variación intraespecífica de la dispersión a partir de los datos de anillamiento de aves europeas, para mejorar las predicciones de cómo responde la biodiversidad al cambio global.
+
+[Investigador principal. Financiado por la Universidad Complutense de Madrid (Doctores Emergentes, PR17/24), con colaboradores de la Universidad de Potsdam y el BTO.]{.facts}
+:::
+
+::: {.project #rimed-fauna status="current" involvement="team"}
+[RIMed-Fauna · 2024–2027]{.code}
+
+### [Fauna en los ecosistemas fluviales mediterráneos](remined.qmd)
+
+Los ríos mediterráneos son ambientes extremos: crecidas en invierno y cauces completamente secos en verano. ¿Cómo afronta la fauna terrestre esa variabilidad, y cómo afectará el cambio climático a esa dinámica?
+
+[Miembro del equipo. Dirigido por María del Mar Sánchez-Montoya y financiado por la Red de Parques Nacionales. Equipo: Claudia Mediavilla (doctoranda) y otros.]{.facts}
+:::
+
+::: {.project #sharepoint status="current" involvement="team"}
+[SHAREPOINT · 2025–2027]{.code}
+
+### Organización social y parásitos compartidos en las aves del sotobosque de la selva tropical
+
+Trabajo de campo en la Guayana Francesa que combina el análisis de redes con la ecología de enfermedades.
+
+[Miembro del equipo y codirector de la campaña de campo en la Guayana Francesa. Dirigido por Javier Pérez-Tris y financiado por el CEBA.]{.facts}
+:::
+
+:::
+
+## Proyectos finalizados
+
+::: {.project-list}
+
+::: {.project #incise status="completed" involvement="pi"}
+[INCISE · 2022–2023]{.code}
+
+### Integración de la ciencia ciudadana y los datos de muestreos estandarizados
+
+Combinar registros oportunistas de ciencia ciudadana con datos de muestreos estandarizados para estudiar la dinámica de la biodiversidad. *Renuncié en enero de 2023 al incorporarme a la UCM.*
+
+[Investigador principal. Financiado por H2020-MSCA-COFUND UNA4CAREER.]{.facts}
+:::
+
+::: {.project #biopic status="completed" involvement="team"}
+[BIOPIC · 2018–2023]{.code}
+
+### [Demografía, dispersión e interacciones bióticas ante el cambio global](https://damariszurell.github.io/project/biopic/){hreflang="en"}
+
+Separar los efectos de la demografía, la dispersión y las interacciones bióticas en la respuesta de poblaciones y comunidades al cambio global.
+
+[Miembro del equipo central, a cargo del paquete de trabajo de dispersión. Dirigido por Damaris Zurell y financiado por la Fundación Alemana de Investigación (DFG).]{.facts}
+:::
+
+::: {.project #impactos-cc status="completed" involvement="team"}
+[Impactos-CC · 2021–2024]{.code}
+
+### Comprender y potenciar los impactos de la ciencia ciudadana en España
+
+[Miembro del equipo. Financiado por la FECYT y dirigido por Ibercivis y el Observatorio de la Ciencia Ciudadana en España.]{.facts}
+:::
+
+::: {.project #rangedyn status="completed" involvement="team"}
+[RangeDyn · 2019–2021]{.code}
+
+### Del patrón al proceso en las predicciones de la dinámica de las áreas de distribución
+
+Un intercambio bilateral en torno a una sola pregunta: si las predicciones de las áreas de distribución aciertan más cuando siguen los procesos que hay detrás de un área que cuando se ajustan a su forma actual.
+
+[Miembro del equipo. Dirigido por Damaris Zurell y financiado por el DAAD como intercambio de personal vinculado a un proyecto con la Universidad de Melbourne.]{.facts}
+:::
+
+::: {.project #conave status="completed" involvement="team"}
+[CONAVE · 2016–2017]{.code}
+
+### Conservadurismo de nicho en poblaciones periféricas de aves
+
+[Miembro del equipo. Dirigido por José Luis Tellería Jorge y financiado por la Universidad Complutense de Madrid en la convocatoria de proyectos de investigación Santander-UCM de 2016 (ref. PR26/16-20244).]{.facts}
+:::
+
+::: {.project #camim status="completed" involvement="team"}
+[CAMIM · 2012–2015]{.code}
+
+### Conservación de la avifauna migratoria en Iberia y el Magreb: patrones actuales y perspectivas de cambio
+
+[Miembro del equipo. Dirigido por José Luis Tellería Jorge y financiado por el Ministerio de Ciencia e Innovación (ref. CGL2011-22953).]{.facts}
+:::
+
+:::
+
+## Proyectos aplicados
+
+::: {.project-list}
+
+::: {.project #batmod status="completed" involvement="pi"}
+[BATMOD · 2024–2025]{.code}
+
+### Modelización espacial de la idoneidad del hábitat de los murciélagos en infraestructuras mediterráneas
+
+Modelos de distribución de las 29 especies del Atlas y Libro Rojo de los Murciélagos de España (SECEMU), entregados al Ministerio para la Transición Ecológica en 2026.
+
+[Investigador principal. Contrato con el CREAF.]{.facts}
+:::
+
+::: {.project status="completed" involvement="pi"}
+[DemoCiN · 2018–2019]{.code}
+
+### Éxito reproductor y demografía de la cigüeña negra en Castilla y León
+
+Análisis del éxito reproductor de la cigüeña negra que sirvió para evaluar la especie en el Libro Rojo de las Aves de España (2021).
+
+[Investigador principal. Contrato con Saloro S.L. y la Junta de Castilla y León.]{.facts}
+:::
+
+:::

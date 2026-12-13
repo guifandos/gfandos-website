@@ -3,15 +3,29 @@ project:
   output-dir: docs
   resources:
     - robots.txt
+    - _redirects      # old /people.html address, for hosts that read the file (Netlify, Cloudflare Pages)
     - fonts/          # self-hosted web fonts (fonts/fonts.css declares them)
     - js/             # filter buttons on Projects and Publications (js/filter.js)
+    - media/          # self-hosted video (remined, intraspecific, forecasting)
+    # Quarto traces <source src>, but not the poster= attribute, so the poster
+    # frame has to be listed here or it never reaches docs/.
+    - images/derived/camera-trap-fox-poster.webp
+    - images/derived/camera-trap-genet-poster.webp
+    - images/derived/stork-year-poster.webp
+    # Nor does it trace srcset in a <picture> <source>: the phone layouts of
+    # the RANGESTEP figure, the bear range (research/conservation) and the
+    # dispersal kernels (research/dispersal and the home pages).
+    - images/derived/rangestep-figure-780.webp
+    - images/derived/bear-range-780.webp
+    - images/derived/dispersal-kernels-780.webp
+    - images/derived/gbif-effort-globe-poster.webp
   render:
     - "*.qmd"
     - "**/*.qmd"
 
 website:
   title: "Guillermo Fandos"
-  description: "Quantitative ecologist & conservation scientist | Assistant Professor at Universidad Complutense de Madrid"
+  description: "Quantitative ecologist and conservation biologist | Assistant Professor at Universidad Complutense de Madrid"
   site-url: https://www.gfandos.com
   favicon: images/favicon.png
 
@@ -26,13 +40,13 @@ website:
   navbar:
     collapse-below: xl   # nine items: use the menu button below 1200 px
     # colours come from styles/lattice.scss ($navbar-bg / $navbar-fg)
-    # TODO: add a logo file (navbar: logo:) or leave the wordmark as is
+    # a navbar logo is still an open question; see design/PENDIENTE.md
     left:
       - text: "Home"
         href: index.qmd
       - text: "Research"
         menu:
-          - text: "Overview"
+          - text: "All research"
             href: research/index.qmd
           - text: "---"
           - text: "Biodiversity conservation and global change"
@@ -45,8 +59,8 @@ website:
             href: research/dispersal.qmd
       - text: "Projects"
         href: projects/index.qmd
-      - text: "People"
-        href: people.qmd
+      - text: "Team"
+        href: team.qmd
       - text: "Publications"
         href: publications.qmd
       - text: "Code & data"
@@ -55,25 +69,10 @@ website:
         href: teaching.qmd
       - text: "Transfer"
         href: outreach.qmd
-    right:
-      - icon: github
-        href: https://github.com/guifandos
-        aria-label: GitHub
-      - icon: twitter
-        href: https://twitter.com/g_fandos
-        aria-label: Twitter / X
-      - icon: mortarboard-fill
-        href: https://scholar.google.es/citations?user=8zRbuNgAAAAJ
-        aria-label: Google Scholar
-      - icon: person-badge
-        href: https://orcid.org/0000-0003-1579-9444
-        aria-label: ORCID
-      - icon: journal-text
-        href: https://www.researchgate.net/profile/Guillermo-Fandos
-        aria-label: ResearchGate
-      - icon: envelope
-        href: mailto:gfandos@ucm.es
-        aria-label: Email
+      - text: "Join"
+        href: join.qmd
+    # No icon links on the right: they repeated the hero and footer links.
+    # Search stays, in the bar.
 
   # Footer: three columns (address, links, fine print; BRIEF.md section 5).
   # The UCM logo file (images/logos/ucm.svg) is a PNG with an .svg extension
@@ -91,6 +90,7 @@ website:
       [Google Scholar](https://scholar.google.es/citations?user=8zRbuNgAAAAJ)\
       [ORCID 0000-0003-1579-9444](https://orcid.org/0000-0003-1579-9444)\
       [GitHub](https://github.com/guifandos) · [Zenodo](https://zenodo.org/search?q=fandos)\
+      [ResearchGate](https://www.researchgate.net/profile/Guillermo-Fandos) · [X](https://twitter.com/g_fandos)\
       [UCM research portal](https://produccioncientifica.ucm.es/investigadores/446092/detalle)
     right: |
       © 2026 Guillermo Fandos · Made with [Quarto](https://quarto.org/)
@@ -109,9 +109,25 @@ format:
     toc-depth: 2
     toc-title: "On this page"
     smooth-scroll: false   # native CSS scroll-behavior in styles/lattice.scss instead (respects prefers-reduced-motion)
-    link-external-newwindow: true
+    link-external-newwindow: false
     fig-responsive: true
     lang: en
     html-math-method: plain   # no maths on the site; avoids loading MathJax on listing pages
+    code-copy: false          # no code blocks to copy
+    anchor-sections: false    # no hover anchors on headings
+    # tippy, popper and clipboard.js still load: Quarto ships them with every
+    # HTML page, and footnotes-hover, crossrefs-hover and citations-hover set to
+    # false do not drop them. There is no supported switch that does.
+    # The two text faces in their latin subset are needed on every page, so
+    # they are fetched before the stylesheet asks for them. Root-absolute
+    # paths: an include-in-header snippet is pasted verbatim at every depth.
+    # A list, not a single entry, so that it is merged with the list each
+    # bilingual page adds (its hreflang links) instead of being replaced.
+    include-in-header:
+      - text: |
+          <link rel="preload" href="/fonts/literata-normal-400-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+          <link rel="preload" href="/fonts/familjen-grotesk-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    # EN · ES switch on the pages that exist in both languages (es/)
+    include-after-body: _includes/lang-switch.html
 
 lang: en

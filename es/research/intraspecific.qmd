@@ -1,0 +1,56 @@
+---
+title: "Variación intraespecífica y dinámica de poblaciones"
+subtitle: "¿Qué perdemos al tratar una especie como si fuera uniforme?"
+description: "Investigación sobre variación intraespecífica y dinámica de poblaciones: seguimiento estacional del nicho en poblaciones e individuos de aves migratorias y sedentarias."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/research/intraspecific.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/research/intraspecific.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/research/intraspecific.html">
+listing:
+  - id: theme-papers
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs.md
+    template-params:
+      es: true
+    sort: "date desc"
+    include:
+      themes: "*intraspecific*"
+include-after-body:
+  text: |
+    <script src="../../js/autoplay.js"></script>
+---
+
+La mayoría de los estudios sobre cambio global y conservación toman la especie como unidad, pero los individuos y las poblaciones de una misma especie pueden responder de forma distinta a las mismas condiciones, y la variación entre individuos puede afectar a la demografía directamente y también a través de la relación entre la dinámica de poblaciones y los rasgos de vida.
+
+He analizado la dinámica estacional del nicho dentro de las especies, comparando poblaciones migratorias y sedentarias ([Fandos y Tellería 2020](https://doi.org/10.1111/ibi.12721)) e individuos ([Fandos et al. 2020](https://doi.org/10.1098/rspb.2020.1799)). En concreto, me pregunté si los individuos y las poblaciones siguen su nicho climático cuando se desplazan entre las áreas de cría y de invernada, ya que aves con distinto comportamiento migratorio viven condiciones climáticas muy diferentes a lo largo del año. También he participado en un experimento de campo de cuatro años con la esparceta (*Onobrychis viciifolia*), en el que una lluvia menos predecible hizo más variables los rasgos reproductivos dentro de cada planta y dentro de las poblaciones, y esa variabilidad dentro de cada planta estaba sometida a selección estabilizadora ([March-Salas et al. 2021](https://doi.org/10.1093/aob/mcaa096)).
+
+::: {.clip}
+```{=html}
+<video aria-label="Mapa animado: treinta y cinco cigüeñas blancas seguidas por GPS durante un año" controls loop playsinline preload="none" data-autoplay="loop" poster="../../images/derived/stork-year-poster.webp" width="1200" height="1200">
+  <source src="../../media/stork-year.mp4" type="video/mp4">
+  Un mapa animado de treinta y cinco cigüeñas blancas seguidas por GPS a lo largo de un año, desde sus cuarteles de invernada hasta las colonias de cría en Alemania y de vuelta, junto a un gráfico de su latitud frente a la fecha.
+</video>
+```
+
+Treinta y cinco cigüeñas blancas adultas (*Ciconia ciconia*) marcadas en Sajonia-Anhalt (Alemania), cada una durante un año natural: seis tomaron la ruta occidental e invernaron en España o en el sur de Francia (azul), y veintinueve tomaron la ruta oriental, rodeando el Mediterráneo oriental, y todas menos una siguieron hasta África (bermellón). A la derecha, la latitud de cada ave a lo largo del año. Datos de [Fandos et al. (2020)](https://doi.org/10.1098/rspb.2020.1799), depositados en [Dryad](https://doi.org/10.5061/dryad.x0k6djhgx), CC0. Rótulos de la figura en inglés.
+
+```{=html}
+<details>
+<summary>De dónde sale</summary>
+```
+Las aves no son contemporáneas: cada una aporta el año natural, entre 2012 y 2017, en que se siguió más días, y se dibuja en su posición media de cada día.
+
+```{=html}
+</details>
+```
+:::
+
+
+## Artículos destacados
+
+::: {#theme-papers}
+:::
+
+Los demás están en la página de [Publicaciones](../../publications.qmd){hreflang="en"}.

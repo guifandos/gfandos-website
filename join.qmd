@@ -1,0 +1,76 @@
+---
+title: "Join the group"
+description: "How to get in touch about a BSc or MSc thesis, a PhD or a postdoctoral stay in quantitative ecology, movement and species distribution modelling at the Universidad Complutense de Madrid."
+toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://www.gfandos.com/join.html">
+      <link rel="alternate" hreflang="es" href="https://www.gfandos.com/es/join.html">
+      <link rel="alternate" hreflang="x-default" href="https://www.gfandos.com/join.html">
+---
+
+The group works on dispersal, species distribution models and the data behind both, at the Departamento de Biodiversidad, Ecología y Evolución of the Universidad Complutense de Madrid. If you are looking for a BSc or MSc thesis, a PhD, or a place to spend a research stay, this page says what the work involves and what to send. And if you would like to collaborate on any of the themes or projects, write to me as well. Who is here now, and what the group has supervised before, is on the [Team](team.qmd) page.
+
+## What you would be working on
+
+Four themes run through everything here, and most projects sit in more than one.
+
+::: {.themes}
+
+::: {.theme}
+### [Which species will be in trouble, and where?](research/conservation.qmd)
+
+Biodiversity conservation and global change.
+:::
+
+::: {.theme}
+### [Can the data we have tell us how biodiversity is changing?](research/forecasting.qmd)
+
+Improving biodiversity monitoring and modelling.
+:::
+
+::: {.theme}
+### [What do we miss by treating a species as uniform?](research/intraspecific.qmd)
+
+Intraspecific variation and population dynamics.
+:::
+
+::: {.theme}
+### [How far do animals move, and what does that decide?](research/dispersal.qmd)
+
+Animal movement in dynamic landscapes.
+:::
+
+:::
+
+The projects running now are [RANGESTEP](projects/rangestep.qmd), on mechanistic forecasting for Iberian steppe birds, [INTRADISP](projects/intradisp.qmd), on intraspecific dispersal variation in European birds, and [RIMed-Fauna](projects/remined.qmd), on wildlife in Mediterranean rivers that dry out. A thesis usually attaches to one of these, but an idea of your own is worth proposing if it fits the themes above.
+
+## What the work is like
+
+Most of it is quantitative. The data come from ring recoveries, GPS tracking, camera traps, acoustic recorders and citizen-science archives, and the analysis is statistical modelling: species distribution and occupancy models, dispersal kernels, demographic models. Fieldwork is part of some projects and absent from others.
+
+That means you need to be comfortable with statistics and with R, or willing to become so quickly. Analyses here are written as reproducible pipelines rather than as scripts run by hand, and you would be expected to work that way too; the [Code & data](code.qmd) page shows what that looks like in practice. Previous experience is useful but not a precondition for a BSc or MSc thesis.
+
+Day to day the group works in Spanish, but it can equally work in English.
+
+## BSc and MSc theses
+
+A TFG (*Trabajo de Fin de Grado*) is the final-year research project of a Spanish bachelor's degree, and a TFM (*Trabajo de Fin de Máster*) the thesis of a master's degree. TFG and TFM students are supervised every year. Past theses have come from the Biology degree at the UCM and from the master's programmes in Conservation Biology, Zoology, and Tropical Biodiversity and Conservation, among others; the full list is on the [Team](team.qmd) page.
+
+A TFM does not have to be a Complutense one. Master's students from other universities are supervised here, and several of the theses on that list were, so write even if your programme is somewhere else.
+
+Write before the academic year starts if you can, because topics are agreed early. Say which programme you are on, when you need to start and finish, and what you have done with statistics or R so far, even if the answer is nothing.
+
+## PhD and postdoctoral work
+
+A PhD here needs funding, and in almost every case that means a competitive call rather than a position that is already open. The sensible order is to write first with an idea, and to work out together whether it fits and which call it suits, well before any deadline.
+
+If you are writing about a PhD or a postdoctoral stay, send a page on what you want to work on and why it belongs here, a CV, and the time frame you are working to. If you already have a scheme in mind, say which one.
+
+For doctoral work there are three routes worth knowing: the national [FPU contracts](https://www.ciencia.gob.es/Universidades/FPU.html) of the Ministerio de Ciencia, Innovación y Universidades, the [predoctoral contracts of the Comunidad de Madrid](https://www.ucm.es/contratos-predoctorales-cm), and the [UCM's own predoctoral contracts](https://www.ucm.es/contratos-predoctorales-ucm). The last two are administered here, and those two pages are the ones to watch. After the doctorate, the [Juan de la Cierva contracts](https://www.aei.gob.es/convocatorias/descripcion-convocatorias-aei/jdc-juan-cierva) of the Agencia Estatal de Investigación and the European [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) are the two that come up most often.
+
+All of these are annual competitive calls, each with its own eligibility rules and deadlines. Those are on the pages linked above and change from one year to the next, so check them there rather than here. A call on this list is not a promise that I can support every application to it, so write first and we will see whether yours fits.
+
+## Getting in touch
+
+Write to [gfandos@ucm.es](mailto:gfandos@ucm.es) if you are interested in any of the themes or projects, or would like to suggest a collaboration. Tell me what interests you and attach whatever from the above applies to you. A short, specific message is easier to answer than a long general one.

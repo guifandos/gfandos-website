@@ -35,6 +35,35 @@ British Ornithologists' Union.
 Note: the site gives INCISE as 2022–2023 and INTRADISP as 2024–2026. The
 site's years are kept until the author confirms which is right.
 
+## Projects (UCM research portal, produccioncientifica.ucm.es)
+
+Read 9 December 2026 from the author's project list
+(https://produccioncientifica.ucm.es/investigadores/446092/proyectos). The
+portal marks the PI as "Responsable" and lists the other researchers without
+saying whether they were on the research team or the work team.
+
+- CAMIM · CONSERVACIÓN DE LA AVIFAUNA MIGRATORIA EN IBERIA Y EL MAGREB.
+  PATRONES ACTUALES Y PERSPECTIVAS DE CAMBIO · ref. CGL2011-22953 ·
+  Ministerio de Ciencia e Innovación, Ayudas para la realización de
+  Proyectos de Investigación Fundamental no orientada · 1 January 2012 to
+  31 December 2015 · PI José Luis Tellería Jorge ·
+  https://produccioncientifica.ucm.es/proyectos/39542/detalle
+- CONAVE · CONSERVADURISMO DE NICHO EN POBLACIONES PERIFERICAS DE AVES ·
+  ref. PR26/16-20244 · Universidad Complutense de Madrid, Ayudas para la
+  financiación de proyectos de investigación Santander-UCM 2016, Proyectos
+  Tipo A · 22 December 2016 to 21 December 2017 · PI José Luis Tellería
+  Jorge · https://produccioncientifica.ucm.es/proyectos/39899/detalle
+- INCISE · ref. UNA4CAREER-2020-ATLAS40000625142 · Unión Europea ·
+  10 January 2022 to 15 January 2023 · "Responsable" José Luis Tellería
+  Jorge · https://produccioncientifica.ucm.es/proyectos/181823/detalle
+- MIGHOOGE · ref. PID2020-116934GB-I00 · Ministerio de Ciencia e
+  Innovación · 1 September 2021 to 31 August 2025 · PI Francisco Pulido
+  Delgado; the author is listed as a researcher. Not on the site ·
+  https://produccioncientifica.ucm.es/proyectos/181868/detalle
+
+The site now uses the portal's years for CAMIM (2012–2015, the site had
+2013–2017) and CONAVE (2016–2017, the site had 2017–2018).
+
 ## Code and data (Zenodo, Dryad; author's ORCID or GitHub account linked)
 
 Software and code
