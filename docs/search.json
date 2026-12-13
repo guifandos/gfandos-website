@@ -249,28 +249,21 @@
     "href": "es/teaching.html#asignaturas-actuales-ucm",
     "title": "Docencia",
     "section": "Asignaturas actuales (UCM)",
-    "text": "Asignaturas actuales (UCM)\n\n\nMáster\nMáster Universitario en Biología de la Conservación\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMáster Universitario en Zoología\n\nZoología de Vertebrados\n\n\n\nGrado\nGrado en Biología\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nFormación permanente\nTítulo Propio de Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución: coordinador académico de este título de experto (150 h, 20 ECTS) en el curso 2024–25, con 30 horas de docencia en el módulo de macroecología y ecología espacial y en los proyectos tutelados. Introduce a biólogos en las herramientas computacionales para el análisis espacial y genómico.\n\n\nEscuela de Doctorado\nIntroducción a la programación en R (16 h), Escuela de Doctorado de la UCM."
+    "text": "Asignaturas actuales (UCM)\n\n\nMáster\nMáster Universitario en Biología de la Conservación\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMáster Universitario en Zoología\n\nZoología de Vertebrados\n\n\n\nGrado\nGrado en Biología\n\nZoología\n\n\n\nFormación permanente\nTítulo Propio de Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución: coordinador académico de este título de experto (150 h, 20 ECTS) en el curso 2024–25. Introduce a biólogos en las herramientas computacionales para el análisis espacial y genómico.\n\n\nEscuela de Doctorado\nIntroducción a la programación en R (16 h), Escuela de Doctorado de la UCM."
   },
   {
     "objectID": "es/teaching.html#docencia-anterior",
     "href": "es/teaching.html#docencia-anterior",
     "title": "Docencia",
     "section": "Docencia anterior",
-    "text": "Docencia anterior\n\nMáster en Ecología, Evolución y Conservación (MSc Ecology, Evolution and Conservation), Universidad de Potsdam (2020–2021): biogeografía cuantitativa de la conservación, macroecología y estadística."
+    "text": "Docencia anterior\n\nGrado en Biología, UCM: Análisis de la Biodiversidad Animal.\nMáster en Ecología, Evolución y Conservación (MSc Ecology, Evolution and Conservation), Universidad de Potsdam (2020–2021): macroecología, estadística y Quantitative Conservation Biogeography, un curso desarrollado junto con Damaris Zurell."
   },
   {
     "objectID": "es/teaching.html#talleres-y-cursos-de-formación",
     "href": "es/teaching.html#talleres-y-cursos-de-formación",
     "title": "Docencia",
     "section": "Talleres y cursos de formación",
-    "text": "Talleres y cursos de formación\n\n\n2026 Pipelines reproducibles del campo al resultado con {targets}. II Jornadas de Ecoinformática de la AEET, Sevilla (profesor; materiales).\n2026 Análisis de datos de fototrampeo para unos 25 trabajadores del Organismo Autónomo Parques Nacionales (OAPN).\n2025 Simposio sobre predicción de la biodiversidad, III SIBECOL, Pontevedra (coordinador).\n2023 Simposio sobre ecología del movimiento, XVI Congreso de la AEET (coordinador).\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminario del grupo de trabajo de Ecoinformática de la AEET, en línea (vídeo, materiales).\n2022 Energías renovables y movimiento animal, Elche (organizado por Juan Manuel Pérez-García y Eneko Arrondo; colaborador, una semana).\n2019 Primer taller de RangeShiftR, Berlín (coorganizado con Damaris Zurell, una semana).\n2019 Hacia modelos de distribución más mecanicistas, con Damaris Zurell. Macroecology 2019, Wurzburgo (una semana).\n2016 Modelos de distribución de aves con datos de recuperaciones de anillas, UCM (30 h)."
-  },
-  {
-    "objectID": "es/teaching.html#materiales-docentes",
-    "href": "es/teaching.html#materiales-docentes",
-    "title": "Docencia",
-    "section": "Materiales docentes",
-    "text": "Materiales docentes\n\nQuantitative Conservation Biogeography: curso de máster desarrollado junto con Damaris Zurell en la Universidad de Potsdam\nSeminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación (Zenodo, 2026)\nPipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET (Zenodo, 2026)"
+    "text": "Talleres y cursos de formación\n\n\n2016–2026 (9)\n\n\n2026 Pipelines reproducibles del campo al resultado con {targets}. II Jornadas de Ecoinformática de la AEET, Sevilla (profesor; materiales).\n2026 Análisis de datos de fototrampeo para unos 25 trabajadores del Organismo Autónomo Parques Nacionales (OAPN).\n2025 Simposio sobre predicción de la biodiversidad, III SIBECOL, Pontevedra (coordinador).\n2023 Simposio sobre ecología del movimiento, XVI Congreso de la AEET (coordinador).\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminario del grupo de trabajo de Ecoinformática de la AEET, en línea (vídeo, materiales).\n2022 Energías renovables y movimiento animal, Elche (organizado por Juan Manuel Pérez-García y Eneko Arrondo; colaborador, una semana).\n2019 Primer taller de RangeShiftR, Berlín (coorganizado con Damaris Zurell, una semana).\n2019 Hacia modelos de distribución más mecanicistas, con Damaris Zurell. Macroecology 2019, Wurzburgo (una semana).\n2016 Modelos de distribución de aves con datos de recuperaciones de anillas, UCM (30 h)."
   },
   {
     "objectID": "es/research/index.html",
@@ -893,27 +886,20 @@
     "href": "teaching.html#current-courses-ucm",
     "title": "Teaching",
     "section": "Current courses (UCM)",
-    "text": "Current courses (UCM)\n\n\nGraduate\nMSc in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMSc in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\nAnálisis de la Biodiversidad Animal\n\n\n\nContinuing Education\nExperto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución: academic coordinator of this expert course (150 h, 20 ECTS) in 2024–25, and 30 hours of teaching in the macroecology and spatial ecology module and in the tutored projects. It introduces biologists to computational tools for spatial and genomic analysis.\n\n\nDoctoral school\nIntroduction to R programming (16 h), UCM doctoral school."
+    "text": "Current courses (UCM)\n\n\nGraduate\nMSc in Conservation Biology\n\nCaracterización y seguimiento de poblaciones animales amenazadas\nEvaluación Ambiental Aplicada a la Fauna\n\nMSc in Zoology\n\nZoología de Vertebrados\n\n\n\nUndergraduate\nBiology Degree\n\nZoología\n\n\n\nContinuing Education\nExperto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución: academic coordinator of this expert course (150 h, 20 ECTS) in 2024–25. It introduces biologists to computational tools for spatial and genomic analysis.\n\n\nDoctoral school\nIntroduction to R programming (16 h), UCM doctoral school."
   },
   {
     "objectID": "teaching.html#earlier-teaching",
     "href": "teaching.html#earlier-teaching",
     "title": "Teaching",
     "section": "Earlier teaching",
-    "text": "Earlier teaching\n\nMSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): quantitative conservation biogeography, macroecology and statistics."
+    "text": "Earlier teaching\n\nBiology Degree, UCM: Análisis de la Biodiversidad Animal.\nMSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): macroecology, statistics and Quantitative Conservation Biogeography, a course co-developed with Damaris Zurell."
   },
   {
     "objectID": "teaching.html#workshops-and-training-courses",
     "href": "teaching.html#workshops-and-training-courses",
     "title": "Teaching",
     "section": "Workshops and training courses",
-    "text": "Workshops and training courses\n\n\n2026 Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; materials).\n2026 Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).\n2025 Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).\n2023 Symposium on movement ecology, XVI AEET Congress (coordinator).\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online (video, materials).\n2022 Renewable energies and animal movement, Elche (organised by Juan Manuel Pérez-García and Eneko Arrondo; collaborator, one week).\n2019 First RangeShiftR workshop, Berlin (co-organised with Damaris Zurell, one week).\n2019 Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).\n2016 Bird species distribution models with ring-recovery data, UCM (30 h)."
-  },
-  {
-    "objectID": "teaching.html#teaching-materials",
-    "href": "teaching.html#teaching-materials",
-    "title": "Teaching",
-    "section": "Teaching materials",
-    "text": "Teaching materials\n\nQuantitative Conservation Biogeography: MSc course co-developed with Damaris Zurell at the University of Potsdam\nSeminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación (Zenodo, 2026)\nPipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET (Zenodo, 2026)"
+    "text": "Workshops and training courses\n\n\n2016–2026 (9)\n\n\n2026 Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; materials).\n2026 Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).\n2025 Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).\n2023 Symposium on movement ecology, XVI AEET Congress (coordinator).\n2022 Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online (video, materials).\n2022 Renewable energies and animal movement, Elche (organised by Juan Manuel Pérez-García and Eneko Arrondo; collaborator, one week).\n2019 First RangeShiftR workshop, Berlin (co-organised with Damaris Zurell, one week).\n2019 Towards more mechanistic distribution models, with Damaris Zurell. Macroecology 2019, Würzburg (one week).\n2016 Bird species distribution models with ring-recovery data, UCM (30 h)."
   }
 ]

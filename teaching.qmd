@@ -37,11 +37,10 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 **Biology Degree**
 
 - Zoología
-- Análisis de la Biodiversidad Animal
 
 ### Continuing Education
 
-**[Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución](https://ucm.es/formacion-permanente/bioinformaticabee/){lang="es"}**: academic coordinator of this expert course (150 h, 20 ECTS) in 2024–25, and 30 hours of teaching in the macroecology and spatial ecology module and in the tutored projects. It introduces biologists to computational tools for spatial and genomic analysis.
+**[Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución](https://ucm.es/formacion-permanente/bioinformaticabee/){lang="es"}**: academic coordinator of this expert course (150 h, 20 ECTS) in 2024–25. It introduces biologists to computational tools for spatial and genomic analysis.
 
 ### Doctoral school
 
@@ -51,10 +50,16 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 
 ## Earlier teaching
 
-- MSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): quantitative conservation biogeography, macroecology and statistics.
+- Biology Degree, UCM: Análisis de la Biodiversidad Animal.
+- MSc Ecology, Evolution and Conservation, University of Potsdam (2020–2021): macroecology, statistics and [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/), a course co-developed with [Damaris Zurell](https://damariszurell.github.io/).
 
 ## Workshops and training courses
 
+::: {.folded}
+```{=html}
+<details>
+<summary>2016–2026 (9)</summary>
+```
 ::: {.spine}
 - [2026]{.year} Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; [materials](https://doi.org/10.5281/zenodo.22923912)).
 - [2026]{.year} Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).
@@ -67,8 +72,7 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 - [2016]{.year} Bird species distribution models with ring-recovery data, UCM (30 h).
 :::
 
-## Teaching materials
-
-- [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/): MSc course co-developed with [Damaris Zurell](https://damariszurell.github.io/) at the University of Potsdam
-- [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) (Zenodo, 2026)
-- [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912) (Zenodo, 2026)
+```{=html}
+</details>
+```
+:::
