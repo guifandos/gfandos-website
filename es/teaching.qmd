@@ -37,11 +37,10 @@ He impartido más de 1000 horas de docencia en universidades de España y Aleman
 **Grado en Biología**
 
 - Zoología
-- Análisis de la Biodiversidad Animal
 
 ### Formación permanente
 
-**[Título Propio de Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución](https://ucm.es/formacion-permanente/bioinformaticabee/)**: coordinador académico de este título de experto (150 h, 20 ECTS) en el curso 2024–25, con 30 horas de docencia en el módulo de macroecología y ecología espacial y en los proyectos tutelados. Introduce a biólogos en las herramientas computacionales para el análisis espacial y genómico.
+**[Título Propio de Experto en Aplicaciones Bioinformáticas en Biodiversidad, Ecología y Evolución](https://ucm.es/formacion-permanente/bioinformaticabee/)**: coordinador académico de este título de experto (150 h, 20 ECTS) en el curso 2024–25. Introduce a biólogos en las herramientas computacionales para el análisis espacial y genómico.
 
 ### Escuela de Doctorado
 
@@ -51,10 +50,16 @@ He impartido más de 1000 horas de docencia en universidades de España y Aleman
 
 ## Docencia anterior
 
-- Máster en Ecología, Evolución y Conservación (MSc Ecology, Evolution and Conservation), Universidad de Potsdam (2020–2021): biogeografía cuantitativa de la conservación, macroecología y estadística.
+- Grado en Biología, UCM: Análisis de la Biodiversidad Animal.
+- Máster en Ecología, Evolución y Conservación (MSc Ecology, Evolution and Conservation), Universidad de Potsdam (2020–2021): macroecología, estadística y [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/){hreflang="en" lang="en"}, un curso desarrollado junto con [Damaris Zurell](https://damariszurell.github.io/).
 
 ## Talleres y cursos de formación
 
+::: {.folded}
+```{=html}
+<details>
+<summary>2016–2026 (9)</summary>
+```
 ::: {.spine}
 - [2026]{.year} Pipelines reproducibles del campo al resultado con {targets}. II Jornadas de Ecoinformática de la AEET, Sevilla (profesor; [materiales](https://doi.org/10.5281/zenodo.22923912)).
 - [2026]{.year} Análisis de datos de fototrampeo para unos 25 trabajadores del Organismo Autónomo Parques Nacionales (OAPN).
@@ -67,8 +72,7 @@ He impartido más de 1000 horas de docencia en universidades de España y Aleman
 - [2016]{.year} Modelos de distribución de aves con datos de recuperaciones de anillas, UCM (30 h).
 :::
 
-## Materiales docentes
-
-- [Quantitative Conservation Biogeography](https://damariszurell.github.io/EEC-QCB/){hreflang="en" lang="en"}: curso de máster desarrollado junto con [Damaris Zurell](https://damariszurell.github.io/) en la Universidad de Potsdam
-- [Seminario de Ecoinformática AEET: análisis de la ciencia ciudadana mediante modelos de ocupación](https://doi.org/10.5281/zenodo.22921708) (Zenodo, 2026)
-- [Pipelines reproducibles del campo al resultado con targets: material del taller de las II Jornadas de Ecoinformática de la AEET](https://doi.org/10.5281/zenodo.22923912) (Zenodo, 2026)
+```{=html}
+</details>
+```
+:::
