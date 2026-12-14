@@ -62,7 +62,7 @@ He impartido más de 1000 horas de docencia en universidades de España y Aleman
 ```
 ::: {.spine}
 - [2026]{.year} Pipelines reproducibles del campo al resultado con {targets}. II Jornadas de Ecoinformática de la AEET, Sevilla (profesor; [materiales](https://doi.org/10.5281/zenodo.22923912)).
-- [2026]{.year} Análisis de datos de fototrampeo para unos 25 trabajadores del Organismo Autónomo Parques Nacionales (OAPN).
+- [2026]{.year} De la tarjeta al análisis: curso de datos de fototrampeo para el Organismo Autónomo Parques Nacionales (OAPN).
 - [2025]{.year} Simposio sobre predicción de la biodiversidad, III SIBECOL, Pontevedra (coordinador).
 - [2023]{.year} Simposio sobre ecología del movimiento, XVI Congreso de la AEET (coordinador).
 - [2022]{.year} Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminario del grupo de trabajo de Ecoinformática de la AEET, en línea ([vídeo](https://www.youtube.com/watch?v=OKEtldANpHA), [materiales](https://doi.org/10.5281/zenodo.22921708)).

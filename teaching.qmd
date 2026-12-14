@@ -62,7 +62,7 @@ I have taught more than 1,000 hours at universities in Spain and Germany, and my
 ```
 ::: {.spine}
 - [2026]{.year} Reproducible pipelines from field data to results with {targets}. II Jornadas de Ecoinformática de la AEET, Seville (instructor; [materials](https://doi.org/10.5281/zenodo.22923912)).
-- [2026]{.year} Camera-trap data analysis for about 25 staff of the National Parks Agency (OAPN).
+- [2026]{.year} From the memory card to the analysis: camera-trap data course for the National Parks Agency (OAPN).
 - [2025]{.year} Symposium on biodiversity forecasting, III SIBECOL, Pontevedra (coordinator).
 - [2023]{.year} Symposium on movement ecology, XVI AEET Congress (coordinator).
 - [2022]{.year} Análisis de la ciencia ciudadana mediante modelos de ocupación. Seminar of the AEET Ecoinformatics working group, online ([video](https://www.youtube.com/watch?v=OKEtldANpHA), [materials](https://doi.org/10.5281/zenodo.22921708)).
