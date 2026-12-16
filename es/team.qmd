@@ -63,10 +63,16 @@ Hugo Díez-Santaolalla es investigador predoctoral en el Centro de Ecología, Ev
 
 ::: {.person}
 ::: {.photo-slot}
+![](../images/people/claudia-mediavilla-bailo.jpg){fig-alt="Claudia Mediavilla Bailo" width="400" height="500"}
 :::
 ### Claudia Mediavilla Bailo
 [Investigadora predoctoral, Universidad Complutense de Madrid · [RIMed-Fauna](projects/remined.qmd) · tesis codirigida con Rafael Barrientos y María del Mar Sánchez-Montoya]{.role}
 
+Claudia Mediavilla Bailo es investigadora predoctoral en el Departamento de Biodiversidad, Ecología y Evolución de la Universidad Complutense de Madrid. Su investigación se centra en cómo influye el régimen hidrológico de los ríos mediterráneos en las comunidades de vertebrados terrestres, con especial interés en cómo los cauces secos condicionan los patrones de biodiversidad, el movimiento y el comportamiento de los animales. Su trabajo combina el fototrampeo, modelos de inteligencia artificial y modelos de ocupación de especies. Desarrolla su tesis doctoral dentro del proyecto RIMed-Fauna, en los parques nacionales de Cabañeros y Monfragüe.
+
+::: {.facts .person-links}
+[ORCID](https://orcid.org/0009-0000-3947-6231) · [ResearchGate](https://www.researchgate.net/profile/Claudia-Mediavilla-Bailo)
+:::
 :::
 
 ::: {.person}
