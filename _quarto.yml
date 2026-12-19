@@ -127,6 +127,10 @@ format:
       - text: |
           <link rel="preload" href="/fonts/literata-normal-400-500-latin.woff2" as="font" type="font/woff2" crossorigin>
           <link rel="preload" href="/fonts/familjen-grotesk-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+      # Visit statistics: GoatCounter (no cookies, no personal data).
+      # Dashboard at https://gfandos.goatcounter.com
+      - text: |
+          <script data-goatcounter="https://gfandos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     # EN · ES switch on the pages that exist in both languages (es/)
     include-after-body: _includes/lang-switch.html
 
